@@ -359,6 +359,10 @@
 "t": 1795612855613,
 "s": ["2 kişilik oyunlar futbol","2 kişilik oyunlar farklı telefonlardan","2 kişilik oyunlar futbol oyunları","2 kişilik oyunlar online futbol","2 kişilik oyunlar internetsiz futbol"]
 },
+"2 kişilik oyunlar fps": {
+"t": 1795955045910,
+"s": []
+},
 "2 kişilik oyunlar g": {
 "t": 1795783807406,
 "s": ["2 kişilik oyunlar granny","2 kişilik oyunlar güzel","2 3 4 kişilik oyunlar player games","2 kişilik çok güzel oyunlar"]
@@ -367,9 +371,17 @@
 "t": 1795783807802,
 "s": []
 },
+"2 kişilik oyunlar güreş": {
+"t": 1795955046314,
+"s": []
+},
 "2 kişilik oyunlar h": {
 "t": 1795612868614,
 "s": ["2 kişilik oyunlar hayatta kalma","2 kişilik oyunlar hokey","2 kişilik oyunlar horror","2 kişilik oyunlar online hayatta kalma","2 kişilik hikayeli oyunlar"]
+},
+"2 kişilik oyunlar hava hokeyi": {
+"t": 1795955046719,
+"s": []
 },
 "2 kişilik oyunlar hikayeli": {
 "t": 1795783808218,
@@ -530,6 +542,10 @@
 "2 kişilik oyunlar t": {
 "t": 1795612964621,
 "s": ["2 kişilik oyunlar tır","2 kişilik oyunlar top","2 kişilik oyunlar tabu","2 kişilik oyunlar ayrı telefondan","2 kişilik oyunlar farklı telefonlardan"]
+},
+"2 kişilik oyunlar tek telefon": {
+"t": 1795955047122,
+"s": []
 },
 "2 kişilik oyunlar telefondan telefona": {
 "t": 1795783812749,
@@ -891,6 +907,10 @@
 "t": 1795439798016,
 "s": ["aboneliklerim","abonelik iptali","aboneliklerimi iptal et","abonelik iptali nasıl yapılır","abonelikler"]
 },
+"aboneli": {
+"t": 1795955942211,
+"s": ["aboneliklerim","aboneliklerimi iptal et","abonelik iptali","abonelik iptali nasıl yapılır","abonelikler"]
+},
 "abonelik": {
 "t": 1795439798418,
 "s": ["aboneliklerim","abonelik iptali","aboneliklerimi iptal et","abonelik iptali nasıl yapılır","abonelikler"]
@@ -1116,8 +1136,12 @@
 "s": ["adam asmaca oyunu türkçe internetsiz","adam asmaca oyunu türkçe"]
 },
 "adam asmaca s": {
-"t": 1793619197420,
-"s": ["adam asmaca sohbetli"]
+"t": 1795955840266,
+"s": []
+},
+"adam asmaca sohbetli": {
+"t": 1795955840677,
+"s": []
 },
 "adam öl": {
 "t": 1794569250971,
@@ -1624,8 +1648,8 @@
 "s": ["alarm","alarmy","alarm mate","alarm saati","alarm uygulaması"]
 },
 "alarm": {
-"t": 1794653386298,
-"s": ["alarm","alarmy","alarm saati","alarm uygulaması","alarm sesleri"]
+"t": 1795955297386,
+"s": ["alarm","alarmy","alarm mate","alarm saati","alarm uygulaması"]
 },
 "alarm ": {
 "t": 1795698223024,
@@ -1663,9 +1687,17 @@
 "t": 1795698212406,
 "s": ["alarm uygulaması","alarm uygulaması görevli","alarm uygulaması ücretsiz","alarm uygulaması türkçe","alarm uygulaması fotoğraf çekmeli"]
 },
+"alarm uygulaması": {
+"t": 1795955115546,
+"s": ["alarm uygulaması","alarm uygulaması görevli","alarm uygulaması ücretsiz","alarm uygulaması türkçe","alarm uygulaması fotoğraf çekmeli"]
+},
 "alarm uygulaması ": {
 "t": 1795698211175,
 "s": ["alarm uygulaması görevli","alarm uygulaması ücretsiz","alarm uygulaması türkçe","alarm uygulaması fotoğraf çekmeli","alarm uygulaması reklamsız"]
+},
+"alarm uygulaması indir": {
+"t": 1795955115948,
+"s": []
 },
 "alb": {
 "t": 1794310519844,
@@ -2244,12 +2276,36 @@
 "s": ["bmw drift araba oyunları"]
 },
 "araba f": {
-"t": 1793877730365,
-"s": ["araba futbolu","araba fırlatma oyunu","araba futbol oyunu","araba futbol","araba futbol oyunları"]
+"t": 1795955126968,
+"s": ["araba futbolu","araba fırlatma oyunu","araba futbol oyunu","araba futbol","araba fırlatma oyunları"]
 },
 "araba fi": {
-"t": 1793877729966,
-"s": ["araba filmleri","araba filmi","araba fiyatları","araba firlatma oyunu","araba fizik oyunu"]
+"t": 1795955127370,
+"s": ["araba filmleri","araba firlatma oyunu","araba filmi","araba fiyatları","araba fizik oyunu"]
+},
+"araba fiz": {
+"t": 1795955126558,
+"s": ["araba fizik oyunu","araba fiziği","araba fizik","araba fizik oyunları","fizikli araba oyunları"]
+},
+"araba l": {
+"t": 1795955047926,
+"s": ["araba logosu bulma","araba lamborghini","araba lastik değiştirme oyunu","araba logosu boyama","araba logosu"]
+},
+"araba log": {
+"t": 1795955049871,
+"s": ["araba logosu bulma","araba logosu boyama","araba logosu","araba logosu boyama oyunu","araba logoları"]
+},
+"araba logo": {
+"t": 1795955050285,
+"s": ["araba logosu bulma","araba logosu boyama","araba logosu","araba logosu boyama oyunu","araba logoları"]
+},
+"araba logo ": {
+"t": 1795955048326,
+"s": ["araba logo boyama","araba logo yarışması","araba logo bilmece","araba logo boyama oyunu","araba logo çizme"]
+},
+"araba logo boy": {
+"t": 1795955047525,
+"s": ["araba logo boyama","araba logo boyama oyunu"]
 },
 "araba o": {
 "t": 1795698315899,
@@ -2659,6 +2715,10 @@
 "t": 1795003630128,
 "s": ["araba yarış drift oyunları","araba yarış drift","araba oyunları yarış değil","araba drift ve yarış oyunu","araba oyunu ama yarış değil"]
 },
+"araba yarışı": {
+"t": 1795955189637,
+"s": ["araba yarışı","araba yarışı oyunları","araba yarışı oyunu","araba yarışı internetsiz","araba yarışı oyunları internetsiz"]
+},
 "arabi": {
 "t": 1794830146869,
 "s": ["arabica","arabistan vpn","arabic keyboard","arabic","arabic walls"]
@@ -2744,7 +2804,7 @@
 "s": ["arena breakout","arena of valor","arena","aren soul shift farkındalık","ares"]
 },
 "ark": {
-"t": 1794483512809,
+"t": 1795955550725,
 "s": ["ark","arkadaşlık uygulamaları","arkadaşlık uygulamaları ücretsiz","arka plan silici","arkadaşlarla oynanan oyunlar online"]
 },
 "arka": {
@@ -2758,6 +2818,10 @@
 "arka p": {
 "t": 1793877747405,
 "s": ["arka plan silici","arka plan degistirme","arka plan","arka plan video kaydedici","arka plan silme"]
+},
+"arka pl": {
+"t": 1795955132392,
+"s": ["arka plan silici","arka plan","arka plan degistirme","arka plan video kaydedici","arka plan bulaniklastirma"]
 },
 "arka pla": {
 "t": 1795439840440,
@@ -2778,6 +2842,10 @@
 "arka plan bulaniklastirma": {
 "t": 1793877747815,
 "s": ["arka plan bulaniklastirma","fotograf arka plan bulaniklastirma"]
+},
+"arka plan s": {
+"t": 1795955134042,
+"s": ["arka plan silici","arka plan silme","arka plan silici ve değiştirici","arka plan ses kaydedici","arka plan ses silme"]
 },
 "arka plan si": {
 "t": 1795698371282,
@@ -3235,6 +3303,14 @@
 "t": 1795613008443,
 "s": ["babybus oyunları","babybus ev oyunu","babybus oyunu","babybus yemek oyunları","babybus world"]
 },
+"babybus bebek bakma": {
+"t": 1795955056215,
+"s": ["babybus bebek bakma"]
+},
+"babybus bebek bakma oyunu": {
+"t": 1795955056618,
+"s": []
+},
 "babybus m": {
 "t": 1795613007230,
 "s": ["babybus market","babybus market oyunu","babybus math","babybus makyaj oyunları","babybus make up"]
@@ -3387,6 +3463,10 @@
 "t": 1795613011792,
 "s": ["balık tutma oyunu para kazandıran","balık tutma oyunu internetsiz","balık tutma oyunu gerçekçi","balık tutma oyunu online","balık tutma oyunu balık tutma oyunu"]
 },
+"balık tutma oyunu c": {
+"t": 1795955057022,
+"s": ["balık tutma oyunu cocuk","en chill balık tutma oyunu"]
+},
 "balık tutma oyunu ç": {
 "t": 1795613027330,
 "s": ["balık tutma oyunu çocuk","balık tutma oyunu çok güzel","çocuklar için balık tutma oyunu","çok oyunculu balık tutma oyunu","yeni çıkan balık tutma oyunu"]
@@ -3406,6 +3486,14 @@
 "balık tutma oyunu k": {
 "t": 1795613039298,
 "s": ["balık tutma oyunu kedi","balık tutma oyunu para kazandıran","iki kişilik balık tutma oyunu","kedi ile balık tutma oyunu","köpek balık tutma oyunu"]
+},
+"balık tutma oyunu o": {
+"t": 1795955058027,
+"s": ["balık tutma oyunu online","balık tutma oyunu olta","balık tutma oyunu oltayla"]
+},
+"balık tutma oyunu oltalı": {
+"t": 1795955058951,
+"s": ["oltalı balık tutma oyunu"]
 },
 "balık tutma oyunu online": {
 "t": 1794134613080,
@@ -3488,8 +3576,12 @@
 "s": ["banka kart mobil","banka kartı","banka kart","banka kartları","banka karti"]
 },
 "banka kr": {
-"t": 1794134563230,
-"s": ["banka kredi","hangi banka kredi verir","yapı kredi banka","istarska kreditna banka","uni kredit banka"]
+"t": 1795955140516,
+"s": ["banka kredi","banka creditas","banka kripto","hangi banka kredi verir","yapı kredi banka"]
+},
+"banka kredi hesaplama": {
+"t": 1795955140978,
+"s": []
 },
 "banka kredi kartı": {
 "t": 1794134563635,
@@ -3975,9 +4067,21 @@
 "t": 1795613080067,
 "s": ["batak oyunu indir","batak oyunu internetsiz","batak oyunu online","batak oyunu oyna","batak oyunu yükle"]
 },
+"batak oyunu aç": {
+"t": 1795955145794,
+"s": ["açık batak oyunu"]
+},
 "batak oyunu i": {
 "t": 1795613079250,
 "s": ["batak oyunu indir","batak oyunu internetsiz","batak oyunu indir internetsiz"]
+},
+"batak oyunu r": {
+"t": 1795955059366,
+"s": ["reklamsız batak oyunu"]
+},
+"batak oyunu reklamsız": {
+"t": 1795955060066,
+"s": ["reklamsız batak oyunu"]
 },
 "batak oyunu ü": {
 "t": 1794134629772,
@@ -4056,7 +4160,7 @@
 "s": ["cadılar bayramı yemek oyunları","cadılar bayramı yemek oyunu"]
 },
 "be": {
-"t": 1794225400434,
+"t": 1795955767861,
 "s": ["bein connect","bein sports","bershka","bebek oyunları","berber oyunu"]
 },
 "bea": {
@@ -4104,8 +4208,8 @@
 "s": ["bebek bakma oyunları","bebek bakma oyunu","bebek bakımı oyunları","bebek bakımı","bebek bakma oyunları internetsiz"]
 },
 "bebek ba": {
-"t": 1793530459971,
-"s": ["bebek bakma oyunları","bebek bakma oyunu","bebek bakımı oyunları","bebek bakımı","bebek bakıcısı"]
+"t": 1795955431268,
+"s": ["bebek bakma oyunları","bebek bakma oyunu","bebek bakımı oyunları","bebek bakımı","bebek bakma oyunları internetsiz"]
 },
 "bebek bak": {
 "t": 1795783921933,
@@ -4120,8 +4224,8 @@
 "s": ["bebek bakımı oyunları","bebek bakımı","bebek bakım oyunları","bebek bakım oyunu","bebek bakım"]
 },
 "bebek bakımı": {
-"t": 1793530459540,
-"s": ["bebek bakımı oyunları","bebek bakımı","bebek bakımı oyunu","bebek bakımı oyunları korku","bebek bakımı uygulaması"]
+"t": 1795955430872,
+"s": ["bebek bakımı oyunları","bebek bakımı","bebek bakımı oyunu","bebek bakımı uygulaması","bebek bakımı bebek oyunları"]
 },
 "bebek bakm": {
 "t": 1795613088177,
@@ -4174,6 +4278,14 @@
 "bebek bakma oyunu gerçekçi": {
 "t": 1795783926033,
 "s": ["bebek bakma oyunu gerçekçi"]
+},
+"bebek bakma oyunu p": {
+"t": 1795955061128,
+"s": ["panda bebek bakma oyunu"]
+},
+"bebek bakma oyunu panda": {
+"t": 1795955061531,
+"s": ["panda bebek bakma oyunu"]
 },
 "bebek bakma oyunu r": {
 "t": 1795613087762,
@@ -4412,8 +4524,16 @@
 "s": ["bebek uyku sesleri internetsiz"]
 },
 "bebek uykusu": {
-"t": 1793530542071,
+"t": 1795955573688,
 "s": ["bebek uykusu"]
+},
+"bebekler için bebek": {
+"t": 1795955061931,
+"s": ["bebekler için bebek oyunları","bebekler için bebek oyunu"]
+},
+"bebekler için bebek bakma oyunu": {
+"t": 1795955062333,
+"s": []
 },
 "bed": {
 "t": 1794918054858,
@@ -4444,8 +4564,8 @@
 "s": ["bedtime fan","bedtime stories","bedtime","bedtime stories for kids free"]
 },
 "bel": {
-"t": 1794483849634,
-"s": ["beleş tv","belvan kart","belediye otobüs saatleri","belge okuyucu","belgenet"]
+"t": 1795955768261,
+"s": ["beleş tv","belvan kart","belge okuyucu","belediye otobüs saatleri","bellona"]
 },
 "belediye otob": {
 "t": 1794483700871,
@@ -4890,6 +5010,14 @@
 "birleştirme oyunu ": {
 "t": 1795784057999,
 "s": ["birleştirme oyunu savaş","birleştirme oyunu hayvan birleştirme oyunu","birleştirme oyunu internetsiz","birleştirme oyunu dinozor","birleştirme oyunu araba"]
+},
+"birleştirme oyunu birleştirme oyunu": {
+"t": 1795955166933,
+"s": []
+},
+"birleştirme oyunu canavar": {
+"t": 1795955167728,
+"s": ["canavar birleştirme oyunu","canavarları birleştirme oyunu"]
 },
 "birleştirme oyunu d": {
 "t": 1794135114296,
@@ -5383,6 +5511,14 @@
 "t": 1793877859643,
 "s": ["borsa teknik analiz","teb borsa","teb yatırım borsa","teb pratik borsa","tep borsa"]
 },
+"boş kağıda çi": {
+"t": 1795955064971,
+"s": ["boş kağıda çizim","boş kağıda çizme oyunları"]
+},
+"boş kağıda çizim oyunu": {
+"t": 1795955065373,
+"s": []
+},
 "boşluk d": {
 "t": 1795260496049,
 "s": ["boşluk doldurma oyunları","boşluk doldurma oyunu","boşluk doldurma","boşluk doldur","kelime oyunu boşluk doldurma"]
@@ -5472,8 +5608,8 @@
 "s": ["boyama oyunları","boyama oyunları internetsiz","boyama oyunları büyükler için","boya oyunu","boyamalar"]
 },
 "boyam": {
-"t": 1793704548315,
-"s": ["boyama oyunları","boyama oyunları internetsiz","boyama oyunları büyükler için","boyamalar","boyama oyunları büyükler için internetsiz"]
+"t": 1795956001907,
+"s": ["boyama oyunları","boyama oyunları internetsiz","boyamalar","boyama oyunları büyükler için","boyama oyunları büyükler için internetsiz"]
 },
 "boyama": {
 "t": 1795439775146,
@@ -5579,6 +5715,10 @@
 "t": 1795613153822,
 "s": ["boyama oyunu çocuklar için","boyama oyunu çocuk","boyama oyunu çok güzel","boyama oyunu çilek","boyama oyunu çocuklar"]
 },
+"boyama oyunu çizme oyunu": {
+"t": 1795955067348,
+"s": []
+},
 "boyama oyunu d": {
 "t": 1795867797628,
 "s": ["dinozor boyama oyunu","dudak boyama oyunu","dünya boyama oyunu","dinazor boyama oyunu","duvar boyama oyunu"]
@@ -5587,13 +5727,41 @@
 "t": 1795867799082,
 "s": ["disney boyama oyunu"]
 },
+"boyama oyunu donat": {
+"t": 1795955067752,
+"s": ["donut boyama oyunu"]
+},
 "boyama oyunu e": {
 "t": 1795613162481,
 "s": ["boyama oyunu ev","boyama oyunu erkek","elmas boyama oyunu","elbise boyama oyunu","en güzel boyama oyunu"]
 },
+"boyama oyunu en": {
+"t": 1795955069504,
+"s": ["boyama oyunu en güzel"]
+},
+"boyama oyunu en ": {
+"t": 1795955068556,
+"s": ["boyama oyunu en güzel"]
+},
+"boyama oyunu en güzel": {
+"t": 1795955068153,
+"s": ["boyama oyunu en güzel"]
+},
 "boyama oyunu f": {
 "t": 1795613165224,
 "s": ["boyama oyunu futbolcu","boyama oyunu futbol","fotoğraf çekip boyama oyunu","futbol takımı boyama oyunu","futbol logo boyama oyunu"]
+},
+"boyama oyunu g": {
+"t": 1795955071527,
+"s": ["boyama oyunu genç","boyama oyunu güzel","boyama oyunu gerçekçi","göz boyama oyunu","gökkuşağı boyama oyunu"]
+},
+"boyama oyunu gelsin": {
+"t": 1795955071925,
+"s": []
+},
+"boyama oyunu gökkuşağı": {
+"t": 1795955078686,
+"s": ["gökkuşağı boyama oyunu"]
 },
 "boyama oyunu i": {
 "t": 1795613169951,
@@ -5615,9 +5783,17 @@
 "t": 1795613181465,
 "s": ["boyama oyunu kalp","boyama oyunu kız","boyama oyunu kalpli","boyama oyunu kolay","boyama oyunu kalp boyama oyunu"]
 },
+"boyama oyunu kareli": {
+"t": 1795955079087,
+"s": ["kareli boyama oyunu"]
+},
 "boyama oyunu m": {
 "t": 1795867803591,
 "s": ["boyama oyunu minecraft","manifest boyama oyunu","motor boyama oyunu","spider man boyama oyunu","mandala boyama oyunu"]
+},
+"boyama oyunu mandala": {
+"t": 1795955079484,
+"s": ["mandala boyama oyunu"]
 },
 "boyama oyunu manifest": {
 "t": 1795867804923,
@@ -5630,6 +5806,10 @@
 "boyama oyunu p": {
 "t": 1795867806272,
 "s": ["boyama oyunu prenses","boyama oyunu parasız","boyama oyunu piksel","pasta boyama oyunu","color pop boyama oyunu"]
+},
+"boyama oyunu pasta oyunu": {
+"t": 1795955083958,
+"s": []
 },
 "boyama oyunu pixel": {
 "t": 1795867806697,
@@ -5671,6 +5851,10 @@
 "t": 1795867807114,
 "s": ["boyama oyunu telefon boyama oyunu","boyama oyunu telefon","tırnak boyama oyunu","tablet boyama oyunu","telefon kılıfı boyama oyunu"]
 },
+"boyama oyunu türkçe": {
+"t": 1795955088649,
+"s": []
+},
 "boyama oyunu u": {
 "t": 1795698168929,
 "s": ["boyama oyunu ucretsiz","unicorn boyama oyunu","uçak boyama oyunu","uzay boyama oyunu"]
@@ -5703,6 +5887,14 @@
 "t": 1795613209001,
 "s": ["boyama oyunu yükle","boyama oyunu yetişkin","boyama yapma oyunu","yer boyama oyunu","yüz boyama oyunu"]
 },
+"boyama oyunu yeni": {
+"t": 1795955089058,
+"s": ["yeni boyama oyunu"]
+},
+"boyama oyunu yükler misin": {
+"t": 1795955089467,
+"s": []
+},
 "boyama oyunu z": {
 "t": 1795613216939,
 "s": ["boyama oyunu zor","zen color boyama oyunu","zemin boyama oyunu","zombi boyama oyunu"]
@@ -5716,8 +5908,8 @@
 "s": []
 },
 "boyama v": {
-"t": 1793619307122,
-"s": ["boyama ve öğren","boyama ve saklanma oyunu","boyama videoları","boyama ve saklambaç oyunu","boyama ve öğrenme"]
+"t": 1795956002308,
+"s": ["boyama ve öğren","boyama videoları","boyama ve çizme oyunları","boyama ve saklanma oyunu","boyama ve öğrenme"]
 },
 "boyama ve": {
 "t": 1795613223069,
@@ -5731,6 +5923,14 @@
 "t": 1795867810736,
 "s": ["boyama ve çizme oyunları","boyama ve çizim oyunları","boyama ve çizme oyunu","boyama ve çizim","boyama ve çizme"]
 },
+"boyama ve öğre": {
+"t": 1795955089871,
+"s": ["boyama ve öğren","boyama ve öğrenme","boyama ve öğren oyunları"]
+},
+"boyama ve öğrenme oyunu": {
+"t": 1795955090274,
+"s": []
+},
 "boyama ve s": {
 "t": 1795613222670,
 "s": ["boyama ve saklanma oyunu","boyama ve saklambaç oyunu","boyama ve saklanma oyunları","boyama ve saklama oyunu","boyama ve saklama"]
@@ -5738,6 +5938,14 @@
 "boyama y": {
 "t": 1795613224988,
 "s": ["boyama yapma oyunu","boyama yapma","boyama yapma oyunları","boyama yetişkin","boyama yapmak"]
+},
+"boyama zeka oy": {
+"t": 1795955090679,
+"s": ["boyama zeka oyunları","zeka oyunları boyama"]
+},
+"boyama zeka oyunu": {
+"t": 1795955091084,
+"s": []
 },
 "br": {
 "t": 1795439903397,
@@ -5940,8 +6148,8 @@
 "s": ["bulanıklaştırma","bulala","bula bula","bulanık fotoları netleştirme","bulaniklastirma programi"]
 },
 "bulm": {
-"t": 1793877876971,
-"s": ["bulmaca oyunları","bulmaca","bulmaca oyunları internetsiz","bulmaca oyunu","bulmaca oyunları kelime"]
+"t": 1795955201462,
+"s": ["bulmaca oyunları","bulmaca","bulmaca oyunları internetsiz","bulmaca oyunu","bulmaca macera oyunları"]
 },
 "bulma": {
 "t": 1795697903811,
@@ -6562,6 +6770,30 @@
 "büyükanneden kaçış oyunu roblox": {
 "t": 1795260516595,
 "s": []
+},
+"büyükler için": {
+"t": 1795955091484,
+"s": ["büyükler için oyunlar","büyükler için oyun","büyükler için boyama","büyükler için araba oyunu","büyükler için boyama oyunu"]
+},
+"büyükler için ": {
+"t": 1795955094834,
+"s": ["büyükler için oyunlar","büyükler için oyun","büyükler için boyama","büyükler için araba oyunu","büyükler için boyama oyunu"]
+},
+"büyükler için ç": {
+"t": 1795955094434,
+"s": ["büyükler için çiftlik oyunları","büyükler için çiftlik oyunu","büyükler için çizim oyunu"]
+},
+"büyükler için çi": {
+"t": 1795955094029,
+"s": ["büyükler için çiftlik oyunları","büyükler için çiftlik oyunu","büyükler için çizim oyunu"]
+},
+"büyükler için çizim": {
+"t": 1795955093628,
+"s": ["büyükler için çizim oyunu"]
+},
+"büyükler için çizim oyunu": {
+"t": 1795955091899,
+"s": ["büyükler için çizim oyunu"]
 },
 "buz": {
 "t": 1795613242613,
@@ -8224,12 +8456,16 @@
 "s": ["çiftlik oyunu","çiftlik oyunu internetsiz","çiftlik oyunu çiftlik oyunu","çiftlik oyunu çiftlik","çiftlik oyunu çiftlik oyunu çiftlik oyunu"]
 },
 "çiftlik s": {
-"t": 1793530395139,
-"s": ["çiftlik simülatör","çiftlik sim","çiftlik simulator","çiftlik simülasyon","çiftlik sahil"]
+"t": 1795955353941,
+"s": ["çiftlik simülatör","çiftlik sim","çiftlik simülatör oyunları","çiftlik sim çiftliğini kur","çiftlik simulator"]
 },
 "çiftlik sa": {
-"t": 1795089794089,
-"s": ["çiftlik sahil","çiftlik sahibi","bizim çiftlik sahil güncelleme","bizim çiftlik sahil oyunu"]
+"t": 1795955354744,
+"s": ["çiftlik sahil","çiftlik sahibi","bizim çiftlik sahil güncelleme","bizim çiftlik sahil oyunu","bizim çiftlik sahil tango"]
+},
+"çiftlik sahil": {
+"t": 1795955354340,
+"s": ["çiftlik sahil","bizim çiftlik sahil güncelleme","bizim çiftlik sahil oyunu","bizim çiftlik sahil tango"]
 },
 "çiftlik savaş oyunları": {
 "t": 1795089794526,
@@ -8257,6 +8493,14 @@
 },
 "çin nişancı oyunları": {
 "t": 1795439555552,
+"s": []
+},
+"çin okey oyu": {
+"t": 1795955100751,
+"s": []
+},
+"çin okey oyunu": {
+"t": 1795955101156,
 "s": []
 },
 "cit": {
@@ -8367,6 +8611,14 @@
 "t": 1795867942761,
 "s": ["çizim oyunu online"]
 },
+"çizim oyunu s": {
+"t": 1795955101717,
+"s": ["brawl stars çizim oyunu","çizim saklambaç oyunu","çizim savaş oyunu","çizim savaşma oyunu"]
+},
+"çizim oyunu saklambaç": {
+"t": 1795955102123,
+"s": ["çizim saklambaç oyunu"]
+},
 "çizim sak": {
 "t": 1795867827099,
 "s": ["çizim saklambaç oyunu"]
@@ -8384,20 +8636,16 @@
 "s": ["çizim tahtası","çizim tableti","çizim tahmin etme","çizim tasarım uygulaması","çizim tasarım"]
 },
 "çizim tah": {
-"t": 1794483792790,
-"s": ["çizim tahtası","çizim tahmin etme","çizim tahmin etme oyunu","çizim tahtasi","çizim tahmin oyunu"]
+"t": 1795955102534,
+"s": ["çizim tahtası","çizim tahmin etme","çizim tahmin etme oyunu","çizim tahtasi","çizim tahmin"]
+},
+"çizim tahmin oyunu": {
+"t": 1795955102931,
+"s": ["çizim tahmin etme oyunu"]
 },
 "çizim tam": {
 "t": 1795697852522,
 "s": ["çizim tamamlama oyunu","çizim tamamlama"]
-},
-"çizim ve boya": {
-"t": 1793530002560,
-"s": ["çizim ve boyama oyunları","çizim ve boyama","çizim ve boyama uygulaması"]
-},
-"çizim ve boyama oyunu": {
-"t": 1793530002988,
-"s": []
 },
 "çizim y": {
 "t": 1795697988517,
@@ -8426,14 +8674,6 @@
 "çizim yar": {
 "t": 1795697990769,
 "s": ["çizim yarışması","çizim yarışması oyunu","çizim yarismasi","çizim yarışmaları","çizim yardımcısı"]
-},
-"çizim zeka oy": {
-"t": 1793530003418,
-"s": ["zeka oyunları çizim"]
-},
-"çizim zeka oyunu": {
-"t": 1793530003840,
-"s": []
 },
 "cl": {
 "t": 1795003497315,
@@ -9204,8 +9444,8 @@
 "s": ["çok zor futbol oyunları"]
 },
 "col": {
-"t": 1794310803724,
-"s": ["cold trace","color block","colendi bank","collanote","color by number"]
+"t": 1795955204108,
+"s": ["cold trace","color block","color by number","collanote","colendi bank"]
 },
 "coll": {
 "t": 1794741845652,
@@ -9728,20 +9968,16 @@
 "s": ["cv hazırlamaq azərbaycan dilində"]
 },
 "cv m": {
-"t": 1793530448989,
-"s": ["cv maker","cv maker ücretsiz","cf moto","cf moto app","cf moto ride"]
-},
-"cv maker": {
-"t": 1793530448558,
-"s": ["cv maker","cv maker ücretsiz","cv maker ai","cv maker app","cv maker ai resume builder"]
+"t": 1795955416327,
+"s": ["cv maker","cv maker ücretsiz","cv maker app","cv maker resume","cv mobile banking"]
 },
 "d": {
 "t": 1795612771240,
 "s": ["denizbank mobil bankacilik","duolingo","dolap","dls","doa"]
 },
 "da": {
-"t": 1795003506782,
-"s": ["daha daha","darbuka","dark riddle","dan the man","dama"]
+"t": 1795955535316,
+"s": ["daha daha","dam üstü taklacı","dark riddle","darbuka","dan the man"]
 },
 "dai": {
 "t": 1794569331797,
@@ -9843,14 +10079,6 @@
 "t": 1793791000150,
 "s": ["dans öğrenme programı","dans öğrenme","dans öğrenme programı ücretsiz","dans öğrenme programı türkçe","dans öğrenme programı internetsiz"]
 },
-"dans öğrenme": {
-"t": 1793530004299,
-"s": ["dans öğrenme programı","dans öğrenme","dans öğrenme programı ücretsiz","dans öğrenme programı türkçe","dans öğrenme programı internetsiz"]
-},
-"dans öğrenme oyunu": {
-"t": 1793530004733,
-"s": []
-},
 "dans öğrenme programı": {
 "t": 1793790999714,
 "s": ["dans öğrenme programı","dans öğrenme programı ücretsiz","dans öğrenme programı türkçe","dans öğrenme programı internetsiz","dans öğrenme programı kpop"]
@@ -9866,14 +10094,6 @@
 "dans okulu": {
 "t": 1794829885886,
 "s": ["dans okulu","dans okulu hikayeleri"]
-},
-"dans yapma o": {
-"t": 1793530005171,
-"s": []
-},
-"dans yapma oyunu": {
-"t": 1793530005603,
-"s": []
 },
 "das": {
 "t": 1794225808084,
@@ -9916,8 +10136,8 @@
 "s": ["db navigator","db ölçer","db legends","db navigator türkçe","db meter"]
 },
 "de": {
-"t": 1794310816460,
-"s": ["denizbank mobil bankacilik","deprem ağı","defacto","ders çalışma uygulamaları","deprem bilgi sistemi"]
+"t": 1795955265546,
+"s": ["denizbank mobil bankacilik","defacto","ders çalışma uygulamaları","decathlon","deepseek"]
 },
 "dea": {
 "t": 1794310816053,
@@ -10076,8 +10296,8 @@
 "s": ["denizde balık tutma oyunu","denizde köpek balığı","denizde köpek balığı oyunu"]
 },
 "dep": {
-"t": 1793530339730,
-"s": ["deprem ağı","deprem bilgi sistemi","deprem","depsaş mobil","deprem bildirimi"]
+"t": 1795955265949,
+"s": ["deprem ağı","deprem bilgi sistemi","deprem","depsaş mobil","deprem uyarı sistemi"]
 },
 "depr": {
 "t": 1795439954227,
@@ -10094,6 +10314,10 @@
 "deprem ": {
 "t": 1795439955061,
 "s": ["deprem ağı","deprem bilgi sistemi","deprem uyarı sistemi","deprem alarm uyarısı","deprem bildirimi"]
+},
+"deprem ağı": {
+"t": 1795955695464,
+"s": ["deprem ağı","deprem ağı pro","deprem ağı ücretsiz indir","deprem ağı türkiye","deprem ağı indir"]
 },
 "deprem u": {
 "t": 1795439953821,
@@ -10435,14 +10659,6 @@
 "t": 1795698035996,
 "s": ["dinozor havalimanı oyunları"]
 },
-"dinozor hayvanat b": {
-"t": 1793530006033,
-"s": ["dinozor hayvanat bahçesi","dinozor hayvanat bahçesi oyunu"]
-},
-"dinozor hayvanat bahçesi oyunları": {
-"t": 1793530006468,
-"s": []
-},
 "dinozor he": {
 "t": 1794396024094,
 "s": ["dinozor helikopter oyunları"]
@@ -10486,10 +10702,6 @@
 "dinozor l": {
 "t": 1795868341296,
 "s": ["dinozor lego oyunu","dinozor lego","dinozor lego oyunları","letgo dinozor oyunu","letgo dinozor"]
-},
-"dinozor lego oyunl": {
-"t": 1793530006895,
-"s": ["dinozor lego oyunları"]
 },
 "dinozor o": {
 "t": 1795698054126,
@@ -10539,25 +10751,9 @@
 "t": 1795867834532,
 "s": []
 },
-"dinozor oyunları araba oyunları": {
-"t": 1793530009580,
-"s": []
-},
-"dinozor oyunları ark": {
-"t": 1793530010023,
-"s": []
-},
 "dinozor oyunları b": {
 "t": 1795698059365,
 "s": ["dinozor oyunları birleştirme","dinozor boyama oyunları","bütün dinozor oyunları","büyük dinozor oyunları","bebek dinozor oyunları"]
-},
-"dinozor oyunları boyama": {
-"t": 1793530010458,
-"s": ["dinozor boyama oyunları"]
-},
-"dinozor oyunları büyükler için": {
-"t": 1793530010888,
-"s": []
 },
 "dinozor oyunları ç": {
 "t": 1794483852825,
@@ -10571,21 +10767,9 @@
 "t": 1794483870971,
 "s": ["dinozor oyunları dinozor oyunları","dinozor oyunları dinozor","dinozor oyunları dinozor oyunları dinozor oyunları","dinozor oyunları dinozor oyunu","dinozor oyunları dinozor oyunları dinozor oyunları dinozor oyunları dinozor oyunları"]
 },
-"dinozor oyunları e": {
-"t": 1793530011327,
-"s": ["en iyi dinozor oyunları","en gerçekçi dinozor oyunları","en güzel dinozor oyunları","eski dinozor oyunları","dinozor evcilleştirme oyunları"]
-},
-"dinozor oyunları en iyileri": {
-"t": 1793530011756,
-"s": []
-},
 "dinozor oyunları g": {
 "t": 1795698062748,
 "s": ["dinozor oyunları gerçekçi","dinozor oyunları gerçek","dinozor oyunları güzel","dinozor oyunları gelsin","çok gerçekçi dinozor oyunları"]
-},
-"dinozor oyunları güzel": {
-"t": 1793530012183,
-"s": ["en güzel dinozor oyunları","dünyanın en güzel dinozor oyunları","çok güzel dinozor oyunları"]
 },
 "dinozor oyunları h": {
 "t": 1795698066488,
@@ -10598,10 +10782,6 @@
 "dinozor oyunları m": {
 "t": 1795868155938,
 "s": ["dinozor oyunları minecraft","dinozor oyunları multiplayer","minecraftta dinozor oyunları","multiplayer dinozor oyunları","minecraft dinozor oyunları silahlı"]
-},
-"dinozor oyunları merge": {
-"t": 1793530013083,
-"s": []
 },
 "dinozor oyunları mi": {
 "t": 1795868155489,
@@ -10619,33 +10799,13 @@
 "t": 1795698068889,
 "s": ["dinozor oyunları online","dinozor oyunları dinozor oyunları","dinozor oyunları dinozor oyunu","dinozor oyunları çocuk oyunu","dinozor oyunları trex oyunları"]
 },
-"dinozor oyunları p": {
-"t": 1793530013515,
-"s": ["paralı dinozor oyunları","dinozor parkı oyunları","dinozor parkur oyunları","parasız dinozor oyunları","dinozor park oyunları"]
-},
-"dinozor oyunları paralı": {
-"t": 1793530013970,
-"s": ["paralı dinozor oyunları"]
-},
 "dinozor oyunları r": {
 "t": 1795698071939,
 "s": ["dinozor oyunları reklamsız","dinozor oyunları robot","reklamsız dinozor oyunları","roblox dinozor oyunları","robot dinozor oyunları internetsiz"]
 },
-"dinozor oyunları reklamsız": {
-"t": 1793530014440,
-"s": ["reklamsız dinozor oyunları"]
-},
 "dinozor oyunları s": {
 "t": 1795698078876,
 "s": ["dinozor oyunları savaş","dinozor oyunları simülasyon","dinozor oyunları simülatör","minecraft dinozor oyunları silahlı","dinozor savaş oyunları"]
-},
-"dinozor oyunları serbest": {
-"t": 1793530014870,
-"s": []
-},
-"dinozor oyunları silah": {
-"t": 1793530015295,
-"s": ["minecraft dinozor oyunları silahlı","minecraft dinozor silah oyunları","dinozor silah oyunları","silahlı dinozor oyunları"]
 },
 "dinozor oyunları t": {
 "t": 1795698084715,
@@ -10686,14 +10846,6 @@
 "dinozor robot savaş oyunları": {
 "t": 1795698100009,
 "s": ["robot dinozor savaş oyunları"]
-},
-"dinozor timsah oyu": {
-"t": 1793530015727,
-"s": ["dinozor timsah oyunu"]
-},
-"dinozor timsah oyunları": {
-"t": 1793530016164,
-"s": []
 },
 "dinozor u": {
 "t": 1795698101868,
@@ -12023,10 +12175,6 @@
 "t": 1795089983202,
 "s": ["duvar kağıtları","duvar kağıtları ücretsiz","duvar kağıdı uygulamaları","duvar kağıdı uygulaması","duvar kağıtları internetsiz"]
 },
-"duvar ka": {
-"t": 1793530149280,
-"s": ["duvar kağıtları","duvar kağıdı uygulamaları","duvar kağıtları ücretsiz","duvar kağıtları internetsiz","duvar kağıdı uygulaması"]
-},
 "duvar kağ": {
 "t": 1795868398765,
 "s": ["duvar kağıtları","duvar kağıtları ücretsiz","duvar kağıdı uygulamaları","duvar kağıdı uygulaması","duvar kağıtları internetsiz"]
@@ -12148,8 +12296,8 @@
 "s": ["düzenleme oyunları","düzenleme oyunu","düzen oyunu","düzenleyici","düzenleme oyunları internetsiz"]
 },
 "e": {
-"t": 1794225439873,
-"s": ["e devlet","eba","e nabız","efootball","e okul"]
+"t": 1795955206380,
+"s": ["e devlet","e okul","eba","e nabız","efootball"]
 },
 "e60": {
 "t": 1794829889095,
@@ -12348,8 +12496,8 @@
 "s": ["egzersizler","egzersizleri","egzersizler kadın","ev egzersizleri","nefes egzersizleri"]
 },
 "eh": {
-"t": 1794225439470,
-"s": ["ehliyet sınav soruları 2026","ehliyet cenk hoca","ehliyet sınavı","ehliyet geyik","ehliyet sınav soruları"]
+"t": 1795955205986,
+"s": ["ehliyet sınav soruları 2026","ehliyet cenk hoca","ehliyet","ehliyet geyik","ehliyet sınavı"]
 },
 "ehliy": {
 "t": 1795612797277,
@@ -12436,7 +12584,7 @@
 "s": ["ehliyet sınavı soruları ücretsiz","ehliyet sınavı soruları 2026 ücretsiz"]
 },
 "ek": {
-"t": 1794395967778,
+"t": 1795955369839,
 "s": ["ekran kaydedici","ekran yansıtma","ekip portal","ekomobil","ekran fotoğrafları"]
 },
 "ekr": {
@@ -12631,25 +12779,9 @@
 "t": 1795868560181,
 "s": ["emoji klavye","emoji klavyesi","emoji klavye ücretsiz","emoji klavye iphone","emoji klavye gıf çıkartmalar"]
 },
-"emoji kla": {
-"t": 1793530281246,
-"s": ["emoji klavye","emoji klavyesi","emoji klavye iphone","emoji klavye gıf çıkartmalar","emoji klawiatura"]
-},
-"emoji klav": {
-"t": 1793530281672,
-"s": ["emoji klavye","emoji klavyesi","emoji klavye iphone","emoji klavye gıf çıkartmalar","emoji klavye ücretsiz"]
-},
-"emoji klavy": {
-"t": 1793530280801,
-"s": ["emoji klavye","emoji klavyesi","emoji klavye iphone","emoji klavye gıf çıkartmalar","emoji klavye ücretsiz"]
-},
 "emoji klavye lite": {
 "t": 1794829703064,
 "s": []
-},
-"emoji klavye ücretsiz": {
-"t": 1793530280341,
-"s": ["emoji klavye ücretsiz"]
 },
 "emojilerle kelim": {
 "t": 1793619200039,
@@ -12812,8 +12944,12 @@
 "s": ["en güzel duvar kağıtları","en güzel dualar internetsiz","en güzel dinozor oyunları","en güzel dövüş oyunları","en güzel duvar kağıdı"]
 },
 "en güzel dr": {
-"t": 1794225294204,
-"s": ["en güzel drift oyunları","en güzel drone oyunları","en güzel drift atan araba oyunu","en güzel drift oyunu","en güzel drift atma oyunları"]
+"t": 1795955198018,
+"s": ["en güzel drift araba oyunu","en güzel drift atan araba oyunları","en güzel drone oyunları","en güzel drone oyunu","en güzel drift atan araba oyunu"]
+},
+"en güzel dri": {
+"t": 1795955198822,
+"s": ["en güzel drift araba oyunu","en güzel drift atan araba oyunları","en güzel drift atan araba oyunu","en güzel drift araba oyunları","en güzel drift oyunları"]
 },
 "en güzel drif": {
 "t": 1794047631829,
@@ -12847,6 +12983,10 @@
 "t": 1794047631022,
 "s": ["en güzel drift atan araba oyunları"]
 },
+"en güzel drift oyunları": {
+"t": 1795955198419,
+"s": ["en güzel drift oyunları","en güzel drift atma oyunları","en güzel drift araba oyunları"]
+},
 "en güzel h": {
 "t": 1795090007581,
 "s": ["en güzel hava durumu","en güzel hayvan oyunları","en güzel hint oyunları evlenme","en güzel hesap makinesi","en güzel hayatta kalma oyunları"]
@@ -12864,16 +13004,12 @@
 "s": ["en güzel helikopter oyunları"]
 },
 "en güzel k": {
-"t": 1793530302375,
-"s": ["en güzel kız oyunları","en güzel kız oyunları internetsiz","en güzel kız oyunu","en güzel kepçe oyunları","en güzel kamyon oyunları"]
+"t": 1795955208783,
+"s": ["en güzel kız oyunları","en güzel kız oyunları internetsiz","en güzel kız oyunu","en güzel kepçe oyunları","en güzel kedi oyunları"]
 },
 "en güzel ke": {
-"t": 1793530301955,
+"t": 1795955208380,
 "s": ["en güzel kepçe oyunları","en güzel kedi oyunları","en güzel kepçe oyunu","en güzel kedi oyunu","en güzel kelime oyunları"]
-},
-"en güzel kel": {
-"t": 1793530301501,
-"s": ["en güzel kelime oyunları","en güzel kelime oyunu"]
 },
 "en güzel m": {
 "t": 1794483892879,
@@ -13067,10 +13203,6 @@
 "t": 1795868344340,
 "s": ["en kolay","en korkunçları oyunlar","en komik oyunlar","en korkutucu oyunlar"]
 },
-"en kol": {
-"t": 1793530017026,
-"s": ["en kolay","en kolay oyunlar","en kolay banka","en kolay kuranı kerim öğrenme","en kolay araba oyunları"]
-},
 "en kolay": {
 "t": 1795868344768,
 "s": ["en kolay","en kolay banka","en kolay oyunlar","en kolay araba oyunları","en kolay oyun"]
@@ -13082,14 +13214,6 @@
 "en kolay o": {
 "t": 1795868343915,
 "s": ["en kolay oyunlar","en kolay oyun","en kolay oyunu","en kolay okey","en kolay okey oyunu"]
-},
-"en kolay ok": {
-"t": 1793530017912,
-"s": ["en kolay okey oyunu"]
-},
-"en kolay oke": {
-"t": 1793530016594,
-"s": ["en kolay okey oyunu"]
 },
 "en saçma z": {
 "t": 1794135057102,
@@ -13116,15 +13240,15 @@
 "s": ["en ünlü futbol oyunları","en ünlü futbol oyunu"]
 },
 "en uy": {
-"t": 1794225302513,
+"t": 1795955218187,
 "s": ["en uygun","en uygun otobüs bileti","en uygun bilet","en uygun ucak biletleri","en uygun bakıcı"]
 },
 "en uygun": {
-"t": 1794225302915,
+"t": 1795955218580,
 "s": ["en uygun","en uygun otobüs bileti","en uygun bilet","en uygun ucak biletleri","en uygun bakıcı"]
 },
 "en uygun ": {
-"t": 1794225303332,
+"t": 1795955218978,
 "s": ["en uygun otobüs bileti","en uygun bilet","en uygun ucak biletleri","en uygun bakıcı","en uygun sigorta"]
 },
 "en uygun a": {
@@ -13132,16 +13256,16 @@
 "s": ["en uygun araç kiralama","en uygun alışveriş"]
 },
 "en uygun k": {
-"t": 1794225301263,
-"s": ["en uygun kredi","en uygun kurumsal","en uygun kitap","en uygun kredi hesaplama","en uygun araç kiralama"]
+"t": 1795955217786,
+"s": ["en uygun kredi","en uygun kredi hesaplama","en uygun kurumsal","en uygun araç kiralama"]
 },
 "en uygun kom": {
 "t": 1794225301689,
 "s": []
 },
 "en uygun m": {
-"t": 1794225302100,
-"s": ["en uygun market fiyatları","en uygun market","en uygun mobil","en uygun saç modeli"]
+"t": 1795955231988,
+"s": ["en uygun market fiyatları","en uygun mobil","en uygun market","en uygun saç modeli"]
 },
 "en z": {
 "t": 1795090021649,
@@ -13380,12 +13504,12 @@
 "s": ["esmaül hüsna","esma","esmaül hüsna ve zikirmatik","esmaul husna ve anlamları","esma namaz vakitleri zikir"]
 },
 "esma": {
-"t": 1793530334015,
-"s": ["esmaül hüsna","esmaül hüsna ve zikirmatik","esma","esmaul husna ve anlamları","esmaul husna"]
+"t": 1795955251504,
+"s": ["esma","esmaül hüsna","esmaül hüsna ve zikirmatik","esmaul husna ve anlamları","esma uygulaması"]
 },
 "esmaü": {
-"t": 1793530333589,
-"s": ["esmaül hüsna","esmaül hüsna ve zikirmatik","esmaül hüsna ve dualar","esmaül hüsna ve faziletleri","esmaül hüsna zikirleri"]
+"t": 1795955251098,
+"s": ["esmaül hüsna","esmaül hüsna ve zikirmatik","esmaül hüsna ve dualar","esmaül hüsna zikirleri","esmaül hüsna ve faziletleri"]
 },
 "esmaül ": {
 "t": 1793791178096,
@@ -13428,12 +13552,12 @@
 "s": ["esnaf simülatör","esne","esneme hareketleri","esnaf","esneme"]
 },
 "esne": {
-"t": 1793530369525,
-"s": ["esne","esneme hareketleri","esneme","esneklik","esneme egzersizleri"]
+"t": 1795955312925,
+"s": ["esneme hareketleri","esne","esneme","esneklik","esneme egzersizleri"]
 },
 "esnek": {
-"t": 1793530369099,
-"s": ["esneklik","esneklik ve esneme hareketleri","esneklik egzersizleri","esnek adam oyunu","esnek adam"]
+"t": 1795955312217,
+"s": ["esneklik","esneklik ve esneme hareketleri","esneklik egzersizleri","esnek adam","esnek adam oyunu"]
 },
 "esnek ": {
 "t": 1793963717235,
@@ -13447,25 +13571,37 @@
 "t": 1793963716418,
 "s": ["esnek adam oyunu"]
 },
-"esneklik": {
-"t": 1793530658417,
-"s": ["esneklik","esneklik ve esneme hareketleri","esneklik egzersizleri","esneklik oyunu","esneklik duvar kağıdı"]
-},
 "esnem": {
-"t": 1793530379834,
-"s": ["esneme hareketleri","esneme","esneme egzersizleri","esneme oyunu","esneme hareketleri erkek"]
+"t": 1795955325826,
+"s": ["esneme hareketleri","esneme","esneme egzersizleri","esneme oyunu","esneme hareketleri ücretsiz"]
 },
 "esneme": {
-"t": 1793530388671,
-"s": ["esneme hareketleri","esneme","esneme egzersizleri","esneme oyunu","esneme hareketleri erkek"]
+"t": 1795955330576,
+"s": ["esneme hareketleri","esneme","esneme egzersizleri","esneme oyunu","esneme hareketleri ücretsiz"]
 },
 "esneme ": {
-"t": 1793530389100,
-"s": ["esneme hareketleri","esneme egzersizleri","esneme oyunu","esneme hareketleri erkek","esneme ve esneklik"]
+"t": 1795955332189,
+"s": ["esneme hareketleri","esneme egzersizleri","esneme oyunu","esneme hareketleri ücretsiz","esneme hareketleri erkek"]
 },
 "esneme h": {
-"t": 1793530388251,
-"s": ["esneme hareketleri","esneme hareketleri erkek","esneme hareketleri ücretsiz","esneme hareketleri kadın","esneklik ve esneme hareketleri"]
+"t": 1795955331793,
+"s": ["esneme hareketleri","esneme hareketleri ücretsiz","esneme hareketleri erkek","esneklik ve esneme hareketleri","evde esneme hareketleri"]
+},
+"esneme ha": {
+"t": 1795955330980,
+"s": ["esneme hareketleri","esneme hareketleri ücretsiz","esneme hareketleri erkek","esneklik ve esneme hareketleri","evde esneme hareketleri"]
+},
+"esneme harek": {
+"t": 1795955329563,
+"s": ["esneme hareketleri","esneme hareketleri ücretsiz","esneme hareketleri erkek","esneklik ve esneme hareketleri","evde esneme hareketleri"]
+},
+"esneme hareketleri erkek": {
+"t": 1795955327936,
+"s": ["esneme hareketleri erkek"]
+},
+"esneme hareketleri kadın": {
+"t": 1795955350924,
+"s": []
 },
 "est": {
 "t": 1794742126894,
@@ -13576,11 +13712,11 @@
 "s": ["evcilik oyunları","evcil hayvan oyunları","evcilik oyunu","evcilik","evcil hayvan bakma oyunları"]
 },
 "evcil": {
-"t": 1793530633065,
-"s": ["evcilik oyunları","evcil hayvan oyunları","evcilik oyunu","evcil hayvan bakma oyunları","evcil hayvan"]
+"t": 1795955706929,
+"s": ["evcilik oyunları","evcil hayvan oyunları","evcilik oyunu","evcilik","evcil hayvan bakma oyunları"]
 },
 "evcil ": {
-"t": 1793530632637,
+"t": 1795955704787,
 "s": ["evcil hayvan oyunları","evil nun","evcil hayvan bakma oyunları","evcil hayvan","evcil hayvan oyunu"]
 },
 "evcil h": {
@@ -13639,6 +13775,14 @@
 "t": 1795698182497,
 "s": ["evcil hayvan oyunları kedi"]
 },
+"evcil hayvan oyunları r": {
+"t": 1795955104351,
+"s": []
+},
+"evcil hayvan oyunları reklamsız": {
+"t": 1795955105646,
+"s": []
+},
 "evcil hayvan oyunları s": {
 "t": 1795698187913,
 "s": ["evcil hayvan oyunları sevgili","sanal evcil hayvan oyunları"]
@@ -13655,20 +13799,12 @@
 "t": 1795698186692,
 "s": ["evcil hayvan oyunları sevgili"]
 },
-"evcil hayvan oyunları yeni": {
-"t": 1793530020050,
-"s": []
-},
 "evd": {
 "t": 1795612832702,
 "s": ["evden kaçma oyunu","evde spor","evde spor hareketleri","evde egzersiz","evden kaçış oyunu"]
 },
-"evde": {
-"t": 1793530433669,
-"s": ["evden kaçma oyunu","evde spor","evdenim","evde spor hareketleri","evden kaçış oyunu"]
-},
 "evde ": {
-"t": 1794225401873,
+"t": 1795955385392,
 "s": ["evde spor","evde spor hareketleri","evde egzersiz","evde kas yapma hareketleri","evde dambıl çalışma programı"]
 },
 "evde p": {
@@ -13676,12 +13812,8 @@
 "s": ["evde pilates egzersizi","evde pilates","evde pilates egzersizi ücretsiz","evde pilates hareketleri ücretsiz","evde paketleme işi veren firmalar"]
 },
 "evde s": {
-"t": 1793530419995,
-"s": ["evde spor","evde spor hareketleri","evde spor yapma programı","evde spor hareketleri ücretsiz","evde sipariş"]
-},
-"evde sp": {
-"t": 1793530433240,
-"s": ["evde spor","evde spor hareketleri","evde spor yapma programı","evde spor hareketleri ücretsiz","evde spor ücretsiz"]
+"t": 1795955384992,
+"s": ["evde spor","evde spor hareketleri","evde spor yapma programı","evde spor ücretsiz","evde spor hareketleri ücretsiz"]
 },
 "evde spo": {
 "t": 1794225402277,
@@ -13772,32 +13904,32 @@
 "s": ["ezan vakti","ezan alarmı","ezan vakti lite","ezan vakti diyanet 2026","ezan saati"]
 },
 "ezan": {
-"t": 1794483618324,
-"s": ["ezan vakti","ezan alarmı","ezan programı","ezan vakti lite","ezan vakti diyanet 2026"]
+"t": 1795955435622,
+"s": ["ezan vakti","ezan alarmı","ezan vakti diyanet","ezan vakti lite","ezan vakti diyanet 2026"]
 },
 "ezan ": {
-"t": 1794483619152,
-"s": ["ezan vakti","ezan alarmı","ezan programı","ezan vakti lite","ezan vakti diyanet 2026"]
+"t": 1795955420588,
+"s": ["ezan vakti","ezan alarmı","ezan vakti diyanet","ezan vakti lite","ezan vakti diyanet 2026"]
 },
 "ezan s": {
 "t": 1795612840085,
 "s": ["ezan saati","ezan sesi","ezan saatleri","ezan saati programı indir","ezan sesi indir"]
 },
 "ezan sa": {
-"t": 1793530462088,
+"t": 1795955433595,
 "s": ["ezan saati","ezan saatleri","ezan saati programı indir","ezan saatleri indir","ezan saati pro"]
 },
 "ezan saa": {
-"t": 1793530451167,
+"t": 1795955420996,
 "s": ["ezan saati","ezan saatleri","ezan saati programı indir","ezan saatleri indir","ezan saati pro"]
 },
 "ezan saat": {
-"t": 1794225408791,
+"t": 1795955421405,
 "s": ["ezan saati","ezan saatleri","ezan saati programı indir","ezan saatleri indir","ezan saati pro"]
 },
 "ezan saati": {
-"t": 1793530450737,
-"s": ["ezan saati","ezan saati programı indir","ezan saati pro","ezan saati indir","ezan saati uygulaması"]
+"t": 1795955420193,
+"s": ["ezan saati","ezan saati programı indir","ezan saati pro","ezan saati uygulaması","ezan saati indir"]
 },
 "ezan saati ": {
 "t": 1794225409209,
@@ -14295,14 +14427,6 @@
 "t": 1793619744246,
 "s": ["fizik oyunu","fizik bulmaca oyunları","fizik oyunları","fizik düzeltme programı","fizik tabanlı oyunlar"]
 },
-"fizik b": {
-"t": 1793530500596,
-"s": ["fizik bulmaca oyunları","tyt fizik soru bankası","bilgi sarmal fizik","fizik soru bankası","fizik kimya biyoloji"]
-},
-"fizik bulmacalı ryo oyunları": {
-"t": 1793530501029,
-"s": []
-},
 "fizik oyunu": {
 "t": 1793619743838,
 "s": ["fizik oyunu","araba fizik oyunu","gerçekçi fizik oyunu","tyt fizik oyunu"]
@@ -14348,8 +14472,8 @@
 "s": ["fly challenge","fly corp","fly challenge uçak oyunları","fly car","fly cham"]
 },
 "fo": {
-"t": 1794310410482,
-"s": ["fotoğraf","fortnite","fotoğraf düzenleyici","football","fotoğrafçılık"]
+"t": 1795955351326,
+"s": ["fotoğraf","fortnite","football","fotoğraf düzenleyici","fotoğrafçılık"]
 },
 "foc": {
 "t": 1794483993052,
@@ -14496,8 +14620,8 @@
 "s": ["football wallpaper","football wallpaper 4k","football wallpaper hd","football wallpaper 3d","football wallpapers"]
 },
 "for": {
-"t": 1795003435390,
-"s": ["fortnite","forest","formula 1","ford","ford araba oyunları"]
+"t": 1795955980865,
+"s": ["fortnite","forest","formula 1","ford araba oyunları","ford"]
 },
 "for ": {
 "t": 1795003436203,
@@ -14552,36 +14676,24 @@
 "s": ["for xiaomi"]
 },
 "fork": {
-"t": 1793619293020,
-"s": ["forklift oyunları","forklift","fork n sausage","forklift oyunu","forklift tr"]
+"t": 1795955980465,
+"s": ["forklift oyunları","forklift","fork n sausage","forklift oyunu","forklift extreme"]
 },
 "forkl": {
-"t": 1793530504647,
-"s": ["forklift oyunları","forklift","forklift oyunu","forklift tr","forklift extreme"]
+"t": 1795955513806,
+"s": ["forklift oyunları","forklift","forklift oyunu","forklift extreme","forklift tr"]
+},
+"forklif": {
+"t": 1795955514210,
+"s": ["forklift oyunları","forklift","forklift oyunu","forklift extreme","forklift tr"]
 },
 "forklift": {
-"t": 1793530505959,
-"s": ["forklift oyunları","forklift","forklift oyunu","forklift tr","forklift extreme"]
+"t": 1795955514628,
+"s": ["forklift oyunları","forklift","forklift oyunu","forklift extreme","forklift tr"]
 },
 "forklift ": {
-"t": 1793530507256,
-"s": ["forklift oyunları","forklift oyunu","forklift tr","forklift extreme","forklift oyunları kamyon yükleme"]
-},
-"forklift o": {
-"t": 1793530506806,
-"s": ["forklift oyunları","forklift oyunu","forklift oyunları kamyon yükleme","forklift operatörü","forklift oyunları 2024"]
-},
-"forklift oyu": {
-"t": 1793530506383,
-"s": ["forklift oyunları","forklift oyunu","forklift oyunları kamyon yükleme","forklift oyunları 2024","forklift oyunları internetsiz"]
-},
-"forklift oyunlar": {
-"t": 1793530505513,
-"s": ["forklift oyunları","forklift oyunları kamyon yükleme","forklift oyunları 2024","forklift oyunları internetsiz","forklift oyunları 2020"]
-},
-"forklift oyunları kamyon yükleme": {
-"t": 1793530505081,
-"s": ["forklift oyunları kamyon yükleme"]
+"t": 1795955513314,
+"s": ["forklift oyunları","forklift oyunu","forklift extreme","forklift tr","forklift oyunları kamyon yükleme"]
 },
 "fors": {
 "t": 1794483703625,
@@ -14620,7 +14732,7 @@
 "s": ["fotoğraf","fotoğraf düzenleyici","fotoğrafçılık","fotoğraf kurtarma","fotoğraf netleştirici"]
 },
 "foto": {
-"t": 1794483480118,
+"t": 1795955529862,
 "s": ["fotoğraf","fotoğraf düzenleyici","fotoğrafçılık","fotoğraf kurtarma","fotoğraf netleştirici"]
 },
 "foto ": {
@@ -14628,12 +14740,12 @@
 "s": ["foto düzenleyici","foto birlestirme","foto netleştirme","foto duzenleyici","foto edit"]
 },
 "foto a": {
-"t": 1793530518539,
-"s": ["foto arka plan degistirme","foto ai","foto anomaly","foto aktarma","foto ayarlama"]
+"t": 1795955531539,
+"s": ["foto ai","foto arka plan degistirme","foto actions","foto anomaly","foto ayarlama"]
 },
 "foto ar": {
-"t": 1793530517668,
-"s": ["foto arka plan degistirme","foto arka plan bulanıklaştırma","foto arka plan silme","foto araba oyunu","foto arka plan degistirme ücretsiz"]
+"t": 1795955527830,
+"s": ["foto arka plan degistirme","foto arka plan silme","foto arka plan bulanıklaştırma","foto araba oyunu","foto araba"]
 },
 "foto ara": {
 "t": 1793964041150,
@@ -14684,55 +14796,43 @@
 "s": ["fotoğraf düzenleyici","fotoğraf kurtarma","fotoğraf albümü","fotoğraf netleştirici","fotoğraf gizleyici"]
 },
 "fotoğraf a": {
-"t": 1793530527900,
-"s": ["fotoğraf albümü","fotoğraf arka plan değiştirme","fotoğraf aktarma","fotoğraf araçları","fotoğraf arka plan bulanıklaştırma"]
+"t": 1795955548036,
+"s": ["fotoğraf albümü","fotoğraf aktarma","fotoğraf arka plan değiştirme","fotoğraf araçları","fotoğraf arka plan silme"]
 },
 "fotoğraf ak": {
 "t": 1794047797849,
 "s": ["fotoğraf aktarma","fotoğraf aktarma programı","fotoğraf aktarma uygulaması","fotoğraf aktar","fotoğraf aktarıcı"]
 },
 "fotoğraf ar": {
-"t": 1793530529190,
-"s": ["fotoğraf arka plan değiştirme","fotoğraf araçları","fotoğraf arka plan bulanıklaştırma","fotoğraf arka plan silme","fotoğraf arka plan"]
-},
-"fotoğraf ark": {
-"t": 1793530528758,
-"s": ["fotoğraf arka plan değiştirme","fotoğraf arka plan bulanıklaştırma","fotoğraf arka plan silme","fotoğraf arka plan","fotoğraf arka plan değiştirme ücretsiz"]
-},
-"fotoğraf arka plan silme": {
-"t": 1793530528332,
-"s": ["fotoğraf arka plan silme","silmek fotoğraf arka plan"]
-},
-"fotoğraf b": {
-"t": 1793530537820,
-"s": ["fotoğraf birleştirme","fotoğraf birlestirme programlari","fotoğraf bulanıklaştırma","fotoğraf birleştirme programı","fotoğraf boyutlandırma"]
-},
-"fotoğraf bu": {
-"t": 1793530538251,
-"s": ["fotoğraf bulanıklaştırma","fotoğraf bulaniklastirma","fotoğraf bulma","fotoğraf bulanık giderici","fotoğraf buyutme"]
+"t": 1795955547508,
+"s": ["fotoğraf arka plan değiştirme","fotoğraf araçları","fotoğraf arka plan silme","fotoğraf arka plan bulanıklaştırma","fotoğraf arkası bulanıklaştırma"]
 },
 "fotoğraf bul": {
-"t": 1793530537400,
-"s": ["fotoğraf bulanıklaştırma","fotoğraf bulaniklastirma","fotoğraf bulma","fotoğraf bulanık giderici","fotoğraf bulanıklaştırma efekti"]
+"t": 1795955559141,
+"s": ["fotoğraf bulanıklaştırma","fotoğraf bulaniklastirma","fotoğraf bulma","fotoğraf bulma uygulamaları","fotoğraf bulanık giderici"]
 },
 "fotoğraf bula": {
-"t": 1793530536108,
-"s": ["fotoğraf bulanıklaştırma","fotoğraf bulaniklastirma","fotoğraf bulanık giderici","fotoğraf bulanıklığı giderme","fotoğraf bulanıklaştırma ücretsiz"]
+"t": 1795955563604,
+"s": ["fotoğraf bulanıklaştırma","fotoğraf bulaniklastirma","fotoğraf bulanık giderici","fotoğraf bulanıklaştırma efekti","fotoğraf bulanıklaştırma programı"]
+},
+"fotoğraf bulan": {
+"t": 1795955561828,
+"s": ["fotoğraf bulanıklaştırma","fotoğraf bulaniklastirma","fotoğraf bulanık giderici","fotoğraf bulanıklaştırma efekti","fotoğraf bulanıklaştırma programı"]
 },
 "fotoğraf bulanı": {
 "t": 1793963749600,
 "s": ["fotoğraf bulanıklaştırma","fotoğraf bulanık giderici","fotoğraf bulanıklığı giderme","fotoğraf bulanıklaştırma ücretsiz","fotoğraf bulanıklaştırma efekti"]
 },
 "fotoğraf bulanık": {
-"t": 1793530536968,
-"s": ["fotoğraf bulanıklaştırma","fotoğraf bulanık giderici","fotoğraf bulanıklığı giderme","fotoğraf bulanıklaştırma ücretsiz","fotoğraf bulanıklaştırma efekti"]
+"t": 1795955561426,
+"s": ["fotoğraf bulanıklaştırma","fotoğraf bulanık giderici","fotoğraf bulanıklaştırma efekti","fotoğraf bulanıklaştırma programı","fotoğraf bulanıklığı giderme"]
 },
 "fotoğraf bulanıkl": {
 "t": 1793963749192,
 "s": ["fotoğraf bulanıklaştırma","fotoğraf bulanıklığı giderme","fotoğraf bulanıklaştırma ücretsiz","fotoğraf bulanıklaştırma efekti","fotoğraf bulanıklaştırma programı"]
 },
 "fotoğraf bulanıklaştırma efekti": {
-"t": 1793530536539,
+"t": 1795955561023,
 "s": ["fotoğraf bulanıklaştırma efekti"]
 },
 "fotoğraf bulanıklaştırma programı": {
@@ -14759,41 +14859,37 @@
 "t": 1795612848993,
 "s": ["fotoğraf düzenleyici","fotoğraf düzenleme","fotoğraf duzenleyici","fotoğraf düzenleyici ücretsiz","fotoğraf düzenleyici program"]
 },
+"fotoğraf dü": {
+"t": 1795955622814,
+"s": ["fotoğraf düzenleyici","fotoğraf düzenleme","fotoğraf düzenleyici ücretsiz","fotoğraf düzenleyici program","fotoğraf düzenleme uygulaması"]
+},
 "fotoğraf düze": {
-"t": 1794225418057,
-"s": ["fotoğraf düzenleyici","fotoğraf düzenleme","fotoğraf düzenleyici ücretsiz","fotoğraf düzenleyici program","fotoğraf düzenleyici efektli"]
+"t": 1795955585131,
+"s": ["fotoğraf düzenleyici","fotoğraf düzenleme","fotoğraf düzenleyici ücretsiz","fotoğraf düzenleyici program","fotoğraf düzenleme uygulaması"]
 },
 "fotoğraf düzenl": {
-"t": 1794225418464,
-"s": ["fotoğraf düzenleyici","fotoğraf düzenleme","fotoğraf düzenleyici ücretsiz","fotoğraf düzenleyici program","fotoğraf düzenleyici efektli"]
+"t": 1795955585533,
+"s": ["fotoğraf düzenleyici","fotoğraf düzenleme","fotoğraf düzenleyici ücretsiz","fotoğraf düzenleyici program","fotoğraf düzenleme uygulaması"]
 },
 "fotoğraf düzenle": {
-"t": 1794225418870,
-"s": ["fotoğraf düzenleyici","fotoğraf düzenleme","fotoğraf düzenleyici ücretsiz","fotoğraf düzenleyici program","fotoğraf düzenleyici efektli"]
+"t": 1795955585933,
+"s": ["fotoğraf düzenleyici","fotoğraf düzenleme","fotoğraf düzenleyici ücretsiz","fotoğraf düzenleyici program","fotoğraf düzenleme uygulaması"]
 },
 "fotoğraf düzenlem": {
-"t": 1794225417652,
-"s": ["fotoğraf düzenleme","fotoğraf düzenleme uygulaması","fotoğraf düzenleme ücretsiz","fotoğraf düzenleme programı","fotoğraf düzenleme yapay zeka"]
+"t": 1795955584729,
+"s": ["fotoğraf düzenleme","fotoğraf düzenleme uygulaması","fotoğraf düzenleme ücretsiz","fotoğraf düzenleme programı","fotoğraf düzenleme uygulaması ücretsiz"]
 },
 "fotoğraf düzenleme": {
-"t": 1793530571982,
-"s": ["fotoğraf düzenleme","fotoğraf düzenleme uygulaması","fotoğraf düzenleme ücretsiz","fotoğraf düzenleme programı","fotoğraf düzenleme yapay zeka"]
+"t": 1795955610651,
+"s": ["fotoğraf düzenleme","fotoğraf düzenleme uygulaması","fotoğraf düzenleme ücretsiz","fotoğraf düzenleme programı","fotoğraf düzenleme uygulaması ücretsiz"]
 },
 "fotoğraf düzenleme ": {
-"t": 1793530572413,
-"s": ["fotoğraf düzenleme uygulaması","fotoğraf düzenleme ücretsiz","fotoğraf düzenleme programı","fotoğraf düzenleme yapay zeka","fotoğraf düzenleme uygulaması ücretsiz"]
+"t": 1795955611070,
+"s": ["fotoğraf düzenleme uygulaması","fotoğraf düzenleme ücretsiz","fotoğraf düzenleme programı","fotoğraf düzenleme uygulaması ücretsiz","fotoğraf düzenleme yapay zeka"]
 },
 "fotoğraf düzenleme u": {
-"t": 1793530571562,
-"s": ["fotoğraf düzenleme uygulaması","fotoğraf düzenleme uygulaması ücretsiz","fotoğraf düzenleme uygulamaları","fotoğraf düzenleme uygulama","yapay zeka fotoğraf düzenleme ucretsiz"]
-},
-"fotoğraf düzenleme uygul": {
-"t": 1793530571137,
-"s": ["fotoğraf düzenleme uygulaması","fotoğraf düzenleme uygulaması ücretsiz","fotoğraf düzenleme uygulamaları","fotoğraf düzenleme uygulama","yapay zeka fotoğraf düzenleme uygulaması"]
-},
-"fotoğraf düzenleme uygulamaları": {
-"t": 1793530570706,
-"s": ["fotoğraf düzenleme uygulamaları"]
+"t": 1795955610222,
+"s": ["fotoğraf düzenleme uygulaması","fotoğraf düzenleme uygulaması ücretsiz","fotoğraf düzenleme uygulamaları","fotoğraf düzenleme uygulamasi","yapay zeka fotoğraf düzenleme ucretsiz"]
 },
 "fotoğraf e": {
 "t": 1795529068363,
@@ -14878,10 +14974,6 @@
 "fotoğraf kalites": {
 "t": 1795867817185,
 "s": ["fotoğraf kalitesi arttırma","fotoğraf kalitesini arttırma","fotoğraf kalitesi düşürme","fotoğraf kalitesi","fotoğraf kalitesi artırma ücretsiz"]
-},
-"fotoğraf kalitesi artırma ücretsiz": {
-"t": 1793530584896,
-"s": []
 },
 "fotoğraf kalitesin": {
 "t": 1793963772529,
@@ -15000,8 +15092,8 @@
 "s": ["funny food","funny smiles live wallpaper","funny","funny filters","funny camera"]
 },
 "fut": {
-"t": 1793530615474,
-"s": ["futbol oyunları","futbol","futbol kariyer","futbol oyunları 2023","futbol futbol"]
+"t": 1795955680893,
+"s": ["futbol oyunları","futbol","futbol kariyer","futbol kariyer oyunu","futbolcu kariyer oyunu"]
 },
 "futb": {
 "t": 1794830020921,
@@ -15035,6 +15127,14 @@
 "t": 1795090064117,
 "s": ["futbol dövüş oyunları","futbol dövüş oyunu","futbol dövüş","dövüşlü futbol","dövüşlü futbol oyunları"]
 },
+"futbol kartı m": {
+"t": 1795955106051,
+"s": []
+},
+"futbol kartı market oyunu": {
+"t": 1795955107845,
+"s": []
+},
 "futbol log": {
 "t": 1794483911323,
 "s": ["futbol logo tasarım programı","futbol logo 2026","futbol logo bilmece","futbol logo","futbol logo boyama oyunları"]
@@ -15060,8 +15160,8 @@
 "s": ["futbol market oyunu","futbol kariyer","futbol market oyunları","futbol kariyer oyunu","futbol kariyeri"]
 },
 "futbol o": {
-"t": 1795090104723,
-"s": ["futbol oyunları","futbol oyunları 2027","futbol oyunu futbol oyunu","futbol oyunlari","futbol oyunları kariyer"]
+"t": 1795955698419,
+"s": ["futbol oyunları","futbol oyunu futbol oyunu","futbol oyunları kariyer","futbol oyunu 2026","futbol oyunlari"]
 },
 "futbol öğren": {
 "t": 1795176355797,
@@ -15072,12 +15172,12 @@
 "s": []
 },
 "futbol oy": {
-"t": 1795090066655,
-"s": ["futbol oyunları","futbol oyunları 2027","futbol oyunu futbol oyunu","futbol oyunlari","futbol oyunları kariyer"]
+"t": 1795955647705,
+"s": ["futbol oyunları","futbol oyunu futbol oyunu","futbol oyunları kariyer","futbol oyunu 2026","futbol oyunlari"]
 },
 "futbol oyu": {
-"t": 1795090105128,
-"s": ["futbol oyunları","futbol oyunları 2027","futbol oyunu futbol oyunu","futbol oyunlari","futbol oyunları kariyer"]
+"t": 1795955663212,
+"s": ["futbol oyunları","futbol oyunu futbol oyunu","futbol oyunları kariyer","futbol oyunu 2026","futbol oyunlari"]
 },
 "futbol oyun": {
 "t": 1795090105546,
@@ -15088,44 +15188,44 @@
 "s": ["futbol oyunları","futbol oyunları 2027","futbol oyunlari","futbol oyunları kariyer","futbol oyunları futbol oyunları"]
 },
 "futbol oyunla": {
-"t": 1795090067055,
-"s": ["futbol oyunları","futbol oyunları 2027","futbol oyunlari","futbol oyunları kariyer","futbol oyunları futbol oyunları"]
+"t": 1795955648107,
+"s": ["futbol oyunları","futbol oyunları kariyer","futbol oyunlari","futbol oyunları futbol oyunları","futbol oyunlar"]
 },
 "futbol oyunlar": {
-"t": 1795090069386,
-"s": ["futbol oyunları","futbol oyunları 2027","futbol oyunlari","futbol oyunları kariyer","futbol oyunları futbol oyunları"]
+"t": 1795955648905,
+"s": ["futbol oyunları","futbol oyunları kariyer","futbol oyunlari","futbol oyunları futbol oyunları","futbol oyunlar"]
 },
 "futbol oyunları": {
-"t": 1795090067459,
-"s": ["futbol oyunları","futbol oyunları 2027","futbol oyunları kariyer","futbol oyunları futbol oyunları","futbol oyunları 2020 internetsiz"]
+"t": 1795955648505,
+"s": ["futbol oyunları","futbol oyunları kariyer","futbol oyunları futbol oyunları","futbol oyunları 2020 internetsiz","futbol oyunları 2026 internetsiz"]
 },
 "futbol oyunları ": {
-"t": 1795090067863,
-"s": ["futbol oyunları 2026","futbol oyunları 2027","futbol oyunları kariyer","futbol oyunları futbol oyunları","futbol oyunları 2020 internetsiz"]
+"t": 1795955662414,
+"s": ["futbol oyunları 2026","futbol oyunları kariyer","futbol oyunları futbol oyunları","futbol oyunları 2020 internetsiz","futbol oyunları 2026 internetsiz"]
 },
 "futbol oyunları 2": {
-"t": 1793530595739,
-"s": ["futbol oyunları 2026","futbol oyunları 2022","futbol oyunları 2023","futbol oyunları 2027","futbol oyunları 2020 internetsiz"]
+"t": 1795955647306,
+"s": ["futbol oyunları 2026","futbol oyunları 2026 internetsiz","futbol oyunları 2020 internetsiz","futbol oyunları 2027 internetsiz","futbol oyunları 2026 fifa"]
 },
 "futbol oyunları 20": {
-"t": 1793530595281,
-"s": ["futbol oyunları 2026","futbol oyunları 2022","futbol oyunları 2023","futbol oyunları 2027","futbol oyunları 2020 internetsiz"]
+"t": 1795955663619,
+"s": ["futbol oyunları 2026","futbol oyunları 2026 internetsiz","futbol oyunları 2020 internetsiz","futbol oyunları 2027 internetsiz","futbol oyunları 2026 fifa"]
 },
-"futbol oyunları 2020": {
-"t": 1793530594861,
-"s": ["futbol oyunları 2020 internetsiz","futbol oyunları 2020","futbol oyunları 2020 internetsiz fifa","futbol oyunları 2020 internetsiz 2 kişilik"]
-},
-"futbol oyunları 2020 int": {
-"t": 1793530594425,
-"s": ["futbol oyunları 2020 internetsiz","futbol oyunları 2020 internetsiz fifa","futbol oyunları 2020 internetsiz 2 kişilik"]
-},
-"futbol oyunları 2020 internetsiz": {
-"t": 1793530593580,
-"s": ["futbol oyunları 2020 internetsiz","futbol oyunları 2020 internetsiz fifa","futbol oyunları 2020 internetsiz 2 kişilik"]
+"futbol oyunları 202": {
+"t": 1795955664372,
+"s": ["futbol oyunları 2026","futbol oyunları 2026 internetsiz","futbol oyunları 2020 internetsiz","futbol oyunları 2027 internetsiz","futbol oyunları 2026 fifa"]
 },
 "futbol oyunları 2022": {
-"t": 1793530608173,
-"s": ["futbol oyunları 2022","futbol oyunları 2022 süper lig","futbol oyunları 2022 internetsiz süper lig","futbol oyunları 2022 dünya kupası","futbol oyunları 2022 internetsiz"]
+"t": 1795955662815,
+"s": ["futbol oyunları 2022","futbol oyunları 2022 süper lig","futbol oyunları 2022 internetsiz süper lig","futbol oyunları 2022 internetsiz","futbol oyunları 2022 dünya kupası"]
+},
+"futbol oyunları 2023": {
+"t": 1795955682644,
+"s": ["futbol oyunları 2023","futbol oyunları 2023 süper lig","futbol oyunları 2023 internetsiz","futbol oyunları 2023 internetsiz süper lig","futbol oyunları 2023 pes"]
+},
+"futbol oyunları 2027": {
+"t": 1795955699904,
+"s": ["futbol oyunları 2027","futbol oyunları 2027 internetsiz","futbol oyunları 2027 yeni","futbol oyunları 2027 erken erişim","futbol oyunları 2027 süper lig"]
 },
 "futbol oyunları a": {
 "t": 1795090066143,
@@ -15355,6 +15455,30 @@
 "t": 1795176203370,
 "s": ["futbol sektirme oyunu","futbol security","futbol serbest vuruş oyunları","futbol sektirme","futbol sektirme oyunları"]
 },
+"futbol takımı": {
+"t": 1795955109162,
+"s": ["futbol takımı kurma oyunları","futbol takımı kurma oyunu","futbol takımı","futbol takımı kurma","futbol takımı bilmece"]
+},
+"futbol takımı ": {
+"t": 1795955108243,
+"s": ["futbol takımı kurma oyunları","futbol takımı kurma oyunu","futbol takımı kurma","futbol takımı bilmece","futbol takımı yönetme oyunu"]
+},
+"futbol takımı b": {
+"t": 1795955110384,
+"s": ["futbol takımı bilmece","futbol takımı boyama","futbol takımı boyama oyunu","futbol takımı başkanı olma oyunu","futbol takımı bilme"]
+},
+"futbol takımı boy": {
+"t": 1795955109989,
+"s": ["futbol takımı boyama","futbol takımı boyama oyunu","futbol takımı boyaması","futbol takımı boyama oyunları"]
+},
+"futbol takımı boyama": {
+"t": 1795955109580,
+"s": ["futbol takımı boyama","futbol takımı boyama oyunu","futbol takımı boyaması","futbol takımı boyama oyunları"]
+},
+"futbol takımı boyama oyunu": {
+"t": 1795955108651,
+"s": ["futbol takımı boyama oyunu"]
+},
 "futbol takımın": {
 "t": 1794829790521,
 "s": ["futbol takımının 26","kendi futbol takımını kur","futbol kendi takımını kurma"]
@@ -15391,20 +15515,12 @@
 "t": 1795697914558,
 "s": ["futbolcu boyama","futbolcu boyama oyunu","futbolcu boyama oyunları","futbolcu boyaması","futbolcu boyamaları"]
 },
-"futbolcu çizi": {
-"t": 1793530020477,
-"s": ["futbolcu çizimi uygulaması","futbolcu çizimi","futbolcu çizimleri","futbolcu çizim","futbolcu çizim uygulaması"]
-},
-"futbolcu çizim oyunu": {
-"t": 1793530020902,
+"futbolcu kart m": {
+"t": 1795955114727,
 "s": []
 },
-"futbolcu marke": {
-"t": 1793530021330,
-"s": ["futbolcu kartı marketi"]
-},
-"futbolcu market oyunu": {
-"t": 1793530021767,
+"futbolcu kart market oyunu": {
+"t": 1795955115133,
 "s": []
 },
 "g": {
@@ -15508,12 +15624,16 @@
 "s": ["gazete manşetleri","gazete oku","gazete bulmacalari","gazete bulmaca","gazete oksijen"]
 },
 "gazete k": {
-"t": 1793619201631,
-"s": ["gazete keyfi","gazete keyfi indir","gazete köşe yazarları","gazete kelime bulmaca","gazete köşe yazıları oku"]
+"t": 1795955841075,
+"s": ["gazete keyfi","gazete köşe yazarları","gazete köşe yazıları oku","gazete keyfi indir","gazete kelime oyunu"]
 },
 "gazete kelime bu": {
 "t": 1793619201230,
 "s": ["gazete kelime bulmaca"]
+},
+"gazete kelime bulmaca": {
+"t": 1795955841476,
+"s": ["kelime bulmaca gazete"]
 },
 "ge": {
 "t": 1795612861767,
@@ -15536,8 +15656,8 @@
 "s": ["gebelik takibi","gebelik takibi en çok indirilen","gebelik testi parmak izi","gebelik","gebelik takvimi"]
 },
 "gebelik": {
-"t": 1793530644668,
-"s": ["gebelik takibi","gebelik takibi en çok indirilen","gebelik testi parmak izi","gebelik","gebelik takvimi"]
+"t": 1795955723075,
+"s": ["gebelik takibi","gebelik takibi en çok indirilen","gebelik testi parmak izi","gebelik","gebelik testi"]
 },
 "gebelik ": {
 "t": 1794047643140,
@@ -15548,19 +15668,19 @@
 "s": ["gebelik takibi","gebelik takibi en çok indirilen","gebelik testi parmak izi","gebelik takvimi","gebelik testi"]
 },
 "gebelik ta": {
-"t": 1793530645099,
+"t": 1795955725085,
 "s": ["gebelik takibi","gebelik takibi en çok indirilen","gebelik takvimi","gebelik takip","gebelik takibim"]
 },
 "gebelik tak": {
-"t": 1793963784156,
+"t": 1795955745362,
 "s": ["gebelik takibi","gebelik takibi en çok indirilen","gebelik takvimi","gebelik takip","gebelik takibim"]
 },
 "gebelik taki": {
-"t": 1794225432127,
+"t": 1795955725488,
 "s": ["gebelik takibi","gebelik takibi en çok indirilen","gebelik takip","gebelik takibim","gebelik takibi ücretsiz"]
 },
 "gebelik takib": {
-"t": 1794225440885,
+"t": 1795955722677,
 "s": ["gebelik takibi","gebelik takibi en çok indirilen","gebelik takibim","gebelik takibi ücretsiz","gebelik takibi en çok indirilen ücretsiz"]
 },
 "gebelik takibi": {
@@ -15587,17 +15707,9 @@
 "t": 1794225441712,
 "s": ["gebelik takibi ucretsiz"]
 },
-"gebelik takibi ücr": {
-"t": 1793530656512,
-"s": ["gebelik takibi ücretsiz","gün gün gebelik takibi ücretsiz"]
-},
 "gebelik takibi ucretsiz": {
 "t": 1794225441301,
 "s": ["gebelik takibi ucretsiz"]
-},
-"gebelik takibi ücretsiz": {
-"t": 1793530656085,
-"s": ["gebelik takibi ücretsiz","gün gün gebelik takibi ücretsiz"]
 },
 "gel": {
 "t": 1793963785270,
@@ -15627,10 +15739,6 @@
 "t": 1793963786925,
 "s": ["gelir idaresi baskanligi","gelir gider hesaplama","gelir gider","gelir gider programi","gelir gider programi ücretsiz"]
 },
-"gelir ": {
-"t": 1793530667175,
-"s": ["gelir idaresi baskanligi","gelir gider hesaplama","gelir gider","gelir gider programi","gelir gider programi ücretsiz"]
-},
 "gelir g": {
 "t": 1794047800254,
 "s": ["gelir gider hesaplama","gelir gider","gelir gider programi","gelir gider programi ücretsiz","gelir gider takip"]
@@ -15640,16 +15748,24 @@
 "s": ["gelir gider hesaplama","gelir gider","gelir gider programi","gelir gider programi ücretsiz","gelir gider takip"]
 },
 "gelir gid": {
-"t": 1793530667613,
-"s": ["gelir gider hesaplama","gelir gider","gelir gider programi","gelir gider programi ücretsiz","gelir gider takip"]
-},
-"gelir gider": {
-"t": 1793530668037,
+"t": 1795955763375,
 "s": ["gelir gider hesaplama","gelir gider","gelir gider programi","gelir gider programi ücretsiz","gelir gider takip"]
 },
 "gelir gider ": {
-"t": 1793530666748,
-"s": ["gelir gider hesaplama","gelir gider programi","gelir gider programi ücretsiz","gelir gider takip","gelir gider takibi"]
+"t": 1795955762562,
+"s": ["gelir gider hesaplama","gelir gider programi","gelir gider programi ücretsiz","gelir gider takip","gelir gider pro"]
+},
+"gelir gider t": {
+"t": 1795955764877,
+"s": ["gelir gider takip","gelir gider takibi","gelir gider tablosu","gelir gider takip bütçe","aylık gelir gider tablosu"]
+},
+"gelir gider ta": {
+"t": 1795955764476,
+"s": ["gelir gider takip","gelir gider takibi","gelir gider tablosu","gelir gider takip bütçe","aylık gelir gider tablosu"]
+},
+"gelir gider takibi": {
+"t": 1795955762965,
+"s": ["gelir gider takibi"]
 },
 "geliş": {
 "t": 1794653454957,
@@ -15700,28 +15816,28 @@
 "s": ["geometry dash","geometry dash world","geometrik taş","geometride","geometry dash 3d"]
 },
 "geometr": {
-"t": 1793530681932,
-"s": ["geometry dash","geometry","geometry dash world","geometrik","geometry dash lite"]
+"t": 1795955782828,
+"s": ["geometry dash","geometry dash world","geometrik taş","geometry dash 3d","geometri ders"]
 },
 "geometri": {
 "t": 1794047803308,
 "s": ["geometri","geometrik","geometrik taş","geometride","geometri ders"]
 },
 "geometrik ": {
-"t": 1793530682361,
-"s": ["geometrik taş","geometrik dans","geometrik oyunu","geometrik şekiller","geometrik cisimler"]
+"t": 1795955783236,
+"s": ["geometrik taş","geometrik dans","geometrik oyunu","geometrik ders","geometrik 5"]
 },
 "geometrik d": {
-"t": 1794047645442,
-"s": ["geometry dash","geometrik dans","geometrik ders","geometrik daş","geometrik değiş"]
+"t": 1795955784090,
+"s": ["geometry dash","geometrik dans","geometrik ders","geometrik değiş","geometrik days"]
 },
 "geometrik da": {
-"t": 1793530682791,
-"s": ["geometry dash","geometrik dans","geometrik days","geometrik daş","geometrik dans lite"]
+"t": 1795955783643,
+"s": ["geometry dash","geometrik dans","geometrik days","geometrik daş","geometrik dans oyunu"]
 },
 "geometrik dan": {
-"t": 1793530681510,
-"s": ["geometrik dans","geometrik dans lite","geometrik danslar","geometrik dans oyunu","geometrik dansite"]
+"t": 1795955780926,
+"s": ["geometrik dans","geometrik dans oyunu","geometrik dans lite","geometrik danslar","geometrik dansite"]
 },
 "geometrik dans": {
 "t": 1794047803713,
@@ -15740,56 +15856,44 @@
 "s": []
 },
 "geometry": {
-"t": 1794829859602,
+"t": 1795955808579,
 "s": ["geometry dash","geometry dash world","geometry dash 3d","geometry dash subzero","geometry lite"]
 },
 "geometry ": {
 "t": 1794829860010,
 "s": ["geometry dash","geometry dash world","geometry dash 3d","geometry dash subzero","geometry lite"]
 },
-"geometry d": {
-"t": 1793530696127,
-"s": ["geometry dash","geometry dash world","geometry dash lite","geometry dash subzero","geometry dash 3d"]
-},
 "geometry das": {
-"t": 1793963791288,
-"s": ["geometry dash","geometry dash world","geometry dash 3d","geometry dash subzero","geometry dash 2"]
+"t": 1795955810791,
+"s": ["geometry dash","geometry dash world","geometry dash 3d","geometry dash subzero","geometry dash breeze"]
 },
 "geometry dash ": {
-"t": 1793963791701,
-"s": ["geometry dash world","geometry dash lite","geometry dash 3d","geometry dash subzero","geometry dash 2"]
+"t": 1795955813569,
+"s": ["geometry dash lite","geometry dash world","geometry dash 3d","geometry dash subzero","geometry dash breeze"]
 },
 "geometry dash o": {
-"t": 1793530695232,
-"s": ["geometry dash original","geometry dash oyunları","geometry dash ok","geometry dash online","geometry dash odyssey"]
+"t": 1795955813971,
+"s": ["geometry dash original","geometry dash oyunları","geometry dash oyunu","geometry dash online","geometry dash ok"]
 },
 "geometry dash oy": {
-"t": 1793530696985,
+"t": 1795955808170,
 "s": ["geometry dash oyunları","geometry dash oyunu","geometry dash benzeri oyunlar","geometry dash bütün oyunları"]
-},
-"geometry dash oyu": {
-"t": 1793530696555,
-"s": ["geometry dash oyunları","geometry dash oyunu","geometry dash benzeri oyunlar","geometry dash bütün oyunları"]
-},
-"geometry dash oyunu": {
-"t": 1793530695667,
-"s": ["geometry dash oyunu"]
 },
 "geometry v": {
 "t": 1794829858793,
 "s": ["geometry vibes","geometry vibes 3d","geometry vibes game","geometry vibes x ball","geometry vibe"]
 },
 "ger": {
-"t": 1794484000744,
-"s": ["gerçek minecraft","gerçekçi araba oyunları","gerçek roblox","gerçekçi oyunlar","gerçekçi güvercin oyunu"]
+"t": 1795955752624,
+"s": ["gerçek minecraft","gerçekçi araba oyunları","gerçekçi oyunlar","gerçek roblox","gerçekçi minecraft"]
 },
 "gerçe": {
 "t": 1795697920319,
 "s": ["gerçek minecraft","gerçekçi araba oyunları","gerçekçi oyunlar","gerçek roblox","gerçekçi minecraft"]
 },
 "gerçek": {
-"t": 1795176215887,
-"s": ["gerçek minecraft","gerçekçi araba oyunları","gerçekçi oyunlar","gerçek roblox","gerçekçi güvercin oyunu"]
+"t": 1795955853404,
+"s": ["gerçek minecraft","gerçekçi araba oyunları","gerçekçi oyunlar","gerçek roblox","gerçekçi minecraft"]
 },
 "gerçek ": {
 "t": 1795176209510,
@@ -15826,14 +15930,6 @@
 "gerçek beb": {
 "t": 1795697919920,
 "s": ["gerçek bebek oyunu","gerçek bebek oyunları","gerçek bebek","gerçek bebek bakma oyunu","gerçek sarı bebek"]
-},
-"gerçek çizim ": {
-"t": 1793530022200,
-"s": []
-},
-"gerçek çizim oyunu": {
-"t": 1793530022656,
-"s": []
 },
 "gerçek d": {
 "t": 1795176211917,
@@ -15896,8 +15992,8 @@
 "s": ["gerçekçi araba oyunları","gerçekçi oyunlar","gerçekçi güvercin oyunu","gerçekçi minecraft","gerçekçi araba oyunu"]
 },
 "gerçekçi ": {
-"t": 1795176216292,
-"s": ["gerçekçi araba oyunları","gerçekçi oyunlar","gerçekçi güvercin oyunu","gerçekçi minecraft","gerçekçi araba oyunu"]
+"t": 1795955855340,
+"s": ["gerçekçi araba oyunları","gerçekçi oyunlar","gerçekçi minecraft","gerçekçi araba oyunu","gerçekçi motor oyunları"]
 },
 "gerçekçi ara": {
 "t": 1795347937768,
@@ -15914,14 +16010,6 @@
 "gerçekçi araba d": {
 "t": 1795347936949,
 "s": ["gerçekçi araba drift oyunları","gerçekçi araba drift oyunu","dünyanın en gerçekçi araba oyunları","dünyanın en gerçekçi araba oyunu","dünyadaki en gerçekçi araba oyunları"]
-},
-"gerçekçi çizi": {
-"t": 1793530023081,
-"s": ["gerçekçi çizim oyunları","gerçekçi çizim"]
-},
-"gerçekçi çizim oyunu": {
-"t": 1793530023538,
-"s": []
 },
 "gerçekçi d": {
 "t": 1795176214633,
@@ -15940,12 +16028,12 @@
 "s": ["gerçekçi drift oyunları","dünyanın en gerçekçi drift oyunları","gerçekçi drift araba oyunları"]
 },
 "gerçekçi f": {
-"t": 1793619212945,
-"s": ["gerçekçi futbol oyunları","gerçekçi futbol oyunu","gerçekçi futbol","gerçekçi fps oyunları","gerçekçi fps"]
+"t": 1795955855743,
+"s": ["gerçekçi futbol oyunları","gerçekçi futbol oyunu","gerçekçi futbol","gerçekçi fizik oyunu","gerçekçi futbol kariyer oyunu"]
 },
 "gerçekçi fi": {
-"t": 1793619214152,
-"s": ["gerçekçi fiat araba oyunları","gerçekçi fizik oyunu","gerçekçi fiat doblo oyunları","gerçekçi fizik oyunları","gerçekçi fiat egea oyunu"]
+"t": 1795955852779,
+"s": ["gerçekçi fizik oyunu","gerçekçi fizik oyunları","gerçekçi fizik araba oyunu","gerçekçi fifa","gerçekçi fiat egea oyunu"]
 },
 "gerçekçi fiz": {
 "t": 1793619213755,
@@ -16004,24 +16092,24 @@
 "s": ["gerçekçi park etme oyunu","araba park etme oyunu gerçekçi"]
 },
 "geri": {
-"t": 1794484000322,
-"s": ["getir","geri dönüşüm kutusu","geri sayım","geri gelir","geri dönüşüm"]
+"t": 1795955752217,
+"s": ["getir","geri dönüşüm kutusu","geri sayım","geri dönüşüm","geri dönüşüm uygulaması"]
 },
 "geri ": {
-"t": 1793619223697,
-"s": ["geri dönüşüm kutusu","geri sayım","geri gelir","geri dönüşüm","geri sayım ve gün sayacı"]
+"t": 1795955876125,
+"s": ["geri dönüşüm kutusu","geri sayım","geri dönüşüm","geri dönüşüm uygulaması","geri gelir"]
 },
 "geri s": {
 "t": 1795529076105,
 "s": ["geri sayım","geri sayım ve gün sayacı","geri sayim","geri sayım widget","geri sayım sayacı"]
 },
 "geri sa": {
-"t": 1793619224106,
-"s": ["geri sayım","geri sayım ve gün sayacı","geri sayim","geri sayım widget","geri sayim gun sayaci"]
+"t": 1795955876519,
+"s": ["geri sayım","geri sayım ve gün sayacı","geri sayim","geri sarma uygulaması","geri sayim gun sayaci"]
 },
 "geri say": {
-"t": 1793619224513,
-"s": ["geri sayım","geri sayım ve gün sayacı","geri sayim","geri sayım widget","geri sayim gun sayaci"]
+"t": 1795955876928,
+"s": ["geri sayım","geri sayım ve gün sayacı","geri sayim","geri sayim gun sayaci","geri sayım widget"]
 },
 "geri sayı": {
 "t": 1795529076506,
@@ -16068,7 +16156,7 @@
 "s": ["gif maker","gif yapma programı","gif yapma","gif uygulaması","gif youtube"]
 },
 "gif y": {
-"t": 1794225449700,
+"t": 1795955894727,
 "s": ["gif yapma programı","gif yapma","gif youtube","gif yapma programı ücretsiz","gif yapma uygulaması"]
 },
 "gif ya": {
@@ -16116,27 +16204,27 @@
 "s": ["gitar akort program","github","gitar","gitar akor","gitar oyunu"]
 },
 "gita": {
-"t": 1793619275328,
-"s": ["gitar akort program","gitar","gitar akor","gitar oyunu","gitar akort"]
+"t": 1795955957107,
+"s": ["gitar akort program","gitar","gitar oyunu","gitar akor","gitar akort"]
 },
 "gitar ": {
-"t": 1794225457001,
-"s": ["gitar akort program","gitar akor","gitar oyunu","gitar akort","gitar oyunları"]
+"t": 1795955929228,
+"s": ["gitar akort program","gitar oyunu","gitar akor","gitar akort","gitar oyunları"]
 },
 "gitar a": {
-"t": 1793619261889,
-"s": ["gitar akort program","gitar akor","gitar akort","gitar akort programı","gitar akord"]
+"t": 1795955956700,
+"s": ["gitar akort program","gitar akor","gitar akort","gitar akort programı","gitar akor ayarlama"]
 },
 "gitar ako": {
-"t": 1794225457406,
+"t": 1795955929624,
 "s": ["gitar akort program","gitar akor","gitar akort","gitar akort programı","gitar akor ayarlama"]
 },
 "gitar akor": {
-"t": 1793619263918,
-"s": ["gitar akort program","gitar akor","gitar akort","gitar akort programı","gitar akord"]
+"t": 1795955930025,
+"s": ["gitar akort program","gitar akor","gitar akort","gitar akort programı","gitar akor ayarlama"]
 },
 "gitar akort": {
-"t": 1794225457820,
+"t": 1795955928824,
 "s": ["gitar akort program","gitar akort","gitar akort programı","gitar akort uygulaması","gitar akort program ücretsiz"]
 },
 "gitar akort ": {
@@ -16160,7 +16248,7 @@
 "s": ["giydirme oyunları","giydirme oyunu","giyim","giydirme","giysi deneme oyunları"]
 },
 "giyd": {
-"t": 1793619314998,
+"t": 1795956016027,
 "s": ["giydirme oyunları","giydirme oyunu","giydirme","giydirme oyunları internetsiz","giydirmece"]
 },
 "giydi": {
@@ -16168,7 +16256,7 @@
 "s": ["giydirme oyunları","giydirme oyunu","giydirme","giydirme oyunları internetsiz","giydirmece"]
 },
 "giydirm": {
-"t": 1793619305255,
+"t": 1795956023194,
 "s": ["giydirme oyunları","giydirme oyunu","giydirme","giydirme oyunları internetsiz","giydirmece"]
 },
 "giydirme": {
@@ -16184,11 +16272,11 @@
 "s": ["giydirme oyunları","giydirme oyunu","giydirme oyunları internetsiz","giydirme oyunlari","giydirme oyunu internetsiz"]
 },
 "giydirme oy": {
-"t": 1793619295754,
+"t": 1795955998594,
 "s": ["giydirme oyunları","giydirme oyunu","giydirme oyunları internetsiz","giydirme oyunlari","giydirme oyunu internetsiz"]
 },
 "giydirme oyun": {
-"t": 1793619305656,
+"t": 1795956023595,
 "s": ["giydirme oyunları","giydirme oyunu","giydirme oyunları internetsiz","giydirme oyunlari","giydirme oyunu internetsiz"]
 },
 "giydirme oyunl": {
@@ -16215,9 +16303,9 @@
 "t": 1795698231357,
 "s": ["giydirme oyunları anime","giydirme oyunları aile","giydirme oyunları alışveriş","giydirme oyunları avatar"]
 },
-"giydirme oyunları avatar": {
-"t": 1793530025749,
-"s": ["kız giydirme oyunları avatar","avatar giydirme oyunları"]
+"giydirme oyunları az mb li": {
+"t": 1795955121063,
+"s": []
 },
 "giydirme oyunları b": {
 "t": 1795698241293,
@@ -16235,13 +16323,17 @@
 "t": 1795698249208,
 "s": ["giydirme oyunları çift","giydirme oyunları çocuk","kız giydirme oyunları çoklu","kız giydirme oyunları çocuk","kız giydirme oyunları çok güzel"]
 },
-"giydirme oyunları çıkartma": {
-"t": 1793530026191,
-"s": []
+"giydirme oyunları çevrimdışı": {
+"t": 1795955124039,
+"s": ["çevrimdışı kız giydirme oyunları","çevrimdışı giydirme oyunları"]
 },
-"giydirme oyunları cocuk": {
-"t": 1793530026625,
-"s": []
+"giydirme oyunları co": {
+"t": 1795956000373,
+"s": ["giydirme oyunları coco","kız giydirme oyunları coco","kız giydirme oyunları coco play"]
+},
+"giydirme oyunları coco": {
+"t": 1795955998038,
+"s": ["giydirme oyunları coco","kız giydirme oyunları coco","kız giydirme oyunları coco play"]
 },
 "giydirme oyunları d": {
 "t": 1795698256561,
@@ -16250,10 +16342,6 @@
 "giydirme oyunları e": {
 "t": 1795698258283,
 "s": ["giydirme oyunları erkek kız","giydirme oyunları elsa","giydirme oyunları eski","kız giydirme oyunları eski","kıyafet giydirme oyunları erkek"]
-},
-"giydirme oyunları elsa": {
-"t": 1793530027055,
-"s": ["elsa oyunları giydirme makyaj","elsa giydirme oyunları","elsa ve anna oyunları giydirme 2"]
 },
 "giydirme oyunları f": {
 "t": 1795698264200,
@@ -16295,17 +16383,13 @@
 "t": 1795698274124,
 "s": ["giydirme oyunları kız","giydirme oyunları kız giydirme oyunları","giydirme oyunları kız erkek","giydirme oyunları kolej","giydirme oyunları kore"]
 },
-"giydirme oyunları kağıt bebek": {
-"t": 1793530027497,
-"s": ["kız giydirme oyunları kağıt bebek","kağıt bebek giydirme oyunları","kağıt bebek giydirme oyunları internetsiz"]
-},
-"giydirme oyunları kolej kizi": {
-"t": 1793530027928,
-"s": []
-},
 "giydirme oyunları l": {
 "t": 1795698281873,
 "s": ["giydirme oyunları lise","kız giydirme oyunları lise","barbie giydirme oyunları lise","lol bebek giydirme oyunları","kız giydirme oyunları internetsiz lise"]
+},
+"giydirme oyunları lise kizi": {
+"t": 1795955124551,
+"s": []
 },
 "giydirme oyunları m": {
 "t": 1794741567199,
@@ -16323,17 +16407,13 @@
 "t": 1795698285964,
 "s": ["giydirme oyunları puanlı","giydirme oyunları puanlı yarışma","giydirme oyunları podyum","giydirme oyunları prenses","giydirme oyunları puanlı yarışma 2 kişilik"]
 },
-"giydirme oyunları parasız": {
-"t": 1793530031312,
-"s": ["kız giydirme oyunları parasız"]
+"giydirme oyunları puanlı yarışma internetsiz": {
+"t": 1795955126156,
+"s": []
 },
 "giydirme oyunları r": {
 "t": 1795698297216,
 "s": ["giydirme oyunları roblox","giydirme oyunları reklamsız","kız giydirme oyunları reklamsız","kız giydirme oyunları roblox","barbie giydirme oyunları reklamsız"]
-},
-"giydirme oyunları rumi": {
-"t": 1793530031748,
-"s": []
 },
 "giydirme oyunları s": {
 "t": 1795698308183,
@@ -16436,12 +16516,12 @@
 "s": ["go kart","go keyboard","go kargo","go kart oyunları","go klavye"]
 },
 "gök": {
-"t": 1793619329160,
-"s": ["gökbil","göknet","gökyüzü haritası","gökkuşağı oyunu","gökyüzü yıldız uygulaması"]
+"t": 1795956043763,
+"s": ["gökbil","gökkuşağı oyunu","gökyüzü haritası","gökhan sarraf","gökhan eğitim kurumları"]
 },
 "gök ": {
-"t": 1793619328763,
-"s": ["gök cisimlerini gösteren uygulama","gök haritası","gök gürültülü yağmur sesi","göknet","yök atlas"]
+"t": 1795956043364,
+"s": ["gök cisimlerini gösteren uygulama","gök haritası","gök gürültülü yağmur sesi","göknet","gök simülatör"]
 },
 "gök g": {
 "t": 1794047805161,
@@ -16460,8 +16540,8 @@
 "s": ["google","google fotoğraflar","google authenticator","google maps","google play"]
 },
 "googl": {
-"t": 1793619337296,
-"s": ["google","google fotoğraflar","google authenticator","google maps","google play"]
+"t": 1795956062206,
+"s": ["google","google fotoğraflar","google authenticator","google play","google flow"]
 },
 "google": {
 "t": 1793619369802,
@@ -16472,16 +16552,16 @@
 "s": ["google fotoğraflar","google authenticator","google maps","google play","google çeviri"]
 },
 "google b": {
-"t": 1793619337704,
-"s": ["google beta","google books","google business","google belgeler","google bul"]
+"t": 1795956063737,
+"s": ["google beta","google books","google bard","google business","google bul"]
 },
 "google be": {
-"t": 1793619338104,
-"s": ["google beta","google belgeler","google benim işletmem","google beta indir","google beta flow"]
+"t": 1795956064140,
+"s": ["google beta","google belgeler","google benim işletmem","google beta indir","google belge"]
 },
 "google bel": {
-"t": 1793619336894,
-"s": ["google belgeler","google belge","google belge okuyucu","google belge tarayıcı","google below"]
+"t": 1795956061799,
+"s": ["google belgeler","google belge","google belge okuyucu","google belge tarayıcı","google bella"]
 },
 "google bela": {
 "t": 1794047808013,
@@ -16868,8 +16948,8 @@
 "s": ["günlük planlayıcı","günlük rutin programı","günlük şifreli","günlük iş","günlük zikir"]
 },
 "günlük b": {
-"t": 1793530479137,
-"s": ["günlük burç","günlük burç yorumları","günlük bilgi","günlük burç yorumları ücretsiz","günlük bulmaca"]
+"t": 1795955464293,
+"s": ["günlük burç","günlük bilgi","günlük burç yorumları","günlük bulmaca","günlük burç yorumları ücretsiz"]
 },
 "günlük bu": {
 "t": 1793619384780,
@@ -17056,8 +17136,8 @@
 "s": ["halkbank","hepsiburada","hay day","hornet","hello neighbor"]
 },
 "ha": {
-"t": 1795176225750,
-"s": ["halkbank","hay day","hadi","haritalar","hava durumu"]
+"t": 1795955604997,
+"s": ["halkbank","hamam böceği oyunu","hay day","hadi","haritalar"]
 },
 "hab": {
 "t": 1794483783025,
@@ -17196,12 +17276,12 @@
 "s": ["hangman duel"]
 },
 "hap": {
-"t": 1795176240750,
-"s": ["happn","hapishaneden kaçış","happy","happy wheels","happy mom"]
+"t": 1795955605400,
+"s": ["happn","hapishaneden kaçış","happy wheels","happy","happy mom"]
 },
 "hapi": {
-"t": 1793530567138,
-"s": ["hapishaneden kaçış","hapishane oyunu","hapis oyunu","hapi","hapisten kaçış"]
+"t": 1795955604584,
+"s": ["hapishaneden kaçış","hapishane oyunu","hapishaneden kaçma oyunu","hapis oyunu","hapishaneden kaçış oyunu"]
 },
 "hapis": {
 "t": 1795176241166,
@@ -17779,14 +17859,6 @@
 "t": 1795698385884,
 "s": ["hayvan giydirme oyunları","hayvan geliştirme oyunu","hayvan gebelik takibi","hayvan giydirme oyunu","hayvan giydirme"]
 },
-"hayvan geliştirme": {
-"t": 1793530032176,
-"s": ["hayvan geliştirme oyunu"]
-},
-"hayvan geliştirme oyunları": {
-"t": 1793530032594,
-"s": []
-},
 "hayvan h": {
 "t": 1795698390735,
 "s": ["hayvan hastanesi","hayvan hastanesi oyunu","hayvan hayvan oyunları","hayvan hayvan","hayvan hastanesi roblox"]
@@ -17867,17 +17939,13 @@
 "t": 1795698409758,
 "s": ["hayvan oyunları aslan","hayvan oyunları arabalı","hayvan oyunları avlama","hayvan oyunları at","hayvan oyunları araba"]
 },
-"hayvan oyunları ama internetsiz": {
-"t": 1793530033025,
-"s": []
-},
 "hayvan oyunları b": {
 "t": 1795698421321,
 "s": ["hayvan oyunları besleme","hayvan oyunları bebek","evcil hayvan oyunları brokoli","evcil hayvan oyunları bakma","hayvan bakma oyunları"]
 },
-"hayvan oyunları birleştirme": {
-"t": 1793530033489,
-"s": ["hayvan birleştirme oyunları"]
+"hayvan oyunları bakma": {
+"t": 1795955136039,
+"s": ["evcil hayvan oyunları bakma","hayvan bakma oyunları","sanal hayvan bakma oyunları","evcil hayvan bakma oyunları iki kişilik","hayvan bakma oyunları internetsiz"]
 },
 "hayvan oyunları ç": {
 "t": 1795783896602,
@@ -17887,13 +17955,21 @@
 "t": 1795783898810,
 "s": ["hayvan oyunları dövüş","doktor oyunları hayvan","hayvan ve dinozor oyunları","vahşi doğa hayvan oyunları","deniz hayvan oyunları"]
 },
+"hayvan oyunları f": {
+"t": 1795955146209,
+"s": ["futbol oyunları hayvan"]
+},
+"hayvan oyunları futbol": {
+"t": 1795955146629,
+"s": ["futbol oyunları hayvan"]
+},
 "hayvan oyunları g": {
 "t": 1795783903594,
 "s": ["hayvan oyunları gerçekçi","hayvan oyunları geyik","hayvan giydirme oyunları","en güzel hayvan oyunları","gerçek hayvan oyunları"]
 },
-"hayvan oyunları güzel": {
-"t": 1793530033914,
-"s": ["güzel hayvan oyunları","dünyanın en güzel hayvan oyunları","dünyadaki en güzel hayvan oyunları"]
+"hayvan oyunları gerçek": {
+"t": 1795955147033,
+"s": ["hayvan oyunları gerçekçi","gerçek hayvan oyunları","dünyanın en gerçekçi hayvan oyunları","gerçekçi vahşi hayvan oyunları"]
 },
 "hayvan oyunları h": {
 "t": 1795783906006,
@@ -17907,25 +17983,9 @@
 "t": 1795783910605,
 "s": ["hayvan oyunları internetsiz","hayvan oyunları inek","hayvan oyunları inek oyunları","hayvan oyunları vurma internetsiz","hayvan avlama oyunları internetsiz"]
 },
-"hayvan oyunları internet": {
-"t": 1793530034342,
-"s": ["hayvan oyunları internetsiz","evcil hayvan oyunları internetsiz","vahşi hayvan oyunları internetsiz","hayvan oyunları vurma internetsiz","hayvan bakma oyunları internetsiz"]
-},
-"hayvan oyunları internetsiz ücretsiz": {
-"t": 1793530034771,
-"s": []
-},
 "hayvan oyunları k": {
 "t": 1794741573455,
 "s": ["hayvan oyunları köpek","hayvan oyunları kurt","hayvan oyunları kedi","hayvan oyunları kurt oyunları","hayvan oyunları kaplan"]
-},
-"hayvan oyunları m": {
-"t": 1793530035198,
-"s": ["minecraft hayvan oyunları","hayvan makyaj oyunları","minik hayvan oyunları","multiplayer hayvan oyunları","hayvan market oyunları"]
-},
-"hayvan oyunları minecraft": {
-"t": 1793530035635,
-"s": ["minecraft hayvan oyunları"]
 },
 "hayvan oyunları o": {
 "t": 1795783919929,
@@ -17935,14 +17995,6 @@
 "t": 1795783918733,
 "s": ["hayvan oyunları öldürmek","hayvan öldürmece oyunları"]
 },
-"hayvan oyunları p": {
-"t": 1793530036100,
-"s": ["hayvan puzzle oyunları"]
-},
-"hayvan oyunları paralı": {
-"t": 1793530036534,
-"s": []
-},
 "hayvan oyunları s": {
 "t": 1795783923845,
 "s": ["hayvan oyunları simülatör","hayvan oyunları silah","hayvan oyunları satma","hayvan oyunları savaş","evcil hayvan oyunları sevgili"]
@@ -17951,29 +18003,21 @@
 "t": 1793619531144,
 "s": ["hayvan oyunları simülatör","hayvan oyunları simulatör","simülasyon oyunları hayvan","yaşam simülasyonu oyunları hayvan","hayvan çiftliği sim oyunları"]
 },
-"hayvan oyunları simülasyon": {
-"t": 1793530036970,
-"s": ["simülasyon oyunları hayvan","yaşam simülasyonu oyunları hayvan"]
-},
 "hayvan oyunları simülatör": {
 "t": 1793619530747,
 "s": ["hayvan oyunları simülatör"]
 },
-"hayvan oyunları sincap": {
-"t": 1793530037401,
-"s": []
+"hayvan oyunları t": {
+"t": 1795955147442,
+"s": ["hayvan taşıma oyunları","hayvan taşıma oyunları 2025","tatlı hayvan oyunları","hayvan taşıma oyunları 2026","hayvan ticaret oyunları"]
 },
-"hayvan oyunları türkçe": {
-"t": 1793530037840,
-"s": []
+"hayvan oyunları traktör": {
+"t": 1795955147871,
+"s": ["traktör oyunları hayvan taşıma"]
 },
 "hayvan oyunları ü": {
 "t": 1795868346916,
 "s": ["hayvan oyunları ücretsiz"]
-},
-"hayvan oyunları ücretli": {
-"t": 1793530038703,
-"s": []
 },
 "hayvan oyunları v": {
 "t": 1795783929450,
@@ -17982,6 +18026,18 @@
 "hayvan p": {
 "t": 1795783931707,
 "s": ["hayvan pazarı","hayvan pazarı oyunu","hayvan puzzle","hayvan parkuru","hayvan petshop"]
+},
+"hayvan pa": {
+"t": 1795955148685,
+"s": ["hayvan pazarı","hayvan pazarı oyunu","hayvan parkuru","hayvan parkur oyunu","hayvan pasaport sorgulama"]
+},
+"hayvan par": {
+"t": 1795955148274,
+"s": ["hayvan parkuru","hayvan parkur oyunu","hayvan parkur oyunları","hayvan parkı"]
+},
+"hayvan paz": {
+"t": 1795955153765,
+"s": ["hayvan pazarı","hayvan pazarı oyunu","hayvan pazarı oyunları","hayvan pazari","hayvan pazar"]
 },
 "hayvan pu": {
 "t": 1795783932922,
@@ -18463,10 +18519,6 @@
 "t": 1795783968785,
 "s": ["hello kitty makyaj oyunları"]
 },
-"hello n": {
-"t": 1793530487132,
-"s": ["hello neighbor","hello neighbor 3","hello neighbor game 10000","hello neighbor 2 oyunu","hello neighbor kazım usta"]
-},
 "hello ne": {
 "t": 1794047828339,
 "s": ["hello neighbor","hello neighbor 2 oyunu","hello neighbor hello neighbor","hello neighbor kazım usta","hello neighbor mods for minecraft"]
@@ -18482,6 +18534,14 @@
 "hello neighbor ": {
 "t": 1794047827939,
 "s": ["hello neighbor 2","hello neighbor 2 oyunu","hello neighbor hello neighbor","hello neighbor kazım usta","hello neighbor mods for minecraft"]
+},
+"hello neighbor 2 k": {
+"t": 1795955160869,
+"s": ["hello neighbor 2 kişilik","hello neighbor 2 karga oyunu","hello neighbor 2 kisilik","hello neighbor 2 kazım usta","hello neighbor 2 kasım usdt"]
+},
+"hello neighbor 2 kişilik oyunlar": {
+"t": 1795955161270,
+"s": []
 },
 "hello neighbor k": {
 "t": 1795347954477,
@@ -18730,6 +18790,14 @@
 "hide ph": {
 "t": 1794829736990,
 "s": ["hide photo","hide photo video","hide photo vault and video","hide photos","hide photos and videos"]
+},
+"hide sa": {
+"t": 1795955161672,
+"s": ["hide saklambaç oyunu","hide saklambaç çevrimiçi","hide saklambaç","hide saklambaç online","hide safe"]
+},
+"hide saklambaç oyunu boyama": {
+"t": 1795955162076,
+"s": []
 },
 "hik": {
 "t": 1795612927234,
@@ -19047,14 +19115,6 @@
 "t": 1794569184984,
 "s": ["hızır paket","hızı arttır","hızır","hızı artır","hızır paket kurye"]
 },
-"hızlı müzik oyun": {
-"t": 1793530039880,
-"s": []
-},
-"hızlı müzik oyunları": {
-"t": 1793530040314,
-"s": []
-},
 "ho": {
 "t": 1795003664187,
 "s": ["hornet","horror playtime","how to fish","hopi","hop"]
@@ -19331,6 +19391,14 @@
 "t": 1795089713965,
 "s": ["iki kişilik basketbol oyunu","iki kişilik basketbol oyunları","iki kişilik basketbol","iki kişilik basket oyunu","iki kişilik basket"]
 },
+"iki kişilik beb": {
+"t": 1795955162474,
+"s": ["iki kişilik bebek oyunları","iki kişilik bebek oyunu","iki kişilik bebek giydirme oyunları","iki kişilik oyunlar bebek"]
+},
+"iki kişilik bebek bakma oyunu": {
+"t": 1795955163001,
+"s": []
+},
 "iki kişilik ç": {
 "t": 1795090166442,
 "s": ["iki kişilik çok güzel oyunlar","iki kişilik çocuk oyunları","iki kişilik çöp adam oyunu","iki kişilik çöp adam oyunları","iki kişilik çevrimiçi oyunlar"]
@@ -19512,8 +19580,8 @@
 "s": ["ingilizce öğrenme programı","ingilizce","ingilizce kelime öğrenme","ingilizce türkçe çeviri","ingilizce oyunlar"]
 },
 "ingili": {
-"t": 1793530418006,
-"s": ["ingilizce öğrenme programı","ingilizce","ingilizce kelime öğrenme","ingilizce türkçe çeviri","ingilizce oyunlar"]
+"t": 1795955381975,
+"s": ["ingilizce öğrenme programı","ingilizce","ingilizce kelime öğrenme","ingilizce oyunlar","ingilizce türkçe çeviri"]
 },
 "ingiliz": {
 "t": 1794741748264,
@@ -19524,12 +19592,12 @@
 "s": ["ingilizce öğrenme programı","ingilizce","ingilizce kelime öğrenme","ingilizce türkçe çeviri","ingilizce oyunlar"]
 },
 "ingilizce": {
-"t": 1794741749112,
-"s": ["ingilizce öğrenme programı","ingilizce","ingilizce kelime öğrenme","ingilizce türkçe çeviri","ingilizce oyunlar"]
+"t": 1795955382371,
+"s": ["ingilizce öğrenme programı","ingilizce","ingilizce kelime öğrenme","ingilizce oyunlar","ingilizce türkçe çeviri"]
 },
 "ingilizce ": {
-"t": 1793530418857,
-"s": ["ingilizce öğrenme programı","ingilizce kelime öğrenme","ingilizce türkçe çeviri","ingilizce oyunlar","ingilizce öğrenme programı ücretsiz"]
+"t": 1795955382766,
+"s": ["ingilizce öğrenme programı","ingilizce kelime öğrenme","ingilizce oyunlar","ingilizce türkçe çeviri","ingilizce öğrenme"]
 },
 "ingilizce k": {
 "t": 1793619698131,
@@ -19560,8 +19628,8 @@
 "s": ["ingilizce kelime öğrenme ücretsiz","ingilizce kelime öğrenme oyunu ücretsiz"]
 },
 "ingilizce ö": {
-"t": 1793530417574,
-"s": ["ingilizce öğrenme programı","ingilizce öğrenme programı ücretsiz","ingilizce öğrenme","ingilizce öğren","ingilizce öğrenme oyunları"]
+"t": 1795955381583,
+"s": ["ingilizce öğrenme programı","ingilizce öğrenme","ingilizce öğrenme programı ücretsiz","ingilizce öğren","ingilizce öğrenme oyunları"]
 },
 "ingilizce öğ": {
 "t": 1794225503073,
@@ -20267,22 +20335,6 @@
 "t": 1794653917210,
 "s": ["internetsiz tır oyunları","internetsiz tır oyunu","internetsiz traktör oyunları","internetsiz tavla","internetsiz tofaş oyunları"]
 },
-"internetsiz ücret": {
-"t": 1793530040743,
-"s": ["internetsiz ücretsiz oyunlar","internetsiz ücretsiz araba oyunları","internetsiz ücretsiz kız oyunları","internetsiz ücretsiz oyunları","internetsiz ücretsiz oyun"]
-},
-"internetsiz ücretsi": {
-"t": 1793530001699,
-"s": ["internetsiz ücretsiz oyunlar","internetsiz ücretsiz araba oyunları","internetsiz ücretsiz kız oyunları","internetsiz ücretsiz oyunları","internetsiz ücretsiz oyun"]
-},
-"internetsiz ücretsiz 2 kişilik oyunlar": {
-"t": 1793530002126,
-"s": ["2 kişilik oyunlar internetsiz ve ücretsiz"]
-},
-"internetsiz ücretsiz hayvan oyunları": {
-"t": 1793530041179,
-"s": []
-},
 "internetsiz ve": {
 "t": 1795089733646,
 "s": ["internetsiz ve ücretsiz oyunlar","internetsiz ve reklamsız oyunlar","internetsiz ve parasız oyunlar","internetsiz ve eğlenceli oyunlar","internetsiz ve güzel oyunlar"]
@@ -20442,14 +20494,6 @@
 "iphone klavye v": {
 "t": 1795176504724,
 "s": ["iphone klavye ve emoji"]
-},
-"iplusd vr mark": {
-"t": 1793530041614,
-"s": []
-},
-"iplusd vr market oyunu": {
-"t": 1793530042052,
-"s": []
 },
 "is": {
 "t": 1795529133503,
@@ -21055,6 +21099,14 @@
 "t": 1795176522649,
 "s": ["japon futbol oyunu","japon futbol oyunları","zone fumeur japon","fuji tv japon","zona fumadores japon"]
 },
+"japon gi": {
+"t": 1795955163906,
+"s": ["japon git","japon girl"]
+},
+"japon giydirme oyunları": {
+"t": 1795955164311,
+"s": []
+},
 "japon k": {
 "t": 1795868261669,
 "s": ["japon king","japon kek","japon korku oyunları","japon king 2","japon king 3"]
@@ -21219,14 +21271,6 @@
 "t": 1794653605938,
 "s": ["justice rivals 3","justalk","just survive multiplayer","just dance","justwatch"]
 },
-"justgammon ta": {
-"t": 1793530044258,
-"s": []
-},
-"justgammon tavla oyunu": {
-"t": 1793530044697,
-"s": []
-},
 "k": {
 "t": 1795868551592,
 "s": ["korku oyunları","kick","kuveyt türk","kedi oyunu","kazandırio"]
@@ -21383,14 +21427,6 @@
 "t": 1794225722651,
 "s": ["kağıt oyunları","kağıttan kek","kağıt kopyası","kağıt oyunu","kağıttan king"]
 },
-"kağıt oyunu b": {
-"t": 1793530045122,
-"s": ["elli bir kağıt oyunu internetsiz","kağıt bebek oyunu","kağıt bebek yapma oyunu","basra kağıt oyunu","kağıt bebek giydirme oyunu"]
-},
-"kağıt oyunu batak": {
-"t": 1793530045583,
-"s": ["batak kağıt oyunu"]
-},
 "kağıtl": {
 "t": 1794225721818,
 "s": ["kağıtları","kağıtları duvar kağıtları","kağıtlı oyunlar"]
@@ -21451,28 +21487,24 @@
 "t": 1794047853814,
 "s": ["kalem","kaleci oyunları","kalem uygulaması","kaleci","kale savunma oyunları"]
 },
-"kalem çizim o": {
-"t": 1793530046015,
-"s": []
-},
-"kalem çizim oyunu": {
-"t": 1793530046441,
-"s": []
-},
 "kalm": {
 "t": 1794483666449,
 "s": ["kalma oyunu","kalma oyunları","kalma","kalma minecraft","kalmia"]
 },
 "kalo": {
-"t": 1793530387137,
+"t": 1795955343079,
+"s": ["kalori hesaplama","kalori takip","kalori","kalori hesaplama ücretsiz","kalos tv"]
+},
+"kalor": {
+"t": 1795955347334,
 "s": ["kalori hesaplama","kalori takip","kalori","kalori hesaplama ücretsiz","kalori sayacı"]
 },
 "kalori": {
-"t": 1793791357802,
+"t": 1795955346937,
 "s": ["kalori hesaplama","kalori takip","kalori","kalori hesaplama ücretsiz","kalori sayacı"]
 },
 "kalori ": {
-"t": 1793791357383,
+"t": 1795955345450,
 "s": ["kalori hesaplama","kalori takip","kalori hesaplama ücretsiz","kalori sayacı","kalori hesaplama ucretsiz"]
 },
 "kalori h": {
@@ -21515,6 +21547,10 @@
 "t": 1793791379999,
 "s": ["kalori hesaplama uygulaması","kalori hesaplama uygulaması ücretsiz"]
 },
+"kalori sayacı": {
+"t": 1795955343487,
+"s": ["kalori sayacı","kalori sayacı ücretsiz","kalori sayacı ucretsiz","fatsecret kalori sayacı ücretsiz","fatsecret kalori sayacı"]
+},
 "kalp": {
 "t": 1794396167573,
 "s": ["kalp ritmi ölçme","kalp oyunu","kalp atışı","kalp boyama oyunu","kalpli boyama oyunu"]
@@ -21536,8 +21572,8 @@
 "s": []
 },
 "kam": {
-"t": 1793530638862,
-"s": ["kamyon oyunları","kamera","kamyon oyunları 2020","kampusify","kamyon simülasyonu oyunları"]
+"t": 1795955714619,
+"s": ["kamyon oyunları","kamera","kami","kamu personeli alımı","kamera programları"]
 },
 "kame": {
 "t": 1794047857902,
@@ -22367,6 +22403,14 @@
 "t": 1795260636747,
 "s": ["kedi oyunu","kedi oyunu kedi oyunu","kedi tom","kedi simülatör","kedi bulma oyunu"]
 },
+"kedi beb": {
+"t": 1795955164713,
+"s": ["kedi bebek oyunu","kedi bebek","kedi bebek oyunları","bebekler için kedi oyunu","bebekler için kedi oyunları"]
+},
+"kedi bebek bakma oyunu": {
+"t": 1795955165116,
+"s": []
+},
 "kedi ile": {
 "t": 1795697929370,
 "s": ["kedi ile konuşma uygulaması türkçe","kedi ile babaanne oyunu","kedi ile babaanne","kedi ile fare oyunu","kedi ile konuşma"]
@@ -22404,7 +22448,7 @@
 "s": ["kelime oyunu","kelimelik","kelime oyunları","kelime savaşı","kelime bulmaca"]
 },
 "kelime": {
-"t": 1795260641018,
+"t": 1795955359374,
 "s": ["kelime oyunu","kelimelik","kelime oyunları","kelime savaşı","kelime bulmaca"]
 },
 "kelime ": {
@@ -22883,22 +22927,6 @@
 "t": 1795868358801,
 "s": ["kelime oyunu çapraz bulmaca","çarkıfelek kelime oyunu","çapraz kelime oyunu"]
 },
-"kelime oyunu çap": {
-"t": 1793530082115,
-"s": ["kelime oyunu çapraz bulmaca","çapraz kelime oyunu"]
-},
-"kelime oyunu çapra": {
-"t": 1793530081663,
-"s": ["kelime oyunu çapraz bulmaca","çapraz kelime oyunu"]
-},
-"kelime oyunu çapraz b": {
-"t": 1793530081225,
-"s": ["kelime oyunu çapraz bulmaca"]
-},
-"kelime oyunu çapraz bulmaca": {
-"t": 1793530080799,
-"s": ["kelime oyunu çapraz bulmaca"]
-},
 "kelime oyunu s": {
 "t": 1794569068837,
 "s": ["kelime oyunu sözcük bulmaca","kelime oyunu sorulu","kelime oyunu soru cevap","kelime oyunu sohbetli","kelime oyunu savaşı"]
@@ -23291,14 +23319,6 @@
 "t": 1795868367822,
 "s": ["king ai","king of avalon","king al","king of fighter","king of the road"]
 },
-"king bok": {
-"t": 1793530086300,
-"s": ["king boks","king box","king boks oyunları","king booking","ludo king bokachoda"]
-},
-"king boks oyunu": {
-"t": 1793530086733,
-"s": []
-},
 "king k": {
 "t": 1795868366974,
 "s": ["king kong oyunu","king kong","king kong oyunları","king kağıt oyunu","king kong vs godzilla"]
@@ -23307,14 +23327,6 @@
 "t": 1795868369463,
 "s": ["king kağıt oyunu","king kart oyunu","king kagit oyunu","king kağıt","king katra spinning games"]
 },
-"king kar": {
-"t": 1793530090200,
-"s": ["king kart oyunu","king karta","king kart","king karam","king karate game"]
-},
-"king kart oyunu": {
-"t": 1793530089745,
-"s": ["king kart oyunu"]
-},
 "king ko": {
 "t": 1795868377093,
 "s": ["king kong oyunu","king kong","king kong oyunları","king kong vs godzilla","king kong godzilla oyunu"]
@@ -23322,10 +23334,6 @@
 "king kon": {
 "t": 1795868376668,
 "s": ["king kong oyunu","king kong","king kong oyunları","king kong vs godzilla","king kong godzilla oyunu"]
-},
-"king kong": {
-"t": 1793530095606,
-"s": ["king kong oyunu","king kong","king kong oyunları","king kong vs godzilla","king kong minecraft"]
 },
 "king kong ": {
 "t": 1795868375342,
@@ -23346,10 +23354,6 @@
 "king kong minecraft oyunu": {
 "t": 1793619207647,
 "s": []
-},
-"king kong oyunu": {
-"t": 1793530103174,
-"s": ["king kong oyunu","godzilla ve king kong oyunu","godzilla king kong oyunu","king kong vs godzilla oyunu"]
 },
 "king o": {
 "t": 1795529201825,
@@ -23560,16 +23564,8 @@
 "s": []
 },
 "kız": {
-"t": 1794918065093,
+"t": 1795955685137,
 "s": ["kız oyunları internetsiz","kız giydirme oyunları","kızgın öğretmen","kızma birader","kız giydirme oyunları internetsiz"]
-},
-"kız bebek bakma oyu": {
-"t": 1793530046871,
-"s": ["kız bebek bakma oyunları","kız oyunları internetsiz bebek bakma"]
-},
-"kız bebek bakma oyunu": {
-"t": 1793530047303,
-"s": []
 },
 "kız ç": {
 "t": 1795090168473,
@@ -23651,6 +23647,14 @@
 "t": 1795783839150,
 "s": ["kız giydirme oyunları coco","kız giydirme oyunları coco play","kız giydirme oyunları chibi"]
 },
+"kız giydirme oyunları ç": {
+"t": 1795955136438,
+"s": ["kız giydirme oyunları çok güzel","kız giydirme oyunları çocuk","kız giydirme oyunları çoklu","kız çocuk kıyafet giydirme oyunları","kız çocuk elbise giydirme oyunları"]
+},
+"kız giydirme oyunları çevrimdışı": {
+"t": 1795955136839,
+"s": ["çevrimdışı kız giydirme oyunları"]
+},
 "kız giydirme oyunları co": {
 "t": 1795783847841,
 "s": ["kız giydirme oyunları coco","kız giydirme oyunları coco play"]
@@ -23723,6 +23727,10 @@
 "t": 1795783826544,
 "s": ["kız giydirme oyunları hikayeli","kız giydirme oyunları hint","hindistan kız giydirme oyunları","kız giydirme oyunları internetsiz hint"]
 },
+"kız giydirme oyunları hikayeli": {
+"t": 1795955138922,
+"s": ["kız giydirme oyunları hikayeli"]
+},
 "kız giydirme oyunları hint": {
 "t": 1795783826124,
 "s": ["kız giydirme oyunları hint","kız giydirme oyunları internetsiz hint"]
@@ -23731,9 +23739,25 @@
 "t": 1795783827963,
 "s": ["kız giydirme oyunları internetsiz","kız giydirme oyunları internetsiz yarışma","kız giydirme oyunları internetsiz vs","kız giydirme oyunları internetsiz ücretsiz","kız giydirme oyunları internetsiz reklamsız"]
 },
+"kız giydirme oyunları internets": {
+"t": 1795955141787,
+"s": ["kız giydirme oyunları internetsiz","kız giydirme oyunları internetsiz yarışma","kız giydirme oyunları internetsiz vs","kız giydirme oyunları internetsiz ücretsiz","kız giydirme oyunları internetsiz reklamsız"]
+},
 "kız giydirme oyunları internetsiz ": {
 "t": 1795783828374,
 "s": ["kız giydirme oyunları internetsiz yarışma","kız giydirme oyunları internetsiz vs","kız giydirme oyunları internetsiz ücretsiz","kız giydirme oyunları internetsiz reklamsız","kız giydirme oyunları internetsiz ve ücretsiz"]
+},
+"kız giydirme oyunları internetsiz f": {
+"t": 1795955142592,
+"s": ["kız giydirme oyunları internetsiz fashion"]
+},
+"kız giydirme oyunları internetsiz fa": {
+"t": 1795955142186,
+"s": ["kız giydirme oyunları internetsiz fashion"]
+},
+"kız giydirme oyunları internetsiz fashion": {
+"t": 1795955141388,
+"s": ["kız giydirme oyunları internetsiz fashion"]
 },
 "kız giydirme oyunları internetsiz l": {
 "t": 1795783829178,
@@ -23811,6 +23835,10 @@
 "t": 1795783856794,
 "s": ["kız giydirme oyunları sparkle"]
 },
+"kız giydirme oyunları sticker": {
+"t": 1795955143592,
+"s": []
+},
 "kız giydirme oyunları sür": {
 "t": 1795783864081,
 "s": ["kız giydirme oyunları süreli","kız giydirme oyunları yarışması süreli","bir sürü kız giydirme oyunları"]
@@ -23826,10 +23854,6 @@
 "kız giydirme oyunları tesettür": {
 "t": 1795783865149,
 "s": ["kız giydirme oyunları tesettür","tesettürlü kız giydirme oyunları"]
-},
-"kız giydirme oyunları toca boca": {
-"t": 1793530047736,
-"s": []
 },
 "kız giydirme oyunları tür": {
 "t": 1795783868464,
@@ -23879,12 +23903,12 @@
 "t": 1795783874747,
 "s": ["kız giydirme oyunları vs internetsiz"]
 },
-"kız müzik oyunla": {
-"t": 1793530048173,
+"kız giydirme oyunları z": {
+"t": 1795955165521,
 "s": []
 },
-"kız müzik oyunları": {
-"t": 1793530048601,
+"kız giydirme oyunları zengin kız": {
+"t": 1795955165929,
 "s": []
 },
 "kız t": {
@@ -24087,10 +24111,6 @@
 "t": 1794225568548,
 "s": ["kolaj yapma ücretsiz","kolaj yapma programı ücretsiz"]
 },
-"kolay": {
-"t": 1793530107528,
-"s": ["kolay ehliyet","kolay ik","kolay gelsin","kolay boykot","kolay oyunlar"]
-},
 "kolay ": {
 "t": 1795784040378,
 "s": ["kolay ehliyet","kolay ik","kolay gelsin","kolay oyunlar","kolay ehliyet uygulaması"]
@@ -24102,14 +24122,6 @@
 "kolay bi": {
 "t": 1794310749470,
 "s": ["kolay bi","kolay bilmece oyunu","kolay bina","kolay bileşik faiz hesaplama","kolay bilmece oyunları"]
-},
-"kolay çizim o": {
-"t": 1793530049034,
-"s": []
-},
-"kolay çizim oyunu": {
-"t": 1793530049464,
-"s": []
 },
 "kolay d": {
 "t": 1794918122797,
@@ -24138,10 +24150,6 @@
 "kolay tat": {
 "t": 1795868388059,
 "s": ["kolay tatlı tarifleri"]
-},
-"kolay tatlı tarif": {
-"t": 1793530106673,
-"s": ["kolay tatlı tarifleri","kolay tatlı tarifleri internetsiz"]
 },
 "kolay tatlı tarifleri internetsiz": {
 "t": 1795868388496,
@@ -24291,10 +24299,6 @@
 "t": 1794047924615,
 "s": ["kore vpn","kore pubg","korece öğrenme programı","kore boks","korea vpn"]
 },
-"kore ": {
-"t": 1793530112933,
-"s": ["kore vpn","kore pubg","kore boks","kore dizileri","kore box"]
-},
 "kore y": {
 "t": 1795868389513,
 "s": ["kore yemek oyunları","kore yemek oyunu","kore yemekleri","kore yemek","kore yemekleri oyunu"]
@@ -24316,16 +24320,32 @@
 "s": ["kore yemek oyunları","kore yemek oyunu","kore yemek tarifleri türkçe internetsiz","kore yemek yapma oyunu","kore yemek oyunları internetsiz"]
 },
 "kore yemek t": {
-"t": 1793530111654,
-"s": ["kore yemek tarifleri türkçe internetsiz","kore yemek tarifleri türkçe","kore yemek tarifleri"]
+"t": 1795955845795,
+"s": ["kore yemek tarifleri türkçe internetsiz","kore yemek tarifleri","kore yemek tarifleri türkçe"]
+},
+"kore yemek ta": {
+"t": 1795955844083,
+"s": ["kore yemek tarifleri türkçe internetsiz","kore yemek tarifleri","kore yemek tarifleri türkçe"]
 },
 "kore yemek tar": {
 "t": 1795868390363,
 "s": ["kore yemek tarifleri türkçe internetsiz","kore yemek tarifleri","kore yemek tarifleri türkçe"]
 },
+"kore yemek tari": {
+"t": 1795955842691,
+"s": ["kore yemek tarifleri türkçe internetsiz","kore yemek tarifleri","kore yemek tarifleri türkçe"]
+},
+"kore yemek tarifleri": {
+"t": 1795955842285,
+"s": ["kore yemek tarifleri türkçe internetsiz","kore yemek tarifleri","kore yemek tarifleri türkçe"]
+},
 "kore yemek tarifleri türkçe": {
 "t": 1795868389927,
 "s": ["kore yemek tarifleri türkçe internetsiz","kore yemek tarifleri türkçe"]
+},
+"kore yemek tarifleri türkçe internetsiz": {
+"t": 1795955841882,
+"s": ["kore yemek tarifleri türkçe internetsiz"]
 },
 "kork": {
 "t": 1793704726058,
@@ -24968,7 +24988,7 @@
 "s": ["kral şakir","kral şakir macera adası","kral şakir oyunu","kral şakir oyunları","kral şakir ar"]
 },
 "kral şa": {
-"t": 1795260871668,
+"t": 1795955850133,
 "s": ["kral şakir","kral şakir macera adası","kral şakir oyunu","kral şakir oyunları","kral şakir ar"]
 },
 "kral şaki": {
@@ -24976,7 +24996,7 @@
 "s": ["kral şakir","kral şakir macera adası","kral şakir oyunu","kral şakir oyunları","kral şakir ar"]
 },
 "kral şakir": {
-"t": 1795260872122,
+"t": 1795955850538,
 "s": ["kral şakir","kral şakir macera adası","kral şakir oyunu","kral şakir oyunları","kral şakir ar"]
 },
 "kral şakir ": {
@@ -24987,28 +25007,20 @@
 "t": 1795868348597,
 "s": ["kral şakir boyama","kral şakir boyaması","kral şakir boyama oyunu","kral şakir boyama oyunları","kral şakir kelime bulmaca"]
 },
-"kral şakir bo": {
-"t": 1793530051179,
-"s": ["kral şakir boyama","kral şakir boyama oyunu","kral şakir boyama kitabı"]
-},
-"kral şakir boy": {
-"t": 1793530049904,
-"s": ["kral şakir boyama","kral şakir boyama oyunu","kral şakir boyama kitabı"]
-},
 "kral şakir k": {
-"t": 1795260872528,
-"s": ["kral şakir koşu oyunu","kral şakir kitap uygulaması","kral şakir kitap","kral şakir korsanlar diyarı","kral şakir koşu"]
+"t": 1795955846909,
+"s": ["kral şakir koşu","kral şakir koşu oyunu","kral şakir kitap uygulaması","kral şakir korsanlar diyarı","kral şakir kitap okuma uygulaması"]
 },
 "kral şakir ka": {
 "t": 1795260871262,
 "s": ["kral şakir kaçış oyunu","kral şakir dürümler karışık","kral şakir dünyalar karıştı oyunu","kral şakir muhtişim kartlar","kral şakir canavardan kaçma oyunu"]
 },
 "kral şakir ke": {
-"t": 1793619209896,
+"t": 1795955849728,
 "s": ["kral şakir kelime bulmaca"]
 },
 "kral şakir kelime bulmaca": {
-"t": 1793619209489,
+"t": 1795955847315,
 "s": ["kral şakir kelime bulmaca"]
 },
 "kral şakir mace": {
@@ -25126,14 +25138,6 @@
 "küçük ": {
 "t": 1794047667143,
 "s": ["küçük oyunlar","küçük tom","küçük panda","küçük youtube","küçük çocuk oyunları"]
-},
-"küçük bebek bakma o": {
-"t": 1793530052715,
-"s": []
-},
-"küçük bebek bakma oyunu": {
-"t": 1793530053185,
-"s": []
 },
 "küçük p": {
 "t": 1794047667541,
@@ -25447,6 +25451,22 @@
 "t": 1794917476209,
 "s": []
 },
+"lava": {
+"t": 1795955169936,
+"s": ["lava craft","lavabo oyunu","lavabo","lavabo oyunları","lavanta ride"]
+},
+"lavabo": {
+"t": 1795955171716,
+"s": ["lavabo oyunu","lavabo","lavabo oyunları","lavabo açma oyunu","lavabo boyaması"]
+},
+"lavabo ": {
+"t": 1795955172112,
+"s": ["lavabo oyunu","lavabo oyunları","lavabo açma oyunu","lavabo boyaması","lavabo açma oyunları"]
+},
+"lavabo b": {
+"t": 1795955168126,
+"s": ["lavabo boyaması","lavabo boyama oyunu","lavabo boyama","jogo de lavabo blue","jogo de lavabo bobo"]
+},
 "lavd": {
 "t": 1795260892881,
 "s": ["lavdan kaçma oyunu","lavdan kaçma oyunları","lavdan kaç","lavdan kaçma","lavdan kaçış"]
@@ -25596,12 +25616,20 @@
 "s": ["letgo","letterboxd","letgo oyunu","letgo oyunları","letsview"]
 },
 "letg": {
-"t": 1795260907399,
-"s": ["letgo","letgo oyunu","letgo oyunları","letgo uygulaması indir","letgo ındır"]
+"t": 1795955175467,
+"s": ["letgo","letgo oyunu","letgo oyunları","letgo ikinci el eşya indir","letgoyu indir"]
 },
 "letgo ": {
-"t": 1795260907816,
-"s": ["letgo yükle","letgo oyunu","letgo oyunları","letgo uygulaması indir","letgo ındır"]
+"t": 1795955175987,
+"s": ["letgo yükle","letgo oyunu","letgo oyunları","letgo ikinci el eşya indir","letgo indir ucretsiz"]
+},
+"letgo d": {
+"t": 1795955176386,
+"s": ["letgo dolap","letgo dünyası","letgo dinozor oyunu","letgo dinozor","letgo doktor"]
+},
+"letgo di": {
+"t": 1795955174146,
+"s": ["letgo dinozor oyunu","letgo dinozor","letgo dizme oyunu","letgo dinozor oyunları"]
 },
 "letgo dö": {
 "t": 1795529031312,
@@ -26491,10 +26519,6 @@
 "t": 1795784088615,
 "s": []
 },
-"makyaj oyunları asm": {
-"t": 1793530053631,
-"s": ["makyaj oyunları asmr","makyaj oyunları internetsiz asmr","makyaj salonu asmr oyunları"]
-},
 "makyaj oyunları az mb": {
 "t": 1795784092981,
 "s": ["makyaj oyunları internetsiz az mb"]
@@ -26506,6 +26530,14 @@
 "makyaj oyunları b": {
 "t": 1795784097948,
 "s": ["makyaj oyunları barbie","makyaj oyunları bebek","makyaj oyunları bakım oyunları","makyaj oyunları bebekler için","barbi makyaj oyunları"]
+},
+"makyaj oyunları bi": {
+"t": 1795955179054,
+"s": ["bir sürü makyaj oyunları","birleştirme oyunları makyaj"]
+},
+"makyaj oyunları bir sürü": {
+"t": 1795955180081,
+"s": ["bir sürü makyaj oyunları"]
 },
 "makyaj oyunları c": {
 "t": 1795784105518,
@@ -26522,10 +26554,6 @@
 "makyaj oyunları dizme": {
 "t": 1795784114237,
 "s": ["makyaj dizme oyunları","internetsiz makyaj dizme oyunları"]
-},
-"makyaj oyunları düğün": {
-"t": 1793530054071,
-"s": []
 },
 "makyaj oyunları e": {
 "t": 1794741586800,
@@ -26546,6 +26574,10 @@
 "makyaj oyunları f": {
 "t": 1795784117007,
 "s": ["makyaj oyunları fashion show"]
+},
+"makyaj oyunları far": {
+"t": 1795955180487,
+"s": []
 },
 "makyaj oyunları g": {
 "t": 1795784123099,
@@ -26575,10 +26607,6 @@
 "t": 1795784123530,
 "s": ["makyaj oyunları gerçek internetsiz"]
 },
-"makyaj oyunları giyim": {
-"t": 1793530054530,
-"s": ["giyim ve makyaj oyunları","giyim makyaj oyunları"]
-},
 "makyaj oyunları h": {
 "t": 1795784131103,
 "s": ["makyaj oyunları hayvan","makyaj oyunları hint","hello kitty makyaj oyunları","hindi makyaj oyunları","hint makyaj oyunları"]
@@ -26603,21 +26631,9 @@
 "t": 1795003381143,
 "s": ["makyaj oyunları internetsiz","makyaj oyunları internetsiz 2026","makyaj oyunları internetsiz ücretsiz","makyaj oyunları internetsiz reklamsız","makyaj oyunları internetsiz asmr"]
 },
-"makyaj oyunları internetsiz": {
-"t": 1793530056248,
-"s": ["makyaj oyunları internetsiz","makyaj oyunları internetsiz 2026","makyaj oyunları internetsiz ücretsiz","makyaj oyunları internetsiz asmr","makyaj oyunları internetsiz reklamsız"]
-},
-"makyaj oyunları internetsiz ": {
-"t": 1793530057557,
-"s": ["makyaj oyunları internetsiz ücretsiz","makyaj oyunları internetsiz asmr","makyaj oyunları internetsiz reklamsız","makyaj oyunları internetsiz vs","makyaj oyunları internetsiz hint"]
-},
 "makyaj oyunları internetsiz p": {
 "t": 1795868351867,
 "s": ["internetsiz parasız makyaj oyunları"]
-},
-"makyaj oyunları internetsiz par": {
-"t": 1793530056688,
-"s": ["makyaj oyunları internetsiz parasız"]
 },
 "makyaj oyunları internetsiz parasız": {
 "t": 1795868352303,
@@ -26663,21 +26679,9 @@
 "t": 1795784141847,
 "s": ["makyaj oyunları makeup artist"]
 },
-"makyaj oyunları o": {
-"t": 1793530060578,
-"s": ["makyaj oyunları orjinal","makyaj oyunları makyaj oyunları","makyaj oyunları kız oyunları","makyaj oyunları tırnak oyunları","makyaj oyunları makyaj oyunu"]
-},
-"makyaj oyunları oyunları": {
-"t": 1793530061012,
-"s": ["makyaj oyunları ve giydirme oyunları","makyaj oyunları makyaj oyunları","kız oyunları makyaj oyunları","makyaj oyunları ve giydirme oyunları internetsiz","internetsiz oyunları makyaj oyunları"]
-},
 "makyaj oyunları p": {
 "t": 1795784147443,
 "s": ["makyaj oyunları pazu","makyaj oyunları podyum","makyaj oyunları parasız","makyaj oyunları prenses","makyaj oyunları panda"]
-},
-"makyaj oyunları pazu": {
-"t": 1793530061447,
-"s": []
 },
 "makyaj oyunları r": {
 "t": 1795784155852,
@@ -26690,10 +26694,6 @@
 "makyaj oyunları rek": {
 "t": 1794134901937,
 "s": ["makyaj oyunları reklamsız","makyaj oyunları internetsiz reklamsız"]
-},
-"makyaj oyunları reklam içermeyen": {
-"t": 1793530061886,
-"s": []
 },
 "makyaj oyunları reklamsız": {
 "t": 1794134901122,
@@ -26747,20 +26747,12 @@
 "t": 1795784167540,
 "s": ["makyaj oyunları ve giydirme oyunları","makyaj oyunları ve giydirme oyunları internetsiz","makyaj oyunları ve giydirme oyunları ücretsiz","makyaj oyunları ve giydirme oyunları yarışma","makyaj oyunları ve giydirme oyunları vs"]
 },
-"makyaj oyunları ve giydirme oyunları anime": {
-"t": 1793530064540,
-"s": []
-},
 "makyaj oyunları y": {
 "t": 1795784170028,
 "s": ["makyaj oyunları yarışma","makyaj oyunları yarışması","makyaj oyunları yeni çıkan","makyaj oyunları yeni","makyaj oyunları yapma"]
 },
 "makyaj oyunları yarisma": {
 "t": 1795784170438,
-"s": []
-},
-"makyaj oyunları yükle": {
-"t": 1793530064970,
 "s": []
 },
 "makyaj oyunları z": {
@@ -26955,18 +26947,6 @@
 "t": 1795868353922,
 "s": ["market ödeme oyunu","özkuruşlar market","özdilek sanal market","özpaş market","özhan market"]
 },
-"market öd": {
-"t": 1793530066255,
-"s": ["market ödeme oyunu","kapıda ödeme market"]
-},
-"market ödem": {
-"t": 1793530065827,
-"s": ["market ödeme oyunu","kapıda ödeme market"]
-},
-"market ödeme o": {
-"t": 1793530065401,
-"s": ["market ödeme oyunu"]
-},
 "market oy": {
 "t": 1795784215401,
 "s": ["market oyunları","market oyunları internetsiz","market oyunu market oyunu","market oyunları kasiyerlik","market oyunları 3d"]
@@ -26999,34 +26979,6 @@
 "t": 1795784195710,
 "s": ["market oyunu aç","market oyunu a101","market oyunu araba oyunu"]
 },
-"market oyunu alışveriş": {
-"t": 1793530068354,
-"s": ["market alışverişi oyunu","market alışveriş yapma oyunu"]
-},
-"market oyunu ama internetsiz": {
-"t": 1793530068816,
-"s": []
-},
-"market oyunu b": {
-"t": 1793530069248,
-"s": ["market oyunu bebek","babybus market oyunu","bim market oyunu","büyük market oyunu","bilgisayar market oyunu"]
-},
-"market oyunu bim": {
-"t": 1793530069691,
-"s": ["bim market oyunu"]
-},
-"market oyunu ç": {
-"t": 1793530070129,
-"s": ["çocuk market oyunu","çocuklar için market oyunu","çok oyunculu market oyunu","çok güzel market oyunu","market çiftlik oyunu"]
-},
-"market oyunu çevrimdışı": {
-"t": 1793530070567,
-"s": []
-},
-"market oyunu çocuk": {
-"t": 1793530071001,
-"s": ["çocuk market oyunu","çocuklar için market oyunu"]
-},
 "market oyunu e": {
 "t": 1794741587687,
 "s": ["market oyunu elbise","market oyunu erkek","en güzel market oyunu","en iyi market oyunu","en gerçekçi market oyunu"]
@@ -27051,10 +27003,6 @@
 "t": 1795784202948,
 "s": ["market oyunu korku","market oyunu kız","market oyunu kasiyer","market oyunu kasacı","market oyunu kasa"]
 },
-"market oyunu kasa": {
-"t": 1793530073340,
-"s": ["market kasa oyunu"]
-},
 "market oyunu kı": {
 "t": 1795784206493,
 "s": ["market oyunu kız","market oyunu kıyafet oyunu"]
@@ -27067,17 +27015,9 @@
 "t": 1795784218596,
 "s": ["market oyunu online","market oyunu oyunu","market oyunu market oyunu","market oyunu market oyunları","market oyunu süpermarket oyunu"]
 },
-"market oyunu oyn": {
-"t": 1793530073782,
-"s": ["market oyunu oyna"]
-},
 "market oyunu oyna": {
 "t": 1795784220420,
 "s": ["market oynama oyunu"]
-},
-"market oyunu oyunu": {
-"t": 1793530074220,
-"s": ["market oyunu market oyunu","gta oyunu market oyunu","market oyunu süpermarket oyunu","panda oyunu market oyunu","market oyunu araba oyunu"]
 },
 "market oyunu p": {
 "t": 1795784225143,
@@ -27099,14 +27039,6 @@
 "t": 1795784233723,
 "s": ["market oyunu ücretsiz"]
 },
-"market oyunu v": {
-"t": 1793530074651,
-"s": []
-},
-"market oyunu vr": {
-"t": 1793530075096,
-"s": []
-},
 "market simü": {
 "t": 1794829882400,
 "s": ["market simülatör","market simülasyon","market simülatörü","market simülatör oyunu","market simülasyonu"]
@@ -27118,14 +27050,6 @@
 "market simülas": {
 "t": 1794829881989,
 "s": ["market simülasyon","market simülasyonu","market simülasyon oyunları","market simülasyon oyunu","süpermarket simülasyon"]
-},
-"market toplama": {
-"t": 1793530075534,
-"s": []
-},
-"market toplama oyunu": {
-"t": 1793530075963,
-"s": []
 },
 "market y": {
 "t": 1795784235827,
@@ -27436,8 +27360,8 @@
 "s": ["media markt","medical park","medal","medicana","medi"]
 },
 "medi": {
-"t": 1793530703656,
-"s": ["media markt","medical park","medicana","meditopia","medium"]
+"t": 1795955821690,
+"s": ["media markt","medical park","medicana","medi","medium"]
 },
 "medit": {
 "t": 1795529265768,
@@ -27688,12 +27612,12 @@
 "s": ["metropol pos","metropol pos indir","metropol pos cep","metropol kart pos"]
 },
 "mev": {
-"t": 1793530598290,
-"s": ["mavi","mevzuat","mev portal","mevlidi şerif","mevzuat bilgi sistemi"]
+"t": 1795955651264,
+"s": ["mavi","mavi balina","mavi araba oyunu","mevzuat","mevlidi şerif"]
 },
 "mevd": {
-"t": 1793530597863,
-"s": ["mevduat faiz hesaplama","mevdudi tefsiri","mevdudi","mevduat hesaplama","mevduat"]
+"t": 1795955650461,
+"s": ["mevdudi tefsiri","mevduat faiz hesaplama","mevdudi","mevduat hesaplama","mevdudi tefhimul kuran"]
 },
 "mez": {
 "t": 1794829739937,
@@ -27719,10 +27643,6 @@
 "t": 1793877872921,
 "s": ["michael jackson","michael jackson oyunu","michael jackson korku oyunu","michael jackson oyunları","michael jackson şarkıları"]
 },
-"michael jackso": {
-"t": 1793530076383,
-"s": ["michael jackson","michael jackson oyunu","michael jackson korku oyunu","michael jackson oyunları","michael jackson şarkıları"]
-},
 "michael jackson": {
 "t": 1793877873317,
 "s": ["michael jackson","michael jackson oyunu","michael jackson korku oyunu","michael jackson oyunları","michael jackson şarkıları"]
@@ -27730,10 +27650,6 @@
 "michael jackson ": {
 "t": 1793877873724,
 "s": ["michael jackson oyunu","michael jackson korku oyunu","michael jackson oyunları","michael jackson şarkıları","michael jackson wallpaper"]
-},
-"michael jackson boyama oyunu": {
-"t": 1793530076808,
-"s": []
 },
 "michael jackson d": {
 "t": 1793877872114,
@@ -28615,10 +28531,6 @@
 "t": 1795784260684,
 "s": ["müzik indirme programı","müzik çalar","müzik oyunları","müzik bulma programı","müzik calar"]
 },
-"müzik b": {
-"t": 1793530078102,
-"s": ["müzik bulma programı","müzik bulma","müzik bulma uygulaması","müzik bulucu","müzik bul"]
-},
 "müzik ba": {
 "t": 1795868355044,
 "s": ["müzik basma oyunu","müzik bass","müzik bass programı","müzik bas","müzik basma"]
@@ -28630,10 +28542,6 @@
 "müzik basm": {
 "t": 1795868355901,
 "s": ["müzik basma oyunu","müzik basma","müzik basma oyunları","basmalı müzik oyunu"]
-},
-"müzik basma oyun": {
-"t": 1793530077237,
-"s": ["müzik basma oyunu","müzik basma oyunları"]
 },
 "müzik basma oyunları": {
 "t": 1795868355477,
@@ -29248,7 +29156,7 @@
 "s": ["nays","nays iş bankası","nays indir","nayla","naya"]
 },
 "ne": {
-"t": 1795348088674,
+"t": 1795955913160,
 "s": ["nesine","netflix","nefis yemek tarifleri","netshort","ne app"]
 },
 "ned": {
@@ -29604,7 +29512,7 @@
 "s": ["normal minecraft","normal oyunlar","normal youtube","normal okey","normal oyun"]
 },
 "normal": {
-"t": 1795348098977,
+"t": 1795955829395,
 "s": ["normal minecraft","normal oyunlar","normal youtube","normal okey","normal oyun"]
 },
 "normal ": {
@@ -29624,12 +29532,28 @@
 "s": ["normal duvar kağıdı","normal duvar kağıtları","normal duolingo","normal drive","normal dinozor oyunu"]
 },
 "normal di": {
-"t": 1793619176717,
-"s": ["normal dinozor oyunu","normal direksiyonlu araba oyunu","normal dinozor oyunları","normal dialer","normal dictionary"]
+"t": 1795955828176,
+"s": ["normal dinozor oyunu","normal dinozor","normal dialer","normal distribution table","normal dice"]
+},
+"normal din": {
+"t": 1795955831689,
+"s": ["normal dinozor oyunu","normal dinozor","normal dinosaur game","normal dinozor oyunları","jogo de dinossauro normal"]
+},
+"normal dino": {
+"t": 1795955831287,
+"s": ["normal dinozor oyunu","normal dinozor","normal dinosaur game","normal dinozor oyunları","jogo de dinossauro normal"]
+},
+"normal dinoz": {
+"t": 1795955828986,
+"s": ["normal dinozor oyunu","normal dinozor","normal dinozor oyunları"]
 },
 "normal dinozor oyu": {
 "t": 1793619176319,
 "s": ["normal dinozor oyunu","normal dinozor oyunları"]
+},
+"normal dinozor oyunları": {
+"t": 1795955828585,
+"s": ["normal dinozor oyunları"]
 },
 "normal dö": {
 "t": 1795090150890,
@@ -29908,8 +29832,8 @@
 "s": ["odeabank","odi","odnoklassniki","odun kesmece oyunu","odaklanma uygulamaları"]
 },
 "oda": {
-"t": 1794569219286,
-"s": ["odaklanma uygulamaları","otaku x","oda tasarlama","oda sıcaklığı ölçen termometre","odaklanma"]
+"t": 1795955990763,
+"s": ["odaklanma uygulamaları","oda sıcaklığı ölçen termometre","otaku x","oda tasarlama","odaklanma"]
 },
 "odad": {
 "t": 1794569218479,
@@ -29940,12 +29864,12 @@
 "s": ["odadan kaçış oyunu","101 odadan kaçış oyunu gizemi","501 odadan kaçış oyunu gizem","101 odadan kaçış oyunu"]
 },
 "odak": {
-"t": 1793619299501,
-"s": ["odaklanma uygulamaları","odaklanma","odak","odaklan","odaklanma uygulamaları ücretsiz"]
+"t": 1795955991160,
+"s": ["odaklanma uygulamaları","odaklanma","odak","odaklan","odak zamanlayıcı"]
 },
 "odak ": {
-"t": 1793619301101,
-"s": ["odak zamanlayıcı","odak artırıcı oyunlar","odak uygulaması","odak okuma","odak okulları"]
+"t": 1795955989121,
+"s": ["odak zamanlayıcı","odak artırıcı oyunlar","odak kurs","odak uygulaması","odak zamanı"]
 },
 "odak z": {
 "t": 1793619300705,
@@ -30620,16 +30544,16 @@
 "s": ["otobüs oyunları","otobüsüm nerede","otp","otomatik tıklayıcı","otaku x"]
 },
 "oto": {
-"t": 1793530691641,
-"s": ["otobüs oyunları","otobüsüm nerede","otomatik tıklayıcı","otobüs oyunları 2026","otobüs oyunları 2025"]
+"t": 1795955802878,
+"s": ["otobüs oyunları","otobüsüm nerede","otomatik tıklayıcı","otopriz","otobüsüm nerede istanbul"]
 },
 "oto y": {
-"t": 1793530692074,
-"s": ["oto yıkama oyunları","oto yıkama","oto yıkama oyunu","oto yedek parca","oto yikama oyunu"]
+"t": 1795955803275,
+"s": ["oto yıkama oyunları","oto yıkama","oto yıkama oyunu","oto yikama oyunu","oto yedek parca"]
 },
 "oto ya": {
-"t": 1794310312362,
-"s": ["oto yakıt hesaplama","oto yakıt","oto yang bisa di modif","otot yang","oto yang bisa modif"]
+"t": 1795955802476,
+"s": ["oto yardım","oto yakıt hesaplama","oto yakıt","oto yarış","oto ayar"]
 },
 "oto yang muat pasir": {
 "t": 1794310312801,
@@ -31496,8 +31420,8 @@
 "s": ["pdf","pdf dönüştürücü","pdf kitap","pdf düzenleyici","pdb"]
 },
 "pdf": {
-"t": 1794917637181,
-"s": ["pdf","pdf dönüştürücü","pdf kitap","pdf düzenleyici","pdf okuyucu ücretsiz"]
+"t": 1795955482323,
+"s": ["pdf","pdf dönüştürücü","pdf kitap","pdf düzenleyici","pdf oluşturma"]
 },
 "pdf ": {
 "t": 1795439732192,
@@ -31562,6 +31486,14 @@
 "pdf okuyucu n": {
 "t": 1793963969495,
 "s": ["pdf okuyucu noktası"]
+},
+"pdf r": {
+"t": 1795955483373,
+"s": ["pdf reader","pdf reader ücretsiz","pdf reklamsız","pdf reader hi read","pdf reader pdf viewer"]
+},
+"pdf reader": {
+"t": 1795955482721,
+"s": ["pdf reader","pdf reader ücretsiz","pdf reader hi read","pdf reader pdf viewer","pdf reader free"]
 },
 "pdf s": {
 "t": 1794568975463,
@@ -31814,10 +31746,6 @@
 "pişti k": {
 "t": 1795868424569,
 "s": ["pişti klasik","pişti kart oyunu","pişti kağıdı","pişti kağıt oyunları","pişti kağıdı oyunu"]
-},
-"pişti kağıt oyunu": {
-"t": 1793530144005,
-"s": []
 },
 "pişti m": {
 "t": 1794134656643,
@@ -32124,8 +32052,8 @@
 "s": ["pluxee sodexo","pluxee cep pos","pluxe","plus","pluxee turkiye"]
 },
 "po": {
-"t": 1793530411597,
-"s": ["polis oyunları","pollybuzz","powerpoint","pokemon","pou"]
+"t": 1795955376321,
+"s": ["polis oyunları","pollybuzz","powerpoint","poppy playtime","pokemon"]
 },
 "poğa": {
 "t": 1794653937778,
@@ -32224,8 +32152,8 @@
 "s": ["polisten kaçış oyunu","polisten kaçış","polisten kaçış oyunları","polisten kaçma oyunu","polisten kaçış araba oyunu"]
 },
 "pom": {
-"t": 1793530411145,
-"s": ["pomodoro","pomodoro sayacı","pomi","pomodoro timer","pomodoro ders çalışma"]
+"t": 1795955375926,
+"s": ["pomodoro","pomodoro sayacı","pomodoro timer","pomi","pomola"]
 },
 "pomod": {
 "t": 1795529321192,
@@ -32556,8 +32484,8 @@
 "s": ["qmove şöför"]
 },
 "qr": {
-"t": 1794483626569,
-"s": ["qr kod okuyucu","qr code","qr ve barkod okuyucu","qr kodu okuyucu","qr kodu tarayıcı"]
+"t": 1795955660089,
+"s": ["qr kod okuyucu","qr okuyucu","qr kodu tarayıcı","qr code","qr kodu okuyucu"]
 },
 "qr ": {
 "t": 1794653941344,
@@ -32936,7 +32864,7 @@
 "s": ["refleks","refleks oyunu","refleks geliştirme oyunları","refleks oyunları","refleks testi"]
 },
 "refleks": {
-"t": 1793963974848,
+"t": 1795955737216,
 "s": ["refleks","refleks oyunu","refleks geliştirme oyunları","refleks oyunları","refleks testi"]
 },
 "refleks ": {
@@ -33147,10 +33075,6 @@
 "t": 1795868429809,
 "s": ["reklamsız savaş oyunları","reklamsız satranç","reklamsız saat uygulaması","reklamsız satranç oyunu","reklamsız savaş oyunu"]
 },
-"reklamsız sat": {
-"t": 1793530146525,
-"s": ["reklamsız satranç","reklamsız satranç oyunu","reklamsız araba satma oyunu"]
-},
 "reklamsız t": {
 "t": 1795868432363,
 "s": ["reklamsız tarayıcı","reklamsız tır oyunları","reklamsız tom","reklamsız takvim","reklamsız tır oyunu"]
@@ -33300,8 +33224,8 @@
 "s": ["restoran oyunları","restoran","restomenum","restoran oyunları internetsiz","restorandan teslim alma ve paket servisi"]
 },
 "restor": {
-"t": 1794653580239,
-"s": ["restoran oyunları","restoran","restoran oyunları internetsiz","restoran uygulamaları","restoran oyunu"]
+"t": 1795955425943,
+"s": ["restoran oyunları","restoran","restoran oyunları internetsiz","restorandan teslim alma ve paket servisi","restoran oyunu"]
 },
 "restoran": {
 "t": 1795867994543,
@@ -34088,8 +34012,8 @@
 "s": ["snapchat","süper ayı","sahibinden","spotify","silah oyunları"]
 },
 "ş": {
-"t": 1794310416770,
-"s": ["şarkı","şok","şarkı evreni","şeker oyunu","şafak sayar"]
+"t": 1795955387260,
+"s": ["şarkı","şok","şarkı evreni","şafak sayar","şarkı oyunları"]
 },
 "sa": {
 "t": 1795613167731,
@@ -34535,10 +34459,6 @@
 "t": 1795868449792,
 "s": ["satranç oyunu internetsiz","satranç oyunu iki kişilik","satranç oyunu indir","satranç oyunu çocuklar için"]
 },
-"satranç oyunu indir": {
-"t": 1793530169473,
-"s": ["satranç oyunu indir"]
-},
 "satranç oyunu o": {
 "t": 1795868454975,
 "s": ["satranç oyunu online","satranç oyunu oyna","satranç oyunu satranç oyunu"]
@@ -34582,14 +34502,6 @@
 "satranç si": {
 "t": 1794830005224,
 "s": ["satranç silah oyunu","silahlı satranç","silahlı satranç oyunu","satranç 2 silahlı","internetsiz satranç"]
-},
-"satranç tu": {
-"t": 1793530174609,
-"s": ["satranç turnuvası","satranç turnuva"]
-},
-"satranç turnuvası oyunu": {
-"t": 1793530175042,
-"s": []
 },
 "satranç v": {
 "t": 1794569079461,
@@ -34964,7 +34876,7 @@
 "s": ["kule savunması","kale savunması","zombi savunması","kapı savunması"]
 },
 "say": {
-"t": 1795003533576,
+"t": 1795955720949,
 "s": ["sayaç","sayısal loto","sayılarla boyama","sayı oyunu","sayaç ders çalışma"]
 },
 "saya": {
@@ -35088,8 +35000,8 @@
 "s": ["scroll guard","scroll","scroll play","scroll fit","scroll deeds"]
 },
 "se": {
-"t": 1794483636676,
-"s": ["seeke","secure vpn","ses kaydedici","ses yukseltici","semerkand dijital"]
+"t": 1795955370859,
+"s": ["secure vpn","seeke","ses kaydedici","ses yukseltici","semerkand dijital"]
 },
 "şe": {
 "t": 1795868465948,
@@ -37040,8 +36952,8 @@
 "s": ["sugo","sugo lite","sugar rush","sugu","sugar crash"]
 },
 "şük": {
-"t": 1793791565656,
-"s": ["şükür defteri","şükela reader","şükür","şükür günlüğü","şükran kat"]
+"t": 1795955923751,
+"s": ["şükür","şükela reader","şükrüpaşa","şükür defteri","şükür günlüğü"]
 },
 "şükr": {
 "t": 1795529434958,
@@ -37320,8 +37232,8 @@
 "s": ["cinsiyet tahmini","balık tahmini","skor tahmini","kelime tahmini","hava tahmini"]
 },
 "tak": {
-"t": 1794225392827,
-"s": ["takvim","taksi oyunları","takvimim","taksi","taktiğe dayalı nişancı oyunları"]
+"t": 1795955816598,
+"s": ["takvim","taksi oyunları","takvimim","taksi","taklacı güvercin oyunu"]
 },
 "taki": {
 "t": 1794225392411,
@@ -37448,7 +37360,7 @@
 "s": ["takvim","takvimim","takvim indir","takvimim indir","takvim regl"]
 },
 "takvim": {
-"t": 1794395895586,
+"t": 1795955816188,
 "s": ["takvim","takvimim","takvim indir","takvimim indir","takvim regl"]
 },
 "takvimi": {
@@ -37524,7 +37436,7 @@
 "s": ["tansiyon ölçer","tansiyon ölçer parmakla ücretsiz","tansiyon takibi","tansiyon ölçer parmakla","tansiyon ölçer parmakla ücretsiz turkce"]
 },
 "tansi": {
-"t": 1793530647079,
+"t": 1795955728642,
 "s": ["tansiyon ölçer","tansiyon ölçer parmakla ücretsiz","tansiyon takibi","tansiyon ölçer parmakla","tansiyon ölçer parmakla ücretsiz turkce"]
 },
 "tansiy": {
@@ -37536,11 +37448,11 @@
 "s": ["tansiyon ölçer","tansiyon ölçer parmakla ücretsiz","tansiyon takibi","tansiyon ölçer parmakla","tansiyon ölçer parmakla ücretsiz turkce"]
 },
 "tansiyon": {
-"t": 1793530647510,
+"t": 1795955729042,
 "s": ["tansiyon ölçer","tansiyon ölçer parmakla ücretsiz","tansiyon takibi","tansiyon ölçer parmakla","tansiyon ölçer parmakla ücretsiz turkce"]
 },
 "tansiyon ": {
-"t": 1793530647932,
+"t": 1795955729440,
 "s": ["tansiyon ölçer","tansiyon ölçer parmakla ücretsiz","tansiyon takibi","tansiyon ölçer parmakla","tansiyon ölçer parmakla ücretsiz turkce"]
 },
 "tansiyon n": {
@@ -37580,8 +37492,8 @@
 "s": []
 },
 "tansiyon t": {
-"t": 1793530646655,
-"s": ["tansiyon takibi","tansiyon takip","tansiyon takip programı","tansiyon takip home","kan şekeri tansiyon takip"]
+"t": 1795955728236,
+"s": ["tansiyon takibi","tansiyon takip home","tansiyon takip","tansiyon takip programı","tansiyon takibi vitalbeat"]
 },
 "tansiyon takibi home": {
 "t": 1793964067096,
@@ -37616,8 +37528,8 @@
 "s": ["tape it up","tape fever","tape thrower","tape measure","tape tap"]
 },
 "tar": {
-"t": 1794569345713,
-"s": ["tarım cebimde","tarayıcı","tarator","tarayıcılar","tarot"]
+"t": 1795955271112,
+"s": ["tarım cebimde","tarayıcı","tarot","tarayıcılar","tarım kredi kooperatifi"]
 },
 "tara": {
 "t": 1794048004721,
@@ -37702,14 +37614,6 @@
 "tarihine": {
 "t": 1795089647071,
 "s": []
-},
-"tarka": {
-"t": 1793530187009,
-"s": ["tarkan king","tarkan","tarkan kek","tarkan kimdir","tarkan pink"]
-},
-"tarkan k": {
-"t": 1793530187430,
-"s": ["tarkan king","tarkan kek","tarkan kimdir","tarkan kim","tarkan king 2"]
 },
 "tarkan ki": {
 "t": 1795868475372,
@@ -37824,15 +37728,15 @@
 "s": ["tatlı klavye temaları"]
 },
 "tav": {
-"t": 1793619228953,
-"s": ["tavla","tavuk oyunu","tavla plus","tavla internetsiz","tavla online"]
+"t": 1795955881484,
+"s": ["tavla","tavuk oyunu","tavla plus","tavla internetsiz","tavuk oyunları"]
 },
 "tavl": {
 "t": 1795613196879,
 "s": ["tavla","tavla plus","tavla internetsiz","tavla online","tavla stars"]
 },
 "tavla": {
-"t": 1793619576317,
+"t": 1795955882303,
 "s": ["tavla","tavla plus","tavla internetsiz","tavla online","tavla stars"]
 },
 "tavla ": {
@@ -37850,6 +37754,10 @@
 "tavla ö": {
 "t": 1795868060350,
 "s": ["tavla öğrenme oyunu","tavla öğren","tavla öğretici","tavla ögren","tavla öğrenme"]
+},
+"tavla online": {
+"t": 1795955881886,
+"s": ["tavla online","tavla online türkçe","tavla online ve internetsiz","tavla online gamyun","uzun tavla online"]
 },
 "tavla oy": {
 "t": 1793791114791,
@@ -38000,7 +37908,11 @@
 "s": ["tekne oyunları","tekne oyunu","tekne sürme oyunu","tekne yapma oyunu","tekne ile balık tutma oyunu"]
 },
 "tel": {
-"t": 1794917525157,
+"t": 1795955593192,
+"s": ["telegram","telegram x","telefon","telekom online işlem","telefon oyunu"]
+},
+"tele": {
+"t": 1795955595121,
 "s": ["telegram","telegram x","telefon","telekom online işlem","telefon oyunu"]
 },
 "telef": {
@@ -38063,6 +37975,10 @@
 "t": 1795613199333,
 "s": ["telefon temizleyici ve hizlandirici","telefon temizleyici","telefon takip programi ücretsiz","telefon temizleme","telefon tamir etme oyunları"]
 },
+"telefon te": {
+"t": 1795955594608,
+"s": ["telefon temizleyici ve hizlandirici","telefon temizleyici","telefon temizleme","telefon temizleme uygulaması","telefon temizleyici ve hizlandirici türkçe"]
+},
 "telefon temi": {
 "t": 1794047685428,
 "s": ["telefon temizleyici ve hizlandirici","telefon temizleyici","telefon temizleme","telefon temizleyicisi","telefon temizleyici ve hizlandirici türkçe"]
@@ -38090,6 +38006,10 @@
 "telefon temizleme cihazı": {
 "t": 1794483496313,
 "s": []
+},
+"telefon temizleyici": {
+"t": 1795955593987,
+"s": ["telefon temizleyici ve hizlandirici","telefon temizleyici","telefon temizleyici ve hizlandirici türkçe","telefon temizleyicisi","telefon temizleyici ve hizlandirici ücretsiz"]
 },
 "telefon z": {
 "t": 1794310343850,
@@ -38164,8 +38084,8 @@
 "s": ["temalar","temalar redmi","temalar uygulaması","temalar xiaomi","temalar samsung"]
 },
 "temalar": {
-"t": 1793877556520,
-"s": ["temalar","temalar redmi","temalar uygulaması","temalar xiaomi","temalar samsung"]
+"t": 1795955690778,
+"s": ["temalar","temalar redmi","temalar uygulaması","temalar samsung","temalar xiaomi"]
 },
 "temalar xiaomi": {
 "t": 1793877556114,
@@ -38324,12 +38244,12 @@
 "s": ["tetris oyunu en çok oynanan"]
 },
 "tev": {
-"t": 1793619265854,
-"s": ["tevekkülvakti","tev","tevakku","tevhid meali","tev burs"]
+"t": 1795955933506,
+"s": ["tevekkülvakti","tevakku","tevhid meali","tev","tevakku arapça"]
 },
 "tevk": {
-"t": 1793619265441,
-"s": ["tevkil","tevkifatlı fatura hesaplama","tevkilim","tevkifat hesaplama","tevkil pro"]
+"t": 1795955933105,
+"s": ["tevkil","tevkilim","tevkifatlı fatura hesaplama","tevkifat hesaplama","tevkil pro"]
 },
 "tevki": {
 "t": 1794047741248,
@@ -39407,10 +39327,6 @@
 "t": 1795612831008,
 "s": ["traktör oyunları 2019","traktör oyunları 2019 yük taşıma internetsiz","traktör oyunları 2019 yük taşıma süresiz","traktör oyunları 2019 yük taşıma","traktör oyunları 2019 internetsiz"]
 },
-"traktör oyunları 2019 balya": {
-"t": 1793530194992,
-"s": []
-},
 "traktör oyunları a": {
 "t": 1795439836287,
 "s": ["traktör oyunları araba oyunları","traktör oyunları aç","traktör oyunları ama","traktör oyunları ama parasız","traktör oyunları ama çok güzel"]
@@ -39832,7 +39748,7 @@
 "s": ["trt cocuk","trt cocuk kitaplik","trt cocuk oyun dunyasi","trt cocuk oyunlari","trt cocuk anaokulu"]
 },
 "trt ço": {
-"t": 1794569098731,
+"t": 1795955836201,
 "s": ["trt çocuk","trt çocuk oyunları","trt çocuk kitaplık","trt çocuk oyunları internetsiz","trt çocuk oyunu"]
 },
 "trt çocu": {
@@ -39844,7 +39760,7 @@
 "s": ["trt cocuk","trt cocuk kitaplik","trt cocuk oyun dunyasi","trt cocuk oyunlari","trt cocuk anaokulu"]
 },
 "trt çocuk": {
-"t": 1794569099964,
+"t": 1795955836618,
 "s": ["trt çocuk","trt çocuk oyunları","trt çocuk kitaplık","trt çocuk oyunları internetsiz","trt çocuk oyunu"]
 },
 "trt cocuk ": {
@@ -39864,8 +39780,8 @@
 "s": []
 },
 "trt çocuk m": {
-"t": 1793619186752,
-"s": ["trt çocuk mobil","trt çocuk müzik atölyesi","trt çocuk masalları","trt çocuk mobil uygulaması","trt çocuk müzik"]
+"t": 1795955837012,
+"s": ["trt çocuk mobil","trt çocuk müzik atölyesi","trt çocuk masalları","trt çocuk müzik","trt çocuk maysa ve bulut"]
 },
 "trt çocuk mac": {
 "t": 1795529063728,
@@ -39876,7 +39792,7 @@
 "s": []
 },
 "trt çocuk mü": {
-"t": 1793619185953,
+"t": 1795955835587,
 "s": ["trt çocuk müzik atölyesi","trt çocuk müzik","trt çocuk müzik oyunu","trt çocuk müzik oyunları"]
 },
 "trt çocuk müzik ": {
@@ -41047,10 +40963,6 @@
 "t": 1795529363178,
 "s": ["ücretsiz oyunlar zeka","ücretsiz oyunlar zeka oyunları","zeka geliştiren oyunlar ücretsiz","ücretsiz zeka geliştirici oyunlar"]
 },
-"ücretsiz p": {
-"t": 1793530213323,
-"s": ["ücretsiz pdf dönüştürücü","ücretsiz pdf okuyucu","ücretsiz pdf","ücretsiz pdf düzenleyici","ücretsiz pdf indir"]
-},
 "ücretsiz pi": {
 "t": 1795868509552,
 "s": ["ücretsiz piyano oyunları","ücretsiz piyano","ücretsiz piyano oyunu","ücretsiz pilates uygulaması","ücretsiz pinterest"]
@@ -41058,18 +40970,6 @@
 "ücretsiz piş": {
 "t": 1795868508113,
 "s": ["ücretsiz pişti oyunu","ücretsiz pişti"]
-},
-"ücretsiz pişt": {
-"t": 1793530214195,
-"s": ["ücretsiz pişti oyunu","ücretsiz pişti"]
-},
-"ücretsiz pişti ": {
-"t": 1793530213768,
-"s": ["ücretsiz pişti oyunu","ücretsiz pişti"]
-},
-"ücretsiz pişti oyunu": {
-"t": 1793530212905,
-"s": ["ücretsiz pişti oyunu"]
 },
 "ücretsiz w": {
 "t": 1795868513134,
@@ -41206,6 +41106,14 @@
 "unicorn b": {
 "t": 1795868102530,
 "s": ["unicorn boyama","unicorn boyama oyunu","unicorn boyama oyunları","unicorn bakma oyunu","unicorn boyaması"]
+},
+"unicorn g": {
+"t": 1795955143991,
+"s": ["unicorn games","unicorn giydirme oyunu","unicorn game","unicorn giydirme","unicorn game unicorn game"]
+},
+"unicorn giydirme oyunları": {
+"t": 1795955145382,
+"s": []
 },
 "universal tra": {
 "t": 1795529242990,
@@ -41620,15 +41528,15 @@
 "s": ["vibe short","vibes ai","vibesart","vibes","vibeshort al kısa diziler"]
 },
 "vid": {
-"t": 1793530471678,
-"s": ["video indirme programi","video duzenleyici","video","video oynatıcı","video kaydedici"]
+"t": 1795955450906,
+"s": ["video indirme programi","video duzenleyici","video","video kaydedici","video oynatıcı"]
 },
 "vide": {
 "t": 1795613226413,
 "s": ["video indirme programi","video duzenleyici","video","video oynatıcı","video kaydedici"]
 },
 "video": {
-"t": 1794225332031,
+"t": 1795955451305,
 "s": ["video indirme programi","video duzenleyici","video","video kaydedici","video oynatıcı"]
 },
 "video ": {
@@ -41836,8 +41744,8 @@
 "s": ["vr dövüş oyunları","vr dinosaur","vr dövüş","vr drone","vr deadpool"]
 },
 "w": {
-"t": 1794917599108,
-"s": ["whatsapp","whatsapp business","weplay","wattpad","word"]
+"t": 1795955236851,
+"s": ["whatsapp","weplay","whatsapp business","wattpad","word"]
 },
 "wa": {
 "t": 1794225735744,
@@ -42640,8 +42548,8 @@
 "s": ["yaş hesaplama","yaş boy kilo hesaplama","yaş büyütme programı ücretsiz","yaş tahmin etme","yaş hesaplama programı"]
 },
 "yaş h": {
-"t": 1793530545986,
-"s": ["yaş hesaplama","yaş hesaplama programı","yaş hesaplama uygulaması","yaş hesaplayıcı","4 yaş hikaye"]
+"t": 1795955579166,
+"s": ["yaş hesaplama","yaş hesaplama programı","yaş hesaplayıcı","yaş hesaplama uygulaması","yaş hesaplama makinesi"]
 },
 "yaş hesaplama makinesi": {
 "t": 1794048032060,
@@ -42680,8 +42588,8 @@
 "s": ["yazıya çevirme","sesi yazıya çevirme","sesi yazıya çevirme ücretsiz","videoyu yazıya çevirme","videodaki sesi yazıya çevirme"]
 },
 "ye": {
-"t": 1794484027240,
-"s": ["yemeksepeti","yemek oyunları","yeni oyunlar","yemek","yemeksepeti express"]
+"t": 1795955670139,
+"s": ["yemeksepeti","yemek oyunları","yemek oyunu","yeni oyunlar","yemek"]
 },
 "yed": {
 "t": 1794484026831,
@@ -43166,14 +43074,6 @@
 "yuri": {
 "t": 1794483611993,
 "s": ["yuri","yuri boyka oyunu","yuri boyka","yuri konkan","yuri boyka dövüş oyunları"]
-},
-"yusu": {
-"t": 1793530236416,
-"s": ["yusuf köfteci","yusuf","yusuf yaman","yusuf taşçı","yusufte"]
-},
-"yusuf ": {
-"t": 1793530236839,
-"s": ["yusuf köfteci","yusuf yaman","yusuf taşçı","yusuf oyunu","yusuf öncebe odtülüler"]
 },
 "yusuf t": {
 "t": 1795868532853,
