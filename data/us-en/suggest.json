@@ -491,6 +491,10 @@
 "t": 1794829198893,
 "s": ["2fas","2fa authenticator","2fas authenticator app free","2fa authentication app","2fas auth"]
 },
+"2k": {
+"t": 1796927676128,
+"s": ["2k","2k27","2k hq","2k26","2k25"]
+},
 "3 ": {
 "t": 1794568367186,
 "s": ["3 player games","3 year old games","3 fun","3 rivers mobile banking","3 card poker"]
@@ -531,14 +535,6 @@
 "t": 1794916974882,
 "s": ["3 years old games","3 years old games free","3 years old games offline","3 years kids games","3 years games"]
 },
-"3d": {
-"t": 1794483178091,
-"s": ["3d","3d model maker","3ds emulator","3d wallpaper","3d tuning"]
-},
-"3d ": {
-"t": 1794483178512,
-"s": ["3d model maker","3d wallpaper","3d tuning","3d games","3d animation"]
-},
 "3d d": {
 "t": 1794740979218,
 "s": ["3d driving class","3d driving class 2","3d drawing app","3d driving game","3d driving"]
@@ -554,10 +550,6 @@
 "3d hy": {
 "t": 1794916987563,
 "s": ["3d hyper casual games","3d hyundai car game","3d hyderabad 3d","3d hyper drift arena","3d hyper"]
-},
-"3d l": {
-"t": 1794483177672,
-"s": ["3d live wallpaper","3d launcher","3d launcher for android 2026","3d live wallpapers 4k and 4d","3d led fan"]
 },
 "4k wall": {
 "t": 1794652992019,
@@ -610,18 +602,6 @@
 "a": {
 "t": 1796740825586,
 "s": ["amazon","ai","among us","authenticator","android auto"]
-},
-"ab": {
-"t": 1794483131839,
-"s": ["abc","abcmouse","abpv","abercrombie and fitch","abc news"]
-},
-"abc": {
-"t": 1794483132251,
-"s": ["abc","abcmouse","abc news","abc sports","abc games"]
-},
-"abc ": {
-"t": 1794483131423,
-"s": ["abc kids","abc games","abcmouse","abc news","abc sports"]
 },
 "abstract h": {
 "t": 1794917000005,
@@ -756,8 +736,8 @@
 "s": ["affirm","afterpay","aflac mobile app","after effects","aftership"]
 },
 "aff": {
-"t": 1795528659584,
-"s": ["affirm","affinity","affine","affirmations","affinity federal credit union"]
+"t": 1796927680396,
+"s": ["affirm","affinity","affirmations","affirm mobile app","affinity federal credit union"]
 },
 "affi": {
 "t": 1796740994879,
@@ -770,6 +750,18 @@
 "affirm": {
 "t": 1796740995283,
 "s": ["affirm","affirmations","affirm mobile app","affirm buy now pay over time","affirmation app"]
+},
+"affirm ap": {
+"t": 1796927686664,
+"s": ["affirm app download","affirm app amazon","affirm app free","affirm app android","affirm application"]
+},
+"affirm app": {
+"t": 1796927687066,
+"s": ["affirm app download","affirm app amazon","affirm app free","affirm app android","affirm application"]
+},
+"affirm apps": {
+"t": 1796927686262,
+"s": ["affirm apps","apps like affirm"]
 },
 "affirma": {
 "t": 1796740994479,
@@ -814,10 +806,6 @@
 "ai ": {
 "t": 1796740666825,
 "s": ["ai apps","ai chat","ai video generator","ai image generator","ai dungeon"]
-},
-"ai a": {
-"t": 1794483029085,
-"s": ["ai apps","ai art","ai assistant","ai agent","ai art generator"]
 },
 "ai b": {
 "t": 1794741490139,
@@ -987,14 +975,6 @@
 "t": 1794741062822,
 "s": ["ai kiss","ai keyboard","ai kiss video generator free","ai key","ai keyboard for android"]
 },
-"ai l": {
-"t": 1794483001173,
-"s": ["ai launcher","ai language learning","ai lawyer","ai logo maker","ai logo generator"]
-},
-"ai la": {
-"t": 1794483082017,
-"s": ["ai launcher","ai language learning","ai lawyer","ai language tutor","ai lawyer app free"]
-},
 "ai n": {
 "t": 1794829391646,
 "s": ["ai note taker","ai note taker free","ai notes","ai no restrictions","ai no filter"]
@@ -1002,18 +982,6 @@
 "ai na": {
 "t": 1794829391247,
 "s": ["ai narrator","ai nano banana","ai navigation","ai name generator","ai name editor"]
-},
-"ai photo": {
-"t": 1794483251265,
-"s": ["ai photo editor","ai photo generator","ai photo","ai photo generator free unlimited","ai photo enhancer"]
-},
-"ai photo ": {
-"t": 1794483251665,
-"s": ["ai photo editor","ai photo generator","ai photo generator free unlimited","ai photo enhancer","ai photo editor free"]
-},
-"ai photo m": {
-"t": 1794483250850,
-"s": ["ai photo maker","ai photo magic editor","ai photo magic","ai photo maker free","ai photo music video maker"]
 },
 "ai pl": {
 "t": 1794568271538,
@@ -1038,10 +1006,6 @@
 "ai re": {
 "t": 1794568743723,
 "s": ["ai reel","ai remodel","ai retouch","ai resume builder","ai reader"]
-},
-"ai s": {
-"t": 1794483226751,
-"s": ["ai song generator","ai song maker","ai social media","ai story generator","ai studio"]
 },
 "ai t": {
 "t": 1794652969888,
@@ -1114,6 +1078,14 @@
 "air combat": {
 "t": 1794829299720,
 "s": ["air combat","air combat games","air combat online","air combat ol","air combat simulator"]
+},
+"airb": {
+"t": 1796927693819,
+"s": ["airbnb","airbuds","airbrush","airbattery","airbuds widget"]
+},
+"airbuds": {
+"t": 1796927693426,
+"s": ["airbuds","airbuds widget","airbuds app","airbuds spotify","airbuds fm"]
 },
 "airl": {
 "t": 1794829117452,
@@ -1311,6 +1283,26 @@
 "t": 1795954069456,
 "s": []
 },
+"alarm s": {
+"t": 1796927705851,
+"s": ["alarm sounds","alarm sounds and ringtones","alarm samsung","alarm sounds and ringtones free","alarm sync"]
+},
+"alarm so": {
+"t": 1796927705423,
+"s": ["alarm sounds","alarm sounds and ringtones","alarm sounds and ringtones free","alarm songs","alarm sound app"]
+},
+"alarm sou": {
+"t": 1796927704992,
+"s": ["alarm sounds","alarm sounds and ringtones","alarm sounds and ringtones free","alarm sound app","alarm sounds for android"]
+},
+"alarm sounds": {
+"t": 1796927704543,
+"s": ["alarm sounds","alarm sounds and ringtones","alarm sounds and ringtones free","alarm sounds free","alarm sounds download"]
+},
+"alarms": {
+"t": 1796927708250,
+"s": ["alarms","alarms sounds","alarms for heavy sleepers","alarm clock","alarms and reminders"]
+},
 "all c": {
 "t": 1794741464358,
 "s": ["all cast","all cast tv and screen mirroring","all currency converter","all care evv","all car games"]
@@ -1458,10 +1450,6 @@
 "anniversary": {
 "t": 1794829629566,
 "s": ["anniversary app","anniversary tracker","anniversary","anniversary photo frame","anniversary counter"]
-},
-"ant": {
-"t": 1794483059372,
-"s": ["antivirus apps","anthem blue cross blue shield app","antistress","antigravity","ant"]
 },
 "anx": {
 "t": 1796651625296,
@@ -1680,8 +1668,12 @@
 "s": ["audible","audiomack","audio recorder","audacy","audio editor"]
 },
 "aut": {
-"t": 1794916944995,
+"t": 1796927724600,
 "s": ["authenticator","auto clicker","authenticator app microsoft","autozone","authenticator app for android"]
+},
+"auth": {
+"t": 1796927724158,
+"s": ["authenticator","authenticator app microsoft","authenticator app for android","authy","authenticare 3 0"]
 },
 "authe": {
 "t": 1796741224371,
@@ -1843,10 +1835,6 @@
 "t": 1796741228530,
 "s": ["baby in yellow","baby games","babybus","baby shark","baby tracker"]
 },
-"baby a": {
-"t": 1794483229319,
-"s": ["baby and yellow","baby app","baby apps for pregnancy","baby and daddy","baby angela"]
-},
 "baby h": {
 "t": 1794568328955,
 "s": ["baby hazel","baby hazel games","baby heartbeat listener","baby heartbeat monitor for pregnancy","baby hospital games"]
@@ -1863,22 +1851,6 @@
 "t": 1794568328538,
 "s": ["baby heart rate monitor app","baby heart rate monitor free app","baby heart rate monitor","baby heart rate","pregnancy baby heart rate monitor"]
 },
-"baby p": {
-"t": 1794482925107,
-"s": ["baby phone","baby panda","baby pro","baby panda games","baby panda world"]
-},
-"baby pand": {
-"t": 1794482925521,
-"s": ["baby panda","baby panda games","baby panda world","baby panda care","baby panda supermarket"]
-},
-"baby panda": {
-"t": 1794482925941,
-"s": ["baby panda","baby panda games","baby panda world","baby panda care","baby panda supermarket"]
-},
-"baby pandas": {
-"t": 1794482924690,
-"s": ["baby pandas town","baby pandas","baby pandas supermarket","baby pandas first aid tips","baby pandas world"]
-},
 "baby s": {
 "t": 1794829305865,
 "s": ["baby shark","baby shark games","baby simulator","baby shark hospital","baby signal"]
@@ -1892,11 +1864,11 @@
 "s": ["baby tracker","baby tracker app","baby trend app","baby translator","baby tracker newborn log"]
 },
 "baby tr": {
-"t": 1796046954754,
+"t": 1796927729454,
 "s": ["baby tracker","baby tracker app","baby trend app","baby translator","baby tracker newborn log"]
 },
 "baby tra": {
-"t": 1796046938572,
+"t": 1796927727033,
 "s": ["baby tracker","baby tracker app","baby translator","baby tracker newborn log","baby tracking app"]
 },
 "baby trac": {
@@ -2004,12 +1976,24 @@
 "s": ["background remover","background remover app","background remover free","background remove","background removal"]
 },
 "background remov": {
-"t": 1796046963192,
-"s": ["background remover","background remover app","background remover free","background remove","background removal"]
+"t": 1796927731930,
+"s": ["background remover","background remover app","background remover free","background removal","background remove"]
 },
 "background remove": {
 "t": 1796835495085,
 "s": ["background remover","background remover app","background remover free","background remove","background remover app free"]
+},
+"background remove ": {
+"t": 1796927732801,
+"s": ["background remove app","background remove karne wala app","background remove video","background remove photo","background remove bg"]
+},
+"background remove a": {
+"t": 1796927732374,
+"s": ["background remove app","background remove app photo","background remove app free","background remove ai","background remove app video"]
+},
+"background remove app": {
+"t": 1796927731489,
+"s": ["background remove app","background remove app photo","background remove app free","background remove app video","background remove application"]
 },
 "background remover": {
 "t": 1796835493822,
@@ -2071,14 +2055,6 @@
 "t": 1794917035367,
 "s": ["balloon pop match 3","balloon pop monkey","balloon pop money","balloon pop match 3 games","pop the balloon earn money"]
 },
-"ban": {
-"t": 1794482829654,
-"s": ["bank of america","bandlab","band","bank and online banking","bandana jobs"]
-},
-"bank": {
-"t": 1794482829247,
-"s": ["bank of america","bank and online banking","bank","bank mobile app","banking apps"]
-},
 "bar": {
 "t": 1796740808358,
 "s": ["barq","barnes and noble","barbie","barcode scanner","barclays credit card app"]
@@ -2092,15 +2068,15 @@
 "s": ["barcode scanner","barcode reader","barcode generator","barcode scanner app free","barcode reader and scanner"]
 },
 "barcode": {
-"t": 1796046993091,
+"t": 1796927738303,
 "s": ["barcode scanner","barcode reader","barcode generator","barcode scanner app free","barcode reader and scanner"]
 },
 "barcode ": {
-"t": 1796046993499,
+"t": 1796927738734,
 "s": ["barcode scanner","barcode reader","barcode generator","barcode scanner app free","barcode reader and scanner"]
 },
 "barcode s": {
-"t": 1796046992695,
+"t": 1796927737862,
 "s": ["barcode scanner","barcode scanner app free","barcode scanner app","barcode scanner free","barcode scan"]
 },
 "barcode scan": {
@@ -2162,42 +2138,6 @@
 "based rpg": {
 "t": 1794652767662,
 "s": ["turn based rpg games","text based rpg","turned based rpg","text based rpg offline","turn based rpgs"]
-},
-"batte": {
-"t": 1794483183477,
-"s": ["battery","battery widget","battery emoji buddies","battery health","battery sound notification"]
-},
-"battery": {
-"t": 1794483183879,
-"s": ["battery","battery widget","battery emoji buddies","battery health","battery sound notification"]
-},
-"battery ": {
-"t": 1794483184290,
-"s": ["battery widget","battery emoji buddies","battery health","battery sound notification","battery emoji"]
-},
-"battery i": {
-"t": 1794483183062,
-"s": ["battery icon","battery info","battery icon changer","battery icon style android","battery indicator percentage"]
-},
-"battery ic": {
-"t": 1794483186252,
-"s": ["battery icon","battery icon changer","battery icon style android","battery icon customize","battery icon app"]
-},
-"battle": {
-"t": 1794483245650,
-"s": ["battlenet","battle cats","battleship","battle royale","battlefield"]
-},
-"battle ga": {
-"t": 1794483246063,
-"s": ["battle gang","battle games","battle games for free","battle gang beast","battle games offline"]
-},
-"battle gam": {
-"t": 1794483244846,
-"s": ["battle games","battle gang","battle games for free","battle games offline","battle games free"]
-},
-"battle game": {
-"t": 1794483245250,
-"s": ["battle games","battle game battle game","battle games online","battle games for free","battle game battle"]
 },
 "be": {
 "t": 1794568255159,
@@ -2438,10 +2378,6 @@
 "bible st": {
 "t": 1794653027008,
 "s": ["bible study","bible study apps free","bible study fellowship app","bible study apps","bible stories for adults"]
-},
-"bible t": {
-"t": 1794482911940,
-"s": ["bible trivia","bible trivia game free","bible tracker","bible tiles","bible tea"]
 },
 "big": {
 "t": 1794740916342,
@@ -2867,10 +2803,6 @@
 "t": 1794653200869,
 "s": ["bike map","bike mayhem","bike mileage tracker","bike messenger 24","bike map app"]
 },
-"bike r": {
-"t": 1794483402199,
-"s": ["bike racing games","bike rider","bike race game","bike riding games","bike ride tracker free"]
-},
 "bike ra": {
 "t": 1794829173420,
 "s": ["bike racing games","bike race game","bike racing championship","bike racer","bike race master"]
@@ -2890,6 +2822,14 @@
 "bike racing g": {
 "t": 1794829173018,
 "s": ["bike racing games","bike racing game 3d 2026","bike racing games 3d offline 2026","bike racing game 1gb","bike racing game kawasaki ninja h2r"]
+},
+"bike t": {
+"t": 1796927740389,
+"s": ["bike tracker","bike trails","bike tricks","bike town","bike trails app"]
+},
+"bike tracker": {
+"t": 1796927739928,
+"s": ["bike tracker","bike tracker app","bike tracker free","bike tracker offline","bike tracker game"]
 },
 "bike u": {
 "t": 1794916953878,
@@ -2935,6 +2875,26 @@
 "t": 1796651529467,
 "s": ["binance","binance us","binaural beats","binance crypto trading app","binance pro"]
 },
+"binan": {
+"t": 1796927756797,
+"s": ["binance","binance us","binance crypto trading app","binance buy bitcoin crypto","binance pro"]
+},
+"binanc": {
+"t": 1796927756367,
+"s": ["binance","binance us","binance crypto trading app","binance buy bitcoin crypto","binance pro"]
+},
+"binance": {
+"t": 1796927755913,
+"s": ["binance","binance us","binance crypto trading app","binance buy bitcoin crypto","binance pro"]
+},
+"binance buy b": {
+"t": 1796927755489,
+"s": ["binance buy bitcoin crypto","binance buy bitcoin","binance buy bitcoin and crypto app","binance buy bitcoin and crypto","binance buy bitcoin and crypto binance inc"]
+},
+"binance buy bitcoin crypto": {
+"t": 1796927755002,
+"s": ["binance buy bitcoin crypto","binance buy bitcoin cryptocurrency securely","binance buy bitcoin crypto binance inc","binance buy bitcoin and crypto app","binance us buy bitcoin crypto"]
+},
 "binau": {
 "t": 1796741288215,
 "s": ["binaural beats","binaural beats generator","binaural beats free","binaural","binaural beats therapy"]
@@ -2975,18 +2935,6 @@
 "t": 1794568401263,
 "s": ["binaural beats generator","binaural beats generator tmsoft","binaural beats generator free","good vibes binaural beats","binaural beats frequency generator"]
 },
-"bing": {
-"t": 1794483145919,
-"s": ["bing","bingo","bingo cash","bingo games","bingo blitz"]
-},
-"bingo ": {
-"t": 1794483146335,
-"s": ["bingo cash","bingo games","bingo blitz","bingo bar","bingo live"]
-},
-"bingo d": {
-"t": 1794483145503,
-"s": ["bingo dice","bingo dreams","bingo dice game","bingo dice cash","bingo drive"]
-},
 "bini to": {
 "t": 1796046922334,
 "s": ["bini toddler drawing games","bini toddler drawing","bini toddler","beanie toddler drawing","beanie toddler drawing games"]
@@ -3008,8 +2956,8 @@
 "s": ["bird","birdfy app","bird identification apps","bird games","birthday calendar"]
 },
 "bird": {
-"t": 1795528742014,
-"s": ["bird","bird identification apps","birdfy app","bird games","bird app"]
+"t": 1796927761268,
+"s": ["bird","birdfy app","bird identification apps","bird games","bird scooter"]
 },
 "bird ": {
 "t": 1796740824040,
@@ -3026,6 +2974,10 @@
 "bird so": {
 "t": 1796741262336,
 "s": ["bird sort","bird sort 2","bird sound identifier","bird sounds","bird sort game"]
+},
+"bird son": {
+"t": 1796927760830,
+"s": ["bird song identification apps","bird song identifier","bird song app","bird songs","bird song identification apps free"]
 },
 "bird sort": {
 "t": 1796741261919,
@@ -3110,18 +3062,6 @@
 "bl": {
 "t": 1796740739523,
 "s": ["block blast","blink app","bluesky","block craft","blooket"]
-},
-"blac": {
-"t": 1794483045359,
-"s": ["black hole","blackjack","blackmagic camera","blackboard","blacksmith"]
-},
-"black ": {
-"t": 1794483045767,
-"s": ["black hole","black rock coffee app","black magic cam","blackjack","black blast"]
-},
-"black c": {
-"t": 1794483044958,
-"s": ["black clover","black clover games","black color","black color paint by number","black crazy"]
 },
 "black jack": {
 "t": 1795954479088,
@@ -3228,16 +3168,20 @@
 "s": ["block puzzle new","block puzzle new game 2026","block puzzle new 2026","new block stacking puzzle games","block puzzle games new"]
 },
 "bloo": {
-"t": 1795528748926,
-"s": ["bloons td","blood strike","blooket","blood pressure app","bloons blitz"]
+"t": 1796927763848,
+"s": ["blooket","bloons td","blood strike","blood pressure app","bloons blitz"]
 },
 "blood": {
-"t": 1795783278850,
-"s": ["blood strike","blood pressure app","blood pressure monitor","blood sugar app free","blood box"]
+"t": 1796927763399,
+"s": ["blood strike","blood pressure app","blood box","blood pressure monitor","blood sugar app free"]
 },
 "blood ": {
-"t": 1795783609668,
-"s": ["blood strike","blood pressure app","blood pressure monitor","blood box","blood sugar app free"]
+"t": 1796927766301,
+"s": ["blood strike","blood pressure app","blood box","blood pressure monitor","blood sugar app free"]
+},
+"blood d": {
+"t": 1796927765875,
+"s": ["blood donor app","blood donor","blood donor american red cross","blood donation app","blood detector"]
 },
 "blood p": {
 "t": 1795783609274,
@@ -3383,6 +3327,14 @@
 "t": 1794917047834,
 "s": ["blood sugar app free","blood sugar test fingerprint","blood sugar monitor","blood sugar tracker","blood sugar care and bp monitor"]
 },
+"bloom": {
+"t": 1796927773157,
+"s": ["bloom","bloomberg","bloomchic","bloomingdales app","bloomy"]
+},
+"bloomz": {
+"t": 1796927773579,
+"s": ["bloomz","bloomz app","bloomz parent app","bloomz app free"]
+},
 "bloon": {
 "t": 1796740740324,
 "s": ["bloons td","bloons blitz","bloons td 6","bloons td 6 netflix","bloons td 5"]
@@ -3416,11 +3368,11 @@
 "s": ["blossom color","blossom color by number","blossom coloring","blossom color floral serenity","blossom color floral"]
 },
 "bm": {
-"t": 1795528759529,
-"s": ["bmo","bmi calculator","bmx","bmo harris mobile banking app","bmw app"]
+"t": 1796927777198,
+"s": ["bmo","bmx","bmi calculator","bmo harris mobile banking app","bmw app"]
 },
 "bmi": {
-"t": 1796047136133,
+"t": 1796927776783,
 "s": ["bmi calculator","bmi music publishing","bmi music","bmi calculator app free","bmi app"]
 },
 "bmi ": {
@@ -3540,12 +3492,12 @@
 "s": ["board games","boa","boat games","board game arena","board kings"]
 },
 "boar": {
-"t": 1796047186243,
-"s": ["board games","board kings","board game arena","boards","board adventure"]
+"t": 1796927796258,
+"s": ["board games","board game arena","board kings","boards","board adventure"]
 },
 "board": {
-"t": 1796047179313,
-"s": ["board games","board kings","board game arena","boards","board adventure"]
+"t": 1796927804223,
+"s": ["board games","board game arena","board kings","boards","board adventure"]
 },
 "board ": {
 "t": 1796740689558,
@@ -3887,6 +3839,10 @@
 "t": 1795954941952,
 "s": ["board games youtube","ludo yarsa games board ludo offline","ludo yarsa games board ludo casual"]
 },
+"boardg": {
+"t": 1796927803815,
+"s": ["boardgamegeek","boardgamearena","board games","board games tv","boardgamegeek app"]
+},
 "boat": {
 "t": 1796741038908,
 "s": ["boat","boat games","boating app","boat simulator","boat trader"]
@@ -3910,30 +3866,6 @@
 "boating app": {
 "t": 1796835877585,
 "s": ["boating app","boating app download","boating apps messenger","boating apps instagram","boating app call"]
-},
-"boc": {
-"t": 1794482942593,
-"s": ["boca","boca toca boca","boc flex","boca world","bocce ball"]
-},
-"boca": {
-"t": 1794483065550,
-"s": ["boca","boca toca boca","boca world","boca toca","boca boca world"]
-},
-"boca ": {
-"t": 1794483066808,
-"s": ["boca boca","boca toca boca","boca world","boca toca","boca boca world"]
-},
-"boca h": {
-"t": 1794483150320,
-"s": ["boca hair salon","boca halloween","boca hair salon 2","boca hair salon 4","boca hairstyle"]
-},
-"boca j": {
-"t": 1794483066389,
-"s": ["boca jr","boca junior","boca juniors official app","boca jr kitchen","boca junior toca boca junior"]
-},
-"boca jr": {
-"t": 1794483065973,
-"s": ["boca jr kitchen","boca jr","toca boca jr","toca boca jr kitchen","toca boca jr netflix"]
 },
 "boo": {
 "t": 1794829425376,
@@ -4379,6 +4311,18 @@
 "t": 1794652944275,
 "s": ["brainwaves","brainwaves app","brainwaves binaural beats","brainwash","brainwell"]
 },
+"bran": {
+"t": 1796927806985,
+"s": ["branch","branded surveys","brandbee","brandy melville","branch wallet app"]
+},
+"branc": {
+"t": 1796927806591,
+"s": ["branch","branch wallet app","branch bank app","branch cash advance","branch instacart"]
+},
+"branch": {
+"t": 1796927806184,
+"s": ["branch","branch wallet app","branch bank app","branch cash advance","branch instacart"]
+},
 "braw": {
 "t": 1795954945857,
 "s": ["brawl stars","brawlhalla","brawler games","brawl stars games","brawl store"]
@@ -4419,6 +4363,10 @@
 "t": 1796741286207,
 "s": ["breathing app","breathing exercise app","breathing","breathing exercises","breathing app free"]
 },
+"breathin": {
+"t": 1796927831204,
+"s": ["breathing app","breathing exercise app","breathing","breathing exercises","breathing app free"]
+},
 "breathing": {
 "t": 1796741179128,
 "s": ["breathing app","breathing exercise app","breathing","breathing exercises","breathing app free"]
@@ -4430,6 +4378,18 @@
 "breathing app": {
 "t": 1796741285806,
 "s": ["breathing app","breathing app free","breathing app resonance","breathing app for anxiety","breathing app for kids"]
+},
+"breathing b": {
+"t": 1796927832008,
+"s": ["breathing blade destiny","breathing blade","breathing buddy","breathing ball","breathing blade destiny demon slayer"]
+},
+"breathing bl": {
+"t": 1796927831606,
+"s": ["breathing blade destiny","breathing blade","breathing blade destiny demon slayer","breathing blade destiny ya","breathing blade of destiny"]
+},
+"breathing blade": {
+"t": 1796927830803,
+"s": ["breathing blade destiny","breathing blade","breathing blade destiny demon slayer","breathing blade destiny ya","breathing blade of destiny"]
 },
 "breathing e": {
 "t": 1796740702562,
@@ -4831,10 +4791,6 @@
 "t": 1796835761298,
 "s": ["cash app","capcut","call of duty","canva","capital one"]
 },
-"cak": {
-"t": 1794483005776,
-"s": ["cake wallet","cake games","cake","cake sort","cake maker"]
-},
 "cal": {
 "t": 1796835478585,
 "s": ["call of duty","calculator","calendar","call","calorie counter"]
@@ -4887,10 +4843,6 @@
 "t": 1794829367547,
 "s": ["calls","calls blacklist","callsteward","calls and texts free","calls blacklist app"]
 },
-"calm": {
-"t": 1794483152941,
-"s": ["calm","calm health app","calming sounds for sleep free app","calming games","calm games"]
-},
 "calo": {
 "t": 1796161333303,
 "s": ["calorie counter","calottery","calorie counter free","calorie","calories trackers"]
@@ -4942,10 +4894,6 @@
 "calorie counter by fatsecret": {
 "t": 1796161320651,
 "s": ["calorie counter by fatsecret","calorie counter by fatsecret app","1 calorie counter by fatsecret"]
-},
-"cam": {
-"t": 1794483018664,
-"s": ["camera","camscanner","camera app","camtro app","campfire"]
 },
 "can ": {
 "t": 1794741112733,
@@ -5767,29 +5715,13 @@
 "t": 1795003191943,
 "s": ["car quiz","carquest","car quiz games","car quiz games offline","car qure app"]
 },
-"car r": {
-"t": 1794483306538,
-"s": ["car racing games","car rental","car race","car racing","car racing games 3d offline"]
-},
 "car racin": {
 "t": 1795003202915,
 "s": ["car racing games","car racing","car racing games 3d offline","car racing 3d","car racing games 3d"]
 },
-"car racing": {
-"t": 1794483306127,
-"s": ["car racing games","car racing","car racing games 3d offline","car racing games offline","car racing 3d"]
-},
-"car racing ga": {
-"t": 1794483399928,
-"s": ["car racing games","car racing games 3d offline","car racing games offline","car racing games 3d","car racing games free"]
-},
 "car racing gam": {
 "t": 1795003199211,
 "s": ["car racing games","car racing games 3d offline","car racing games 3d","car racing game offline","car racing games free"]
-},
-"car racing game": {
-"t": 1794483400333,
-"s": ["car racing games","car racing games 3d offline","car racing games offline","car racing games 3d","car racing games free"]
 },
 "car racing games": {
 "t": 1795003203323,
@@ -6252,8 +6184,8 @@
 "s": ["cards for kids","cards for money","cards for cash","cards for teens","cards football"]
 },
 "care": {
-"t": 1794916964637,
-"s": ["carecredit","care","caresource mobile app","carecam pro","careattend app"]
+"t": 1796927836180,
+"s": ["carecredit","carefirst blue cross blue shield","care","caresource mobile app","careem"]
 },
 "care j": {
 "t": 1794916965091,
@@ -6324,12 +6256,12 @@
 "s": ["cars","cars com app","carstream","cars royale","cars and bids"]
 },
 "cas": {
-"t": 1795528476001,
-"s": ["cash app","cash advance","casey s rewards app","casino games","castle"]
+"t": 1796927845148,
+"s": ["cash app","cash advance","caseys rewards app","casino games","castle"]
 },
 "casu": {
-"t": 1795528475601,
-"s": ["casual games","casual","casual dating apps free for adults","casual dieting","casualties unknown"]
+"t": 1796927844749,
+"s": ["casual games","casual","casualties unknown","casual dating apps free for adults","casual dieting"]
 },
 "casua": {
 "t": 1795003207011,
@@ -6623,10 +6555,6 @@
 "t": 1796835897775,
 "s": ["chatgpt","chrome","chess","chase","chime"]
 },
-"cha": {
-"t": 1794482880073,
-"s": ["chatgpt","chase","chai","character ai","chat"]
-},
 "champ": {
 "t": 1796047242231,
 "s": ["champs","champions","champions league","champva app","champion energy services"]
@@ -6675,10 +6603,6 @@
 "t": 1794741018783,
 "s": ["character creator","character customization","character creator full body","character chat","character creation"]
 },
-"chat": {
-"t": 1794482880489,
-"s": ["chatgpt","chat","chat ai","chatta","chat apps"]
-},
 "chat ": {
 "t": 1794652860451,
 "s": ["chatgpt","chat ai","chat google","chat apps","chat bot"]
@@ -6698,10 +6622,6 @@
 "chat w": {
 "t": 1794652860027,
 "s": ["chat with ai","chat with strangers","chat with girls","chat with people","chat with ai characters"]
-},
-"chatb": {
-"t": 1794482879664,
-"s": ["chatbot","chatbooks","chatbox","chatbot ai","chatbooks for android"]
 },
 "chats": {
 "t": 1794829038909,
@@ -7039,42 +6959,6 @@
 "t": 1796160423540,
 "s": ["claude","clash royale","clash of clans","class dojo","clapper"]
 },
-"classic ": {
-"t": 1794483352153,
-"s": ["classic slots","classic watch faces","classic words free","classic games","classic solitaire"]
-},
-"classic c": {
-"t": 1794483352559,
-"s": ["classic cards games","classic cars","classic cinemas","classic car games","classic cars for sale"]
-},
-"classic ca": {
-"t": 1794483351728,
-"s": ["classic cards games","classic cars","classic car games","classic cars for sale","classic card games solitaire"]
-},
-"classic d": {
-"t": 1794482931660,
-"s": ["classic dominoes","classic dino cadillacs","classic drum","classic dominoes free offline","classic dominoes game free"]
-},
-"classic di": {
-"t": 1794482932079,
-"s": ["classic dino cadillacs","classic digital watch face","classic dino","classic dino game","classic dino cadillacs lite game"]
-},
-"classic dic": {
-"t": 1794482931249,
-"s": ["classic dice","classic dictionary","yatzy classic dice game","classic ludo dice"]
-},
-"classic dice game": {
-"t": 1794482934072,
-"s": ["dice clubs classic dice game","yatzy classic dice game fun","yatzy classic dice game","yatzy blitz classic dice game","yatzy go classic dice game"]
-},
-"classic s": {
-"t": 1794483370232,
-"s": ["classic slots","classic solitaire","classic solitaire klondike","classic sonic","classic spades"]
-},
-"classic su": {
-"t": 1794483369811,
-"s": ["classic sudoku","classic sudoku puzzle","classic sudoku cracking the cryptic","classic super mario","classic sudoku oakever"]
-},
 "claw ": {
 "t": 1796160423942,
 "s": ["claw machine","claw machine games","claw master","clawcrazy","claw game"]
@@ -7082,26 +6966,6 @@
 "claw q": {
 "t": 1796160423140,
 "s": ["claw quest","claw quest roguelike rpg","türkçe q claw"]
-},
-"cle": {
-"t": 1794482939649,
-"s": ["cleo","cleaner for android","clean up app","clear","clever"]
-},
-"clea": {
-"t": 1794483050014,
-"s": ["cleaner for android","clean up app","clear","clean ninja","cleaning games"]
-},
-"clean": {
-"t": 1794483051217,
-"s": ["cleaner for android","clean up app","clean ninja","cleaning games","clean manager"]
-},
-"cleanu": {
-"t": 1794483050818,
-"s": ["cleanup app for android free","cleanup app","cleanup phone storage cleaner","cleanup galaxy phone cleaner","cleanup 5"]
-},
-"cleanup": {
-"t": 1794483050418,
-"s": ["cleanup app for android free","cleanup app","cleanup phone storage cleaner","cleanup galaxy phone cleaner","cleanup 5"]
 },
 "clear ": {
 "t": 1794829045651,
@@ -7116,8 +6980,8 @@
 "s": ["clipboard","clip studio paint","clickworker","clicker","clipper"]
 },
 "clic": {
-"t": 1795528836579,
-"s": ["clickworker","clicker","clickup","clicker games","click"]
+"t": 1796927856201,
+"s": ["clickworker","clicker","clicker games","clickup","clicker diy"]
 },
 "click": {
 "t": 1796740737477,
@@ -7127,6 +6991,10 @@
 "t": 1794740969550,
 "s": ["click counter","click assistant","clickup","click wood mahjong","click wood"]
 },
+"clicke": {
+"t": 1796927855394,
+"s": ["clicker","clicker games","clicker diy","clicked","clicker heroes"]
+},
 "clicker": {
 "t": 1796740738048,
 "s": ["clicker","clicker games","clicker diy","clicker heroes","clicker counter"]
@@ -7134,6 +7002,10 @@
 "clicker ": {
 "t": 1796651194221,
 "s": ["clicker games","clicker diy","clicker heroes","clicker counter","clicker diy asmr"]
+},
+"clicker counter": {
+"t": 1796927855801,
+"s": ["clicker counter","clicker counter app","clicker counter widget","number clicker counter","button clicker counter"]
 },
 "clicker g": {
 "t": 1796651177797,
@@ -7287,6 +7159,14 @@
 "t": 1795089040914,
 "s": []
 },
+"clicker gy": {
+"t": 1796927859205,
+"s": ["clicker gym game","clicker gym","muscle clicker gym game","muscle clicker gym","idle clicker gym"]
+},
+"clicks": {
+"t": 1796927871542,
+"s": ["clicks","clickshare","clickshare app","clicks cape","clicks keyboard"]
+},
 "climb": {
 "t": 1794568374425,
 "s": ["climbing games","climb","climb and jump","climbing","climb and jump obby 3d tower"]
@@ -7339,10 +7219,6 @@
 "t": 1794741406053,
 "s": ["code editor","code scanner","code generator app","code buster","code geass"]
 },
-"coi": {
-"t": 1794483083541,
-"s": ["coinbase","coin master","coin identifier and value by photo","coinbase wallet","coin"]
-},
 "coin clicker games": {
 "t": 1795089041320,
 "s": []
@@ -7360,8 +7236,8 @@
 "s": ["color by number","coloring games","coloring","color","color pop"]
 },
 "color": {
-"t": 1796161360388,
-"s": ["color by number","coloring games","color","coloring","color note"]
+"t": 1796927883734,
+"s": ["color by number","coloring games","coloring","color","color note"]
 },
 "color ": {
 "t": 1796740768382,
@@ -7732,8 +7608,8 @@
 "s": ["color up color by number offline"]
 },
 "colori": {
-"t": 1795528580367,
-"s": ["coloring games","coloring","coloring games for adults","coloring book app","coloring apps"]
+"t": 1796927883335,
+"s": ["coloring games","coloring","coloring apps","coloring games for adults","coloring book"]
 },
 "colorin": {
 "t": 1796835571101,
@@ -7867,41 +7743,9 @@
 "t": 1794916968984,
 "s": ["comparison app","mobile comparison app","product price comparison app","product comparison app","shopping price comparison app"]
 },
-"con": {
-"t": 1794483382976,
-"s": ["contacts","concora credit","connect ebt","connect network","connecteam"]
-},
 "conq": {
 "t": 1794829175725,
 "s": ["conquer countries","conqueror virtual challenge","conquer the world","conquian","conquest"]
-},
-"cont": {
-"t": 1794482904693,
-"s": ["contacts","contraction timer","controller compatible games","contour diabetes app","contest of champions"]
-},
-"contr": {
-"t": 1794482903861,
-"s": ["contraction timer","controller compatible games","contra","contracted ai","controller games"]
-},
-"contro": {
-"t": 1794482905105,
-"s": ["controller compatible games","controller games","controller","control center","control"]
-},
-"control": {
-"t": 1794482904274,
-"s": ["controller compatible games","controller games","controller","control center","control"]
-},
-"control ": {
-"t": 1794483111607,
-"s": ["control center","control theme","control screen rotation","control 4","control panel"]
-},
-"control a": {
-"t": 1794483111191,
-"s": ["control adt","control app","control ai","control a country","control ai character"]
-},
-"conv": {
-"t": 1794483382558,
-"s": ["converter app","conversion calculator","convert to pdf","converse","conversations"]
 },
 "conve": {
 "t": 1794829127640,
@@ -8428,7 +8272,7 @@
 "s": ["countdown","counter","countdown widget","countryballs","counter app"]
 },
 "countd": {
-"t": 1796161386241,
+"t": 1796927886679,
 "s": ["countdown","countdown widget","countdown app","countdown timer","countdown app free"]
 },
 "countdo": {
@@ -8440,12 +8284,12 @@
 "s": ["countdown","countdown widget","countdown app","countdown timer","countdown app free"]
 },
 "countdown": {
-"t": 1796161386646,
+"t": 1796927887076,
 "s": ["countdown","countdown widget","countdown app","countdown timer","countdown app free"]
 },
 "countdown ": {
-"t": 1796161396080,
-"s": ["countdown widget","countdown app","countdown timer","countdown app free","countdown death app"]
+"t": 1796927885474,
+"s": ["countdown widget","countdown app","countdown timer","countdown app free","countdown to christmas"]
 },
 "countdown a": {
 "t": 1796835625642,
@@ -8487,9 +8331,17 @@
 "t": 1796740865361,
 "s": ["countdown death app","countdown days app","countdown days app free","countdown days","countdown death"]
 },
+"countdown w": {
+"t": 1796927886278,
+"s": ["countdown widget","countdown widget free","countdown wallpaper","countdown widget for lock screen","countdown widget for home screen"]
+},
 "countdown widget": {
 "t": 1796740733693,
 "s": ["countdown widget","countdown widget free","countdown widget for lock screen","countdown widget for home screen","countdown widget free no ads"]
+},
+"countdown widget free": {
+"t": 1796927885875,
+"s": ["countdown widget free","countdown widget free no ads","christmas countdown widget free","holiday countdown widget free","day countdown widget free"]
 },
 "coupl": {
 "t": 1795089215685,
@@ -8887,14 +8739,6 @@
 "t": 1796651492778,
 "s": ["discord","doordash","disney plus","duolingo","dealseek"]
 },
-"da": {
-"t": 1794482882875,
-"s": ["dating app","dasher","dave","dazn","daves hot chicken"]
-},
-"dai": {
-"t": 1794483365469,
-"s": ["dairy queen","dailymotion","dailypay","dairyland insurance","daily wire"]
-},
 "dail": {
 "t": 1796651586789,
 "s": ["dailymotion","dailypay","daily wire","daily horoscope","daily gift"]
@@ -8999,10 +8843,6 @@
 "t": 1794917027682,
 "s": ["dance","dancefitme","dance games","dance ai","dance with the dead"]
 },
-"das": {
-"t": 1794482882474,
-"s": ["dasher","dash","dashlane","dash in","dasher app update"]
-},
 "day": {
 "t": 1794653036083,
 "s": ["dayforce","dayforce wallet","daybetter led lights app","dayz","dayuse"]
@@ -9018,10 +8858,6 @@
 "de": {
 "t": 1796836147610,
 "s": ["dealseek","delta","depop","dexcom g7","deepseek"]
-},
-"dea": {
-"t": 1794483321077,
-"s": ["dealseek","dead as disco","dealdash","dead cells","dear passengers"]
 },
 "dead": {
 "t": 1794568446269,
@@ -9107,33 +8943,13 @@
 "t": 1795089228385,
 "s": ["deep sea fishing games","deep sea fishing","deep sea games","deep sea diver","deep sea survival"]
 },
-"def": {
-"t": 1794483284867,
-"s": ["deflock","deferit","defender","defilade","defense games"]
-},
-"defen": {
-"t": 1794483380141,
-"s": ["defender","defense games","defense","defend by tactacam","defence"]
-},
 "defense": {
 "t": 1794829363672,
 "s": ["defense games","defense","defense zone","defense tower","defense games offline free"]
 },
-"defense ": {
-"t": 1794483380550,
-"s": ["defense games","defense zone","defense tower","defense games offline free","defense zone 3"]
-},
 "defense 2": {
 "t": 1794829363271,
 "s": ["defense 2","defense 2d","defense 2026","tower defense 2","empire defense 2"]
-},
-"defense t": {
-"t": 1794483380963,
-"s": ["defense tower","defense tower games","defense travel system","defense tower games offline","defense td"]
-},
-"defense td": {
-"t": 1794483379728,
-"s": ["defense td","defense td zombie","defense td offline","castle defense td","tower defense td"]
 },
 "des": {
 "t": 1794568273981,
@@ -9200,20 +9016,16 @@
 "s": ["diary journal","diary journal app","diary journal with lock","diary journal game","diary journal free"]
 },
 "dic": {
-"t": 1796265329591,
+"t": 1796927890594,
 "s": ["dice","dictionary","dicks sporting good","dice dreams","dictionary app free"]
 },
 "dice": {
-"t": 1795089231644,
-"s": ["dice","dice dreams","dice of kalma","dice a million","dice with buddies"]
+"t": 1796927892027,
+"s": ["dice","dice dreams","dice of kalma","dice with buddies","dice a million"]
 },
 "dice ": {
-"t": 1796265329994,
+"t": 1796927894521,
 "s": ["dice roller","dice dreams","dice of kalma","dice with buddies","dice a million"]
-},
-"dice game": {
-"t": 1794482828831,
-"s": ["dice games","dice games free","dice games 10000","dice games 3d","dice games offline"]
 },
 "dice r": {
 "t": 1796265329190,
@@ -9286,6 +9098,10 @@
 "dice rp": {
 "t": 1795089231243,
 "s": ["dice rpg","dice rpg games","dice rpg roguelike","dice roller","dice roller dnd"]
+},
+"dice t": {
+"t": 1796927894122,
+"s": ["dice throne","dice tickets","dice throne digital","dice ticket app","dice tale"]
 },
 "dif": {
 "t": 1794568492462,
@@ -9492,7 +9308,7 @@
 "s": ["document scanner","documents","document reader","document editor","documented"]
 },
 "documen": {
-"t": 1796265412188,
+"t": 1796927903606,
 "s": ["document scanner","documents","document reader","document editor","documented"]
 },
 "document": {
@@ -9535,6 +9351,10 @@
 "t": 1796265432373,
 "s": ["document scanner free","document scanner free app","document scanner free offline","document scanner free download","document scanner free scan pdf"]
 },
+"documenta": {
+"t": 1796927903208,
+"s": ["documentary plus","documentary","documentaries","documentary apps free","documentaries and shows about monarchies"]
+},
 "domin": {
 "t": 1796161099730,
 "s": ["dominos","domino pizza","dominoes game","dominion energy app","dominos pizza app"]
@@ -9568,12 +9388,12 @@
 "s": ["download sandbox","download sam s club app","download sams club","download safeway app","download sandbox games"]
 },
 "dr": {
-"t": 1796265442620,
-"s": ["drawing apps","drive","draftkings sportsbook","dramabox","dropbox"]
+"t": 1796927915749,
+"s": ["drawing apps","draftkings sportsbook","drive","dramabox","dragon ball"]
 },
 "dra": {
-"t": 1795528904657,
-"s": ["drawing apps","draftkings sportsbook","dramabox","draftkings","dragon ball"]
+"t": 1796927913876,
+"s": ["drawing apps","draftkings sportsbook","dramabox","drawquarium","dragon ball"]
 },
 "drago": {
 "t": 1795089256185,
@@ -9660,12 +9480,28 @@
 "s": ["dragon rpg","dragon rp","dragon rpg games","dragon rpg games offline","dragon rpg offline"]
 },
 "draw": {
-"t": 1795528903810,
-"s": ["drawing apps","drawing","drawing games","drawquarium","draw music"]
+"t": 1796927909521,
+"s": ["drawing apps","drawquarium","drawing games","drawnames","draw music"]
+},
+"draw ": {
+"t": 1796927911106,
+"s": ["draw aquarium","draw names","draw music","draw something","draw animation"]
+},
+"draw s": {
+"t": 1796927910708,
+"s": ["draw something","draw saber","draw stickman","draw something with friends","draw sketch"]
+},
+"draw so": {
+"t": 1796927910315,
+"s": ["draw something","draw something with friends","draw something classic","draw sound","draw something game"]
+},
+"draw something": {
+"t": 1796927909918,
+"s": ["draw something","draw something with friends","draw something classic","draw something game","draw something zynga"]
 },
 "drawi": {
-"t": 1796160463606,
-"s": ["drawing apps","drawing","drawing games","drawing apps for kids","drawing pad"]
+"t": 1796927913477,
+"s": ["drawing apps","drawing games","drawing apps for kids","drawing pad","drawing app step by step"]
 },
 "drawin": {
 "t": 1796160410553,
@@ -10032,8 +9868,8 @@
 "s": []
 },
 "dre": {
-"t": 1796265443025,
-"s": ["dress up games","dressmaker","dream league","dress to impress","dreo"]
+"t": 1796927915354,
+"s": ["dress up games","dream league","dressmaker","dress to impress","dreo"]
 },
 "drea": {
 "t": 1795089262591,
@@ -10227,17 +10063,9 @@
 "t": 1795089362011,
 "s": []
 },
-"eas": {
-"t": 1794482978662,
-"s": ["eastern wealth spins","easypaisa app","easy voice recorder","easy home screen","easy fast"]
-},
 "easy": {
 "t": 1796047309071,
 "s": ["easypaisa app","easy voice recorder","easy home screen","easy fast","easyshare"]
-},
-"easy ": {
-"t": 1794483188589,
-"s": ["easy voice recorder","easy home screen","easy fast","easy line remote app","easy pose"]
 },
 "easy c": {
 "t": 1796047309482,
@@ -10438,26 +10266,6 @@
 "elo b": {
 "t": 1795954725074,
 "s": ["elo bet","elo bike","elo board games for two","elo elo app","elo bank"]
-},
-"emo": {
-"t": 1794482834904,
-"s": ["emochi","emoji keyboard","emoji battery","emo","emoji maker"]
-},
-"emoj": {
-"t": 1794483194907,
-"s": ["emoji keyboard","emoji battery","emoji","emoji maker","emoji battery widget"]
-},
-"emoji ": {
-"t": 1794483195321,
-"s": ["emoji keyboard","emoji battery","emoji maker","emoji battery widget","emoji kitchen"]
-},
-"emoji b": {
-"t": 1794483194495,
-"s": ["emoji battery","emoji battery widget","emoji battery and shimeji pet","emoji battery icon customize","emoji blitz"]
-},
-"emoji battery ": {
-"t": 1794483194052,
-"s": ["emoji battery widget","emoji battery icon customize","emoji battery and shimeji pet","emoji battery themes","emoji battery status bar"]
 },
 "empir": {
 "t": 1794653229422,
@@ -10823,6 +10631,10 @@
 "t": 1796265409121,
 "s": ["escape the room","escape the room adventure games","escape the room puzzle games","escape the room games","escape the running head"]
 },
+"esch": {
+"t": 1796927919123,
+"s": ["eschool","eschoolplus family","eschar","eschedule","eschooldata"]
+},
 "est": {
 "t": 1794653250805,
 "s": ["etsy","etsy seller app","estate sales app","esta","estatesales net app"]
@@ -10851,6 +10663,10 @@
 "t": 1794568684139,
 "s": ["european luxury cars","european wax center","european war","europe truck simulator 2","europcar"]
 },
+"ex": {
+"t": 1796927921015,
+"s": ["excel","expressvpn","experian","expedia","extra space storage"]
+},
 "exerc": {
 "t": 1794568796363,
 "s": ["exercise","exercise for women","exercise tracker","exercise timer","exercise game"]
@@ -10872,12 +10688,12 @@
 "s": ["rooms and exits escape room games"]
 },
 "exp": {
-"t": 1795528927879,
-"s": ["exposr app","expressvpn","experian","expedia","exposed"]
+"t": 1796927922848,
+"s": ["expressvpn","experian","expedia","exposed","exposr app"]
 },
 "expe": {
-"t": 1795528928278,
-"s": ["experian","expedia","expensify","expertvoice","expedite driver"]
+"t": 1796927922455,
+"s": ["experian","expedia","expedite driver","expensify","expertvoice"]
 },
 "expen": {
 "t": 1796740794489,
@@ -11003,10 +10819,6 @@
 "t": 1794652808431,
 "s": ["facebook","facebook messenger","facebook lite","facemoji","facetime"]
 },
-"face": {
-"t": 1794482862031,
-"s": ["facebook","facebook messenger","facebook lite","facemoji","facetime"]
-},
 "fact": {
 "t": 1794652807554,
 "s": ["factor","factory","facts","factory games","factorio"]
@@ -11050,14 +10862,6 @@
 "family g": {
 "t": 1796740711954,
 "s": ["family games","family guy","family go","family guy the quest for stuff","family guy games"]
-},
-"family ga": {
-"t": 1794483156301,
-"s": ["family games","family games for kids","family games to play together","family game offline","family games simulator"]
-},
-"family game": {
-"t": 1794483155479,
-"s": ["family games","family games for kids","family games to play together","family game offline","family games simulator"]
 },
 "family gp": {
 "t": 1796265425706,
@@ -11527,13 +11331,21 @@
 "t": 1796651249459,
 "s": ["fashion nova","fashion games","fasting app","fashion","fast ribs"]
 },
+"fas ": {
+"t": 1796927930917,
+"s": ["fas rewards app","fas rewards","facebook","fas card","fas mart rewards"]
+},
+"fas rewa": {
+"t": 1796927930492,
+"s": ["fas rewards app","fas rewards","fas rewards app ez mart","fas rewards app shell","pride fas rewards"]
+},
+"fas rewards app": {
+"t": 1796927930062,
+"s": ["fas rewards app","fas rewards app ez mart","fas rewards app shell"]
+},
 "fast": {
 "t": 1796651249885,
 "s": ["fasting app","fast ribs","fast vpn","fast loan","fast food"]
-},
-"fast ": {
-"t": 1794483009887,
-"s": ["fast ribs","fast food","fast cash advance","fast vpn","fast charging"]
 },
 "fast r": {
 "t": 1795002835640,
@@ -11738,6 +11550,14 @@
 "find the hidden object ": {
 "t": 1796265448019,
 "s": ["find the hidden object games","find the hidden object game offline","find the hidden object offline","find the hidden object offline games","find the hidden object search"]
+},
+"fis": {
+"t": 1796927936257,
+"s": ["fishing","fishdom","fish audio","fishing planet","fish games"]
+},
+"fish": {
+"t": 1796927936676,
+"s": ["fishing","fishdom","fish audio","fishing planet","fish games"]
 },
 "fishi": {
 "t": 1796740931684,
@@ -11959,25 +11779,13 @@
 "t": 1795867195462,
 "s": ["fishing games online gcash","fishing games online","fishing games online 2026","fishing games online 2019 casino","fishing games online earning"]
 },
-"fishing games onl": {
-"t": 1794482831938,
-"s": ["fishing games online gcash","fishing games online","fishing games online 2026","fishing games online 2019 casino","fishing games online earning"]
-},
 "fishing games onlin": {
 "t": 1795867195024,
-"s": ["fishing games online gcash","fishing games online","fishing games online 2026","fishing games online 2019 casino","fishing games online earning"]
-},
-"fishing games online": {
-"t": 1794482831510,
 "s": ["fishing games online gcash","fishing games online","fishing games online 2026","fishing games online 2019 casino","fishing games online earning"]
 },
 "fishing games online 2019": {
 "t": 1795867194574,
 "s": ["fishing games online 2019 casino"]
-},
-"fishing games online gcash": {
-"t": 1794482831092,
-"s": ["fishing games online gcash"]
 },
 "fishing games p": {
 "t": 1795089534235,
@@ -12022,10 +11830,6 @@
 "fishing games that dont need wifi": {
 "t": 1795175487474,
 "s": []
-},
-"fishing games w": {
-"t": 1794482842838,
-"s": ["fishing games with boats","fishing games with guns","fishing games without internet","fishing games with no ads","offline fishing games no wifi"]
 },
 "fishing games wi": {
 "t": 1794917283891,
@@ -12322,14 +12126,6 @@
 "foo": {
 "t": 1796160568794,
 "s": ["football games","food","food lion","foot locker","food 4 less app"]
-},
-"food": {
-"t": 1794482991928,
-"s": ["food","food lion","food games","food stamp app","food 4 less app"]
-},
-"food ": {
-"t": 1794482991110,
-"s": ["food lion","food delivery","food games","food stamp app","food 4 less app"]
 },
 "foot": {
 "t": 1796160569193,
@@ -12931,10 +12727,6 @@
 "t": 1794568632420,
 "s": ["free fire","frontier airlines app","freecash","free movie apps","free vpn"]
 },
-"fre": {
-"t": 1794483230713,
-"s": ["free fire","freecash","free texting app","free movie apps","free vpn"]
-},
 "free": {
 "t": 1796047311958,
 "s": ["free fire","freecash","free vpn","free movie apps","free games"]
@@ -13002,10 +12794,6 @@
 "free plant c": {
 "t": 1796265824968,
 "s": ["free plant care app","free plant care app for android","free plant care app free","free plant care","free plant care guide"]
-},
-"free r": {
-"t": 1794483230312,
-"s": ["free reels","free ringtones for android","free roku remote","free ringtones for android phone","free robux games"]
 },
 "free t": {
 "t": 1794652681994,
@@ -13143,18 +12931,6 @@
 "t": 1796740968374,
 "s": ["grindr","gta 6","google","gemini","gmail"]
 },
-"gab": {
-"t": 1794483237709,
-"s": ["gabby dollhouse games","gabby s dollhouse","gabes","gabb","gabb messenger"]
-},
-"gabby": {
-"t": 1794483238120,
-"s": ["gabby dollhouse games","gabby s dollhouse","gabby games","gabbys","gabby dollhouse games free"]
-},
-"gabbys": {
-"t": 1794483237290,
-"s": ["gabbys dollhouse game","gabbys dollhouse","gabbys","gabbys dollhouse cat games","gabbys dollhouse game free"]
-},
 "gadi": {
 "t": 1796265827656,
 "s": ["gadi game","gadi mangwane wala game","gadi wali","gadiyon wali game","gadi wala game acche acche"]
@@ -13166,22 +12942,6 @@
 "gadi pa": {
 "t": 1796265827255,
 "s": ["gadi pakdane wali game","gadi parking ka game","gadi parivahan","gadi parking games","gadi park wala game"]
-},
-"gala": {
-"t": 1794482856414,
-"s": ["galaxy wearable app","galaxy store","galaxy watch faces free","galaxy themes","galaxy"]
-},
-"galaxy": {
-"t": 1794482856815,
-"s": ["galaxy wearable app","galaxy store","galaxy watch faces free","galaxy themes","galaxy"]
-},
-"galaxy ": {
-"t": 1794482857258,
-"s": ["galaxy wearable app","galaxy store","galaxy watch faces free","galaxy themes","galaxy buds 4 pro"]
-},
-"galaxy a": {
-"t": 1794482855994,
-"s": ["galaxy ai","galaxy attack","galaxy avatar","galaxy app","galaxy ai app"]
 },
 "galaxy cl": {
 "t": 1794829458970,
@@ -13290,30 +13050,6 @@
 "games like car": {
 "t": 1796265831273,
 "s": ["games like carrion","games like car loop","games like car parking multiplayer","games like carx street","games like car"]
-},
-"games like co": {
-"t": 1794482851820,
-"s": ["games like coin master","games like cod","games like corebound","games like colony flow","games like coc"]
-},
-"games like coo": {
-"t": 1794482853930,
-"s": ["games like cookie run kingdom","games like cookie clicker","games like cooking","games like cooking fever","games like cooking madness"]
-},
-"games like cook": {
-"t": 1794482853509,
-"s": ["games like cookie run kingdom","games like cookie clicker","games like cooking","games like cooking fever","games like cooking madness"]
-},
-"games like cooki": {
-"t": 1794482853066,
-"s": ["games like cookie run kingdom","games like cookie clicker","games like cooking","games like cooking fever","games like cooking madness"]
-},
-"games like cookie c": {
-"t": 1794482852657,
-"s": ["games like cookie clicker"]
-},
-"games like cookie clicker": {
-"t": 1794482852236,
-"s": ["games like cookie clicker"]
 },
 "games like r": {
 "t": 1794652691812,
@@ -13491,18 +13227,6 @@
 "t": 1796651613488,
 "s": ["gemini","geometry dash","geico mobile app","genshin impact","getting out app for inmates"]
 },
-"gemm": {
-"t": 1794482864349,
-"s": ["gemini","gemma","gemma 4","gamma ai","gemma 4 ai"]
-},
-"gemmy ": {
-"t": 1794482864766,
-"s": ["gemmy hologram","gemmy hologram app","gemmy ai","gemmy ai app","gemmy 3"]
-},
-"gemmy l": {
-"t": 1794482863933,
-"s": ["gemmy lands match 3 games","gemmy land","gemmy lights","gemmy lands 2","gemmy lands match 3 games"]
-},
 "gems": {
 "t": 1795175524496,
 "s": ["gems of war","gemsloot","gemstone lights","gems","gems and jewels games"]
@@ -13590,18 +13314,6 @@
 "geography games war": {
 "t": 1796358599236,
 "s": ["geography war games"]
-},
-"get": {
-"t": 1794483116942,
-"s": ["getting out app for inmates","getting out visits app","get your guide","get a second number","getting over it"]
-},
-"get ": {
-"t": 1794483117356,
-"s": ["get your guide","get a second number","get mobile","get color","get adulting"]
-},
-"get p": {
-"t": 1794483116534,
-"s": ["get paid to walk","get paid to play games","get paid to watch videos","get paid early","get paid"]
 },
 "gi": {
 "t": 1795612112525,
@@ -13912,7 +13624,7 @@
 "s": ["gps tracker detector for android"]
 },
 "gr": {
-"t": 1796265752080,
+"t": 1796927335088,
 "s": ["grindr","grok","groupme","grubhub","granny"]
 },
 "gran": {
@@ -14092,11 +13804,11 @@
 "s": ["gym master","gym","gymnastics","gym class","gymnastics games"]
 },
 "gym": {
-"t": 1796265810298,
-"s": ["gym master","gymnastics","gym","gymshark","gym games"]
+"t": 1796927345139,
+"s": ["gym master","gymshark","gymnastics","gym","gym games"]
 },
 "gym ": {
-"t": 1796265816051,
+"t": 1796927339317,
 "s": ["gym master","gym games","gym class","gym workout","gym tracker"]
 },
 "gym idle cl": {
@@ -14124,8 +13836,16 @@
 "s": ["gym idle clicker games","gym king idle clicker games"]
 },
 "gym l": {
-"t": 1796265810698,
-"s": ["gym levels","gym log","gym idle clicker","gym log workout tracker","gym life"]
+"t": 1796927340121,
+"s": ["gym levels","gym log","gym log workout tracker","gym life","gym lead machine"]
+},
+"gym le": {
+"t": 1796927339721,
+"s": ["gym levels","gym lead machine","gym league","gym levels app","gym ledger"]
+},
+"gym lea": {
+"t": 1796927338912,
+"s": ["gym lead machine","gym league","gym leader","gym learning","gym league game"]
 },
 "gym lo": {
 "t": 1796265809883,
@@ -14207,22 +13927,6 @@
 "t": 1796836003218,
 "s": ["habit tracker free","habit tracker app","habit tracker widget","habit tracker free app","habit tracker game"]
 },
-"hai": {
-"t": 1794482961831,
-"s": ["hailuo ai","hair salon","hair styler app","haiku","hair styler app free"]
-},
-"hair ": {
-"t": 1794483135748,
-"s": ["hair salon","hair styler app","hair styler app free","hair salon games","hair cuttery"]
-},
-"hair s": {
-"t": 1794483136590,
-"s": ["hair salon","hair styler app","hair styler app free","hair salon games","hair salon 4"]
-},
-"hair salon 4": {
-"t": 1794483136171,
-"s": ["hair salon 4","hair salon 4 netflix","hair salon 4 game","hair salon 4 toca boca netflix","hair salon 4 free toca boca"]
-},
 "hallow": {
 "t": 1795175534660,
 "s": ["halloween games","halloween","hallow","halloween wallpaper","halloween color by number"]
@@ -14270,22 +13974,6 @@
 "hard rh": {
 "t": 1796265872117,
 "s": ["hard rhythm games"]
-},
-"harry p": {
-"t": 1794482875827,
-"s": ["harry potter","harry potter puzzles and spells","harry potter magic awakened","harry potter app","harry potter mystery"]
-},
-"harry potte": {
-"t": 1794482876232,
-"s": ["harry potter","harry potter puzzles and spells","harry potter magic awakened","harry potter app","harry potter mystery"]
-},
-"harry potter ": {
-"t": 1794482876646,
-"s": ["harry potter games","harry potter puzzles and spells","harry potter magic awakened","harry potter app","harry potter mystery"]
-},
-"harry potter t": {
-"t": 1794482875421,
-"s": ["harry potter trivia","harry potter test","harry potter theme","harry potter trivia games","harry potter theme for android"]
 },
 "harv": {
 "t": 1794652821421,
@@ -14351,22 +14039,6 @@
 "t": 1796740659821,
 "s": ["health connect","heads up","healow app for android","health","health equity"]
 },
-"heal": {
-"t": 1794483172884,
-"s": ["health connect","healow app for android","health","health equity","healthy benefits plus"]
-},
-"health": {
-"t": 1794483173296,
-"s": ["health connect","health","health equity","healthy benefits plus","health sync"]
-},
-"health ": {
-"t": 1794483173710,
-"s": ["health connect","health equity","health sync","health app","health insurance portal"]
-},
-"health t": {
-"t": 1794483172471,
-"s": ["health tracker app","health tracker","health tracker app free","health tap app","health tap"]
-},
 "hear": {
 "t": 1796740659028,
 "s": ["hearthstone","heartopia","heart rate monitor","heart of vegas","hearts"]
@@ -14422,6 +14094,10 @@
 "heart rate tracker": {
 "t": 1795867287815,
 "s": ["heart rate tracker","heart rate tracker app","heart rate tracker daily","heart rate tracker daily app","heart rate tracker pulsera"]
+},
+"heart topia": {
+"t": 1796927560402,
+"s": ["heartopia","heartopia house build design ideas","heartopia offline","heartopia world","heartopia 2026"]
 },
 "hearth": {
 "t": 1796835937228,
@@ -15123,6 +14799,22 @@
 "t": 1796651272565,
 "s": ["hiking apps free","free hiking trail apps"]
 },
+"hil": {
+"t": 1796927322797,
+"s": ["hilton honors app","hill climb racing","hily","hill climb racing 2","hill climb racing 3"]
+},
+"hilto": {
+"t": 1796927322390,
+"s": ["hilton honors app","hilton honors app digital key","hilton honors app for android","hilton hotel app","hilton hotel"]
+},
+"hilton ho": {
+"t": 1796927321992,
+"s": ["hilton honors app","hilton honors app digital key","hilton honors app for android","hilton hotel app","hilton hotel"]
+},
+"hilton honors app": {
+"t": 1796927321591,
+"s": ["hilton honors app","hilton honors app uk","hilton honors app digital key","hilton honors app for android","hilton honors app points tracking"]
+},
 "histo": {
 "t": 1795175563940,
 "s": ["history","history channel","history channel app","history games","historic aerials"]
@@ -15140,8 +14832,8 @@
 "s": ["history trivia","history tv channel","history timeline","history trivia games","history tv"]
 },
 "ho": {
-"t": 1796265886566,
-"s": ["horror games","hoopla","home depot","home","hood warfare 2"]
+"t": 1796927351545,
+"s": ["home depot","horror games","hoopla","home","hood warfare 2"]
 },
 "hol": {
 "t": 1796740728416,
@@ -15164,24 +14856,16 @@
 "s": ["holy board games","holy heart day boarding public school"]
 },
 "hom": {
-"t": 1796265859394,
-"s": ["home","home depot","home assistant","homebody","homebase"]
+"t": 1796927351144,
+"s": ["home","home depot","home assistant","homebody","homescapes"]
 },
 "home": {
 "t": 1796651627854,
 "s": ["home","home depot","home assistant","homebody","homescapes"]
 },
 "home ": {
-"t": 1796265859809,
+"t": 1796927353938,
 "s": ["home depot","home assistant","home google","home workout","home design"]
-},
-"home a": {
-"t": 1794483253175,
-"s": ["home assistant","home app","home automation","home app google","home assistant companion app"]
-},
-"home s": {
-"t": 1794483071451,
-"s": ["home screen","home screen app","home screen customization","home security camera app","home screen launcher"]
 },
 "home w": {
 "t": 1796265858986,
@@ -15251,26 +14935,6 @@
 "t": 1794829265299,
 "s": ["homemade food selling app","homemade food","homemade face care","homemade food app","homemade food game"]
 },
-"homes": {
-"t": 1794483158758,
-"s": ["homescapes","homes com app","homes","homestyler","homeserve app"]
-},
-"homesc": {
-"t": 1794483160430,
-"s": ["homescapes","homescreen","homescapes free game","homeschool","homescapes match three interior puzzle"]
-},
-"homescr": {
-"t": 1794483160010,
-"s": ["homescreen","homescreen setup","home screen app","home screen clock","home screen pet"]
-},
-"homescre": {
-"t": 1794483159594,
-"s": ["homescreen","homescreen setup","home screen app","home screen clock","home screen pet"]
-},
-"homescreen": {
-"t": 1794483159175,
-"s": ["homescreen","homescreen setup","home screen app","home screen clock","home screen pet"]
-},
 "hoo": {
 "t": 1794741023531,
 "s": ["hoopla","hoosier lottery ticket scanner app","hoop land","hoop","hooked on phonics"]
@@ -15300,8 +14964,8 @@
 "s": ["hooked inc","hooked inc fishing games","hooked inc 2","hooked inc fishing tycoon","hooked inc рыбак олигарх"]
 },
 "hor": {
-"t": 1796265874444,
-"s": ["horror games","horror","horse games","horoscope","horizon"]
+"t": 1796927356589,
+"s": ["horror games","horse games","horror","horoscope","horizon"]
 },
 "horo": {
 "t": 1796265886158,
@@ -16127,10 +15791,6 @@
 "t": 1794652805065,
 "s": ["i am affirmations app","i am a fish","i am affirmations","i am affirmations app free","i am afirmaciones positivas"]
 },
-"ic": {
-"t": 1794482914532,
-"s": ["icon pack","ice scream","icloud","icon changer","icsolutions app"]
-},
 "ice fishing ": {
 "t": 1795002811328,
 "s": ["ice fishing games","ice fishing live","ice fishing derby 2","ice fishing derby","ice fishing 2"]
@@ -16159,38 +15819,6 @@
 "t": 1795003108951,
 "s": []
 },
-"ico": {
-"t": 1794483075222,
-"s": ["icon pack","icon changer","icon","icon pack free","icontrol"]
-},
-"icon": {
-"t": 1794483075638,
-"s": ["icon pack","icon changer","icon","icon pack free","icontrol"]
-},
-"icon cu": {
-"t": 1794483210763,
-"s": ["icon customizer","icon customizer for android","icon cute","icon customisation","icon cute theme"]
-},
-"icon cus": {
-"t": 1794483212477,
-"s": ["icon customizer","icon customizer for android","icon customisation","icon customiser","icon customize"]
-},
-"icon cust": {
-"t": 1794483212046,
-"s": ["icon customizer","icon customizer for android","icon customisation","icon customiser","icon customize"]
-},
-"icon custom": {
-"t": 1794483211616,
-"s": ["icon customizer","icon customizer for android","icon customisation","icon customiser","icon customize"]
-},
-"icon customize": {
-"t": 1794483211202,
-"s": ["icon customizer","icon customizer for android","icon customizer app","icon customize icon","icon customize"]
-},
-"icons": {
-"t": 1794483074808,
-"s": ["icons","icons free","icons pack","icons for android","icons theme"]
-},
 "id": {
 "t": 1796651412632,
 "s": ["id me","idle","idle games","idle rpg games","identity v"]
@@ -16211,22 +15839,6 @@
 "t": 1794652932099,
 "s": ["ideal world tv app","ideal wero","ideal weight calculator","ideal world","ideal weight"]
 },
-"iden": {
-"t": 1794483385809,
-"s": ["identity v","identityiq","identity pass","identity","identify items by picture"]
-},
-"identi": {
-"t": 1794483386214,
-"s": ["identity v","identityiq","identity pass","identity","identify items by picture"]
-},
-"identif": {
-"t": 1794483386614,
-"s": ["identify items by picture","identifix","identify song","identify plants free","identify plants"]
-},
-"identifi": {
-"t": 1794483385393,
-"s": ["identifix","identifier","identifier app","identifix app","identifize app"]
-},
 "identify bi": {
 "t": 1794652825885,
 "s": ["identify birds by sound","identify birds with a helpful mobile app","identify birds","identify bird sounds","identify bird species with a mobile app"]
@@ -16244,8 +15856,8 @@
 "s": ["idle","idle games","idle rpg games","idle obelisk miner","idleon"]
 },
 "idle": {
-"t": 1795175977892,
-"s": ["idle","idle games","idleon","idle obelisk miner","idle rpg games"]
+"t": 1796927361803,
+"s": ["idle","idle games","idle obelisk miner","idle rpg games","idle engine"]
 },
 "idle ": {
 "t": 1796651538900,
@@ -16258,10 +15870,6 @@
 "idle ca": {
 "t": 1794741448988,
 "s": ["idle cat gunner","idle cat","idle car","idle cat gunner shooter rpg","idle cave miner 2"]
-},
-"idle cl": {
-"t": 1794482908090,
-"s": ["idle clicker","idle clans","idle clicker games","idle clicker streamer","idle click"]
 },
 "idle cli": {
 "t": 1795089311289,
@@ -16279,10 +15887,6 @@
 "t": 1795089310486,
 "s": ["idle clicker games","idle clicker games offline","idle clicker games with prestige and upgrades","idle clicker games with prestige","gym idle clicker game offline"]
 },
-"idle clicker gam": {
-"t": 1794482908935,
-"s": ["idle clicker games","idle clicker games offline","idle clicker games with prestige and upgrades","idle clicker games with prestige","gym idle clicker game"]
-},
 "idle clicker game": {
 "t": 1795089312904,
 "s": ["idle clicker games","idle clicker games offline","idle clicker games with prestige and upgrades","idle clicker games with prestige","gym idle clicker game offline"]
@@ -16298,10 +15902,6 @@
 "idle clicker games offline": {
 "t": 1795089311691,
 "s": ["idle clicker games offline"]
-},
-"idle clicker games with prestige": {
-"t": 1794482908509,
-"s": ["idle clicker games with prestige and upgrades","idle clicker games with prestige"]
 },
 "idle f": {
 "t": 1794652790719,
@@ -16635,10 +16235,6 @@
 "t": 1795175958196,
 "s": ["idle games tycoon hotel","idle tycoon games offline hotel"]
 },
-"idle games tycoon youtuber": {
-"t": 1794482947961,
-"s": []
-},
 "idle games u": {
 "t": 1795175962016,
 "s": ["idle games under 50mb","idle games upgrade","idle outpost upgrade games","idle tycoon games with upgrades","idle rpg offline games level up"]
@@ -16682,6 +16278,10 @@
 "idle games z": {
 "t": 1795175973329,
 "s": ["idle games zombie","idle games zoo","idle zombie defense games","idle zombie survival games offline","idle zombie tycoon games offline"]
+},
+"idle gu": {
+"t": 1796927361402,
+"s": ["idle guy","idle guild master","idle gun","idle guy life simulator","idle guild"]
 },
 "idle k": {
 "t": 1795175978291,
@@ -16851,34 +16451,6 @@
 "t": 1795175993782,
 "s": ["idle vlogger","idle vlogger games","idle vlog","idle vlogger games offline","idle vlogger lamar"]
 },
-"idle zom": {
-"t": 1794482954460,
-"s": ["idle zombie","idle zombie miner","idle zombie miner gold tycoon","idle zombie games","idle zombie defense"]
-},
-"idle zombie ": {
-"t": 1794482955289,
-"s": ["idle zombie miner","idle zombie miner gold tycoon","idle zombie games","idle zombie defense","idle zombie survival tycoon"]
-},
-"idle zombie t": {
-"t": 1794482956945,
-"s": ["idle zombie tycoon games","idle zombie tycoon","idle zombie tycoon games offline","idle zombie tower","idle zombie train"]
-},
-"idle zombie ty": {
-"t": 1794482956534,
-"s": ["idle zombie tycoon games","idle zombie tycoon","idle zombie tycoon money game","idle zombie tycoon games offline","idle zombie miner tycoon"]
-},
-"idle zombie tyc": {
-"t": 1794482956120,
-"s": ["idle zombie tycoon","idle zombie tycoon games","idle zombie tycoon games offline","idle zombie tycoon money game","idle zombie miner tycoon"]
-},
-"idle zombie tycoon": {
-"t": 1794482955704,
-"s": ["idle zombie tycoon","idle zombie tycoon games","idle zombie tycoon games offline","idle zombie tycoon money game","idle zombie miner tycoon"]
-},
-"idle zombie tycoon games": {
-"t": 1794482954878,
-"s": ["idle zombie tycoon games","idle zombie tycoon games offline"]
-},
 "idle zoo": {
 "t": 1795175995836,
 "s": ["idle zoo","idle zoo tycoon","idle zoo games","idle zoo tycoon 3d","idle zoo tycoon animal park"]
@@ -16960,8 +16532,12 @@
 "s": ["internet","inter","internet browser","intelligent hub","intense games"]
 },
 "inter": {
-"t": 1796265903680,
-"s": ["internet","inter","internet browser","interval timer","interactive story games"]
+"t": 1796927372422,
+"s": ["internet","inter","internet browser","interactive story games","interval timer"]
+},
+"intera": {
+"t": 1796927372000,
+"s": ["interactive story games","interactive brokers","interactive stories","interactive wallpaper","interactive games"]
 },
 "interm": {
 "t": 1794568444817,
@@ -17128,8 +16704,8 @@
 "s": ["isolved","island","iscreen","isekai zero","isearching app"]
 },
 "j": {
-"t": 1795528598977,
-"s": ["just play","jack in the box","jersey mikes app","jbl","janitor ai"]
+"t": 1796927384389,
+"s": ["just play","janitor ai","jbl","jersey mike s app","jack in the box"]
 },
 "ja": {
 "t": 1794741310670,
@@ -17367,26 +16943,6 @@
 "t": 1794916878145,
 "s": ["jewel games","jewel games offline","jewel games 2019","jewel games 2026","jewel games 2025"]
 },
-"jewel h": {
-"t": 1794482966430,
-"s": ["jewel hunter","jewel hunter lost temple","jewel hunter 2026","jewel hunter lost temple 2025","jewel halloween"]
-},
-"jewel hunte": {
-"t": 1794482966839,
-"s": ["jewel hunter","jewel hunter lost temple","jewel hunter 2026","jewel hunter lost temple 2025","jewel hunter game"]
-},
-"jewel hunter": {
-"t": 1794482967661,
-"s": ["jewel hunter","jewel hunter lost temple","jewel hunter 2026","jewel hunter lost temple 2025","jewel hunter game"]
-},
-"jewel hunter ": {
-"t": 1794482967248,
-"s": ["jewel hunter lost temple","jewel hunter 2026","jewel hunter lost temple 2025","jewel hunter game","jewel hunter match 3 games"]
-},
-"jewel hunter m": {
-"t": 1794482966017,
-"s": ["jewel hunter match 3 games","jewel hunter match 3 games"]
-},
 "jewel m": {
 "t": 1795176026969,
 "s": ["jewel match 3 games","jewel match","jewel magic","jewel mania","jewel match games"]
@@ -17408,7 +16964,7 @@
 "s": []
 },
 "ji": {
-"t": 1795528598576,
+"t": 1796927376925,
 "s": ["jimmy johns app","jigsaw puzzles","jiohotstar","jigsaw puzzles for adults","jio"]
 },
 "jig": {
@@ -17522,6 +17078,14 @@
 "jigsaw puzzles ": {
 "t": 1796740869384,
 "s": ["jigsaw puzzles for adults","jigsaw puzzles free","jigsaw puzzles offline free","jigsaw puzzles no ads","jigsaw puzzles free games for adults offline"]
+},
+"jim": {
+"t": 1796927376535,
+"s": ["jimmy johns app","jim","jimmy johns","jim app","jimmy john s rewards app"]
+},
+"jimmy john s app": {
+"t": 1796927560795,
+"s": ["jimmy johns app","jimmy john s rewards app","jimmy john s mobile app"]
 },
 "jo": {
 "t": 1796651552699,
@@ -17723,10 +17287,6 @@
 "t": 1795259933129,
 "s": ["toca boca jr fun kids games","toca boca jr fun kids games piknik","toca boca jr fun kids games 2","toca boca jr fun kids games 1","jr fun kids games"]
 },
-"ju": {
-"t": 1794483218640,
-"s": ["just play","just talk","jurassic world","jump jump vpn","june s journey"]
-},
 "juegos r": {
 "t": 1796358875263,
 "s": ["juegos relajantes","juegos retro","juegos gratis","juegos realistas","juegos gratis sin internet"]
@@ -17908,8 +17468,16 @@
 "s": ["kemco","kemco rpg games free offline","kemco games","kemco free","kemco rpg games free offline new"]
 },
 "key": {
-"t": 1794483086019,
+"t": 1796927398152,
+"s": ["keyboard","keyflow","keyboard app","keybank","keyboard themes"]
+},
+"keyb": {
+"t": 1796927397750,
 "s": ["keyboard","keyboard app","keybank","keyboard themes","keyboard escape"]
+},
+"keybank": {
+"t": 1796927397359,
+"s": ["keybank","keybank mobile banking app","keybank app","keybank mobile app for android","keybank mobile app"]
 },
 "keybo": {
 "t": 1796358712878,
@@ -18000,8 +17568,8 @@
 "s": ["keyboard themes","keyboard themes free","keyboard translator","keyboard tower","keyboard themes with emojis"]
 },
 "ki": {
-"t": 1795528535103,
-"s": ["kick","kindle","kik","kids youtube","kids games"]
+"t": 1796927404739,
+"s": ["kick","kik","kindle","kids youtube","kids games"]
 },
 "kid": {
 "t": 1796651326241,
@@ -18036,8 +17604,8 @@
 "s": ["kid trivia","kid trivia games for free"]
 },
 "kids": {
-"t": 1795260139024,
-"s": ["kids youtube","kids games","kids messenger","kids games free","kids games for girls"]
+"t": 1796927401358,
+"s": ["kids youtube","kids games","kids messenger","kids games for girls","kids foot locker"]
 },
 "kids ": {
 "t": 1796651326689,
@@ -18051,9 +17619,21 @@
 "t": 1794829156173,
 "s": ["kids age 6","kids age 3 games free","kids age 5 games","kids age newspaper","kids age 4 games"]
 },
+"kids b": {
+"t": 1796927400146,
+"s": ["kids books","kids bible app","kids bible","kids books free","kids bank account"]
+},
 "kids bi": {
 "t": 1794653083952,
 "s": ["kids bible app","kids bible","kids bible apps free","kids bible games","kids bible stories"]
+},
+"kids bo": {
+"t": 1796927400957,
+"s": ["kids books","kids books free","kidz bop","kids bowl free","kids book app"]
+},
+"kids bowl free": {
+"t": 1796927400551,
+"s": ["kids bowl free","kids bowl free app","kbf kids bowl free app"]
 },
 "kids c": {
 "t": 1794652885106,
@@ -18967,22 +18547,6 @@
 "t": 1794829376080,
 "s": ["language learning apps","language lessons","language learning","language learning apps free","language learning apps offline free"]
 },
-"language t": {
-"t": 1794483091757,
-"s": ["language transfer","language translator","language translator app","language transfer app","language translation"]
-},
-"language tu": {
-"t": 1794483091348,
-"s": ["language tutor","language tutor app","language tutor ai","language tutor free","language turkish"]
-},
-"language w": {
-"t": 1794483273478,
-"s": ["language writing","language writing app","language wala app","language writing style app","language wala game"]
-},
-"language wi": {
-"t": 1794483273070,
-"s": ["language widget","language with ai","language with movies and series","language with angel","language with movies"]
-},
 "languages": {
 "t": 1794568699720,
 "s": ["languages learning app","languages translator","languages","languages app","languages games"]
@@ -19019,37 +18583,9 @@
 "t": 1794740919448,
 "s": ["last survival zombie battle","last survivor","last survivor zombie survival","last survival game","last survival zombie"]
 },
-"lear": {
-"t": 1794483121973,
-"s": ["learning games for kids","learning games","learn spanish","learn japanese","learning genie parent app"]
-},
-"learn": {
-"t": 1794483277868,
-"s": ["learning games for kids","learning games","learn spanish","learn japanese","learning genie parent app"]
-},
-"learn ": {
-"t": 1794483122395,
-"s": ["learn spanish","learn japanese","learn korean","learn to fly","learn to draw"]
-},
 "learn a": {
 "t": 1794741370209,
 "s": ["learn arabic","learn asl","learn ai","learn asl sign language free","learn a language"]
-},
-"learn e": {
-"t": 1794483121560,
-"s": ["learn english","learn english grammar","learn english speaking","learn electronics","learn english free"]
-},
-"learn l": {
-"t": 1794483278271,
-"s": ["learn languages","learn latin","learn languages free","learn languages in any app","learn linux"]
-},
-"learn la": {
-"t": 1794483278678,
-"s": ["learn languages","learn latin","learn languages free","learn languages in any app","learn latin free"]
-},
-"learn lan": {
-"t": 1794483277451,
-"s": ["learn languages","learn languages free","learn languages in any app","learn languages for free","learn language by chatting"]
 },
 "learn o": {
 "t": 1794652848572,
@@ -19123,10 +18659,6 @@
 "t": 1794652857891,
 "s": ["life360","life simulation games","life simulator","life is strange","life sim"]
 },
-"lis": {
-"t": 1794483361150,
-"s": ["listful","list","list maker","list app","lisa app allied universal"]
-},
 "litt": {
 "t": 1794829583705,
 "s": ["little caesars","little kitty big city","little nightmares","little alchemy","little kitty big city game"]
@@ -19150,14 +18682,6 @@
 "little farm": {
 "t": 1794829584107,
 "s": ["little farm story","little farm story idle tycoon","little farm","little farm game","little farm life"]
-},
-"live ": {
-"t": 1794483015875,
-"s": ["live wallpapers","live 360","live photo","live football tv","live tv"]
-},
-"live b": {
-"t": 1794483015453,
-"s": ["livebarn","live bingo","live bpm","live backgrounds","live blackjack"]
 },
 "live t": {
 "t": 1794741352679,
@@ -19219,9 +18743,17 @@
 "t": 1796836221619,
 "s": ["loan calculator and mortgage"]
 },
+"loan calculator h": {
+"t": 1796927333159,
+"s": ["loan calculator hub","loan calculator hub app","loan calculator home loan","loan calculator hdfc","home loan calculator app"]
+},
 "loan calculator m": {
 "t": 1796358756518,
 "s": ["loan calculator malaysia","loan calculator max","loan calculator max app","car loan calculator malaysia","house loan calculator malaysia"]
+},
+"loan calculator p": {
+"t": 1796927342603,
+"s": ["loan calculator pro","loan calculator plus","loan calculator planner","loan calculator plus app","loan calculator professional"]
 },
 "loca": {
 "t": 1794829323056,
@@ -19327,6 +18859,10 @@
 "t": 1796358871764,
 "s": ["logo maker free app","logo maker free","logo maker app","logo maker pro","logo maker ai"]
 },
+"logo maker 2": {
+"t": 1796927359819,
+"s": ["logo maker 2021","logo maker 2026","logo maker 2024","logo maker 2020 3d logo designer","logo maker 2020"]
+},
 "logo maker free": {
 "t": 1796358819684,
 "s": ["logo maker free app","logo maker free","logo maker free fire","logo maker free app offline","logo maker free app free fire"]
@@ -19358,18 +18894,6 @@
 "long tr": {
 "t": 1796358922876,
 "s": ["long translate voice photo","long trip car game","long truck parking games","long translator","long truck"]
-},
-"loo": {
-"t": 1794483021534,
-"s": ["loopit","loop","loop sort","loop habit tracker","looksmaxxing"]
-},
-"look up fi": {
-"t": 1794482975830,
-"s": ["look up five nights at freddy s"]
-},
-"look up fishing games": {
-"t": 1794482976250,
-"s": []
 },
 "lop": {
 "t": 1796358931586,
@@ -19484,8 +19008,8 @@
 "s": ["maps","mapquest","mahjong","marriott bonvoy mobile app","magic tiles"]
 },
 "mad": {
-"t": 1794568339916,
-"s": ["madden mobile","madout2","madoka magica","madden 27 companion","madfut"]
+"t": 1796927415379,
+"s": ["madden mobile","madout2","madoka magica","madden 27 companion","madewell"]
 },
 "mad ": {
 "t": 1794568339503,
@@ -19499,25 +19023,21 @@
 "t": 1796358940863,
 "s": []
 },
+"madd": {
+"t": 1796927414953,
+"s": ["madden mobile","madden 27 companion","madden mobile 26","madden 25","madden 26 mobile"]
+},
+"madden ": {
+"t": 1796927414519,
+"s": ["madden mobile","madden 27 companion","madden mobile 26","madden 25","madden 26 mobile"]
+},
+"madden mobile": {
+"t": 1796927414077,
+"s": ["madden mobile","madden mobile 26","madden mobile 27","madden mobile 25","madden mobile 2027"]
+},
 "mag": {
 "t": 1794568766720,
 "s": ["magic tiles","magic the gathering","magnifying glass","magic sort","magic"]
-},
-"magi": {
-"t": 1794483255993,
-"s": ["magic tiles","magic the gathering","magic sort","magic","magic survival"]
-},
-"magic ": {
-"t": 1794483256410,
-"s": ["magic tiles","magic the gathering","magic sort","magic lantern","magic survival"]
-},
-"magic e": {
-"t": 1794483256830,
-"s": ["magic eraser","magic earth","magic earth navigation and map","magic eraser photo editor free","magic eagle app"]
-},
-"magic ed": {
-"t": 1794483255584,
-"s": ["magic editor","magic eden","magic eden wallet","magic edit","magic editor photo"]
 },
 "magiu": {
 "t": 1794652865096,
@@ -19650,14 +19170,6 @@
 "maker p": {
 "t": 1794741238989,
 "s": ["maker pro","maker pdf maker","maker pdf","maker photo video with music","maker photo"]
-},
-"man": {
-"t": 1794483303034,
-"s": ["manga","manhunt","manabox","mannic","manus ai"]
-},
-"mana": {
-"t": 1794483302627,
-"s": ["manabox","manage my home","management games","manage my email","manager"]
 },
 "manag": {
 "t": 1794829524796,
@@ -19875,18 +19387,6 @@
 "t": 1795260243996,
 "s": ["match 3 games makeover","match 3 games magic","match 3 games money","ocean match 3 games money","dream mania match 3 games"]
 },
-"match 3 games n": {
-"t": 1794482983193,
-"s": ["match 3 games no ads","match 3 games new","match 3 games no wifi","match 3 games no timer","match 3 games new 2026"]
-},
-"match 3 games o": {
-"t": 1794482995468,
-"s": ["match 3 games offline","match 3 games offline free","match 3 games offline 2026","match 3 games online","match 3 games offline no ads"]
-},
-"match 3 games offline low mb": {
-"t": 1794482995873,
-"s": []
-},
 "match 3 games p": {
 "t": 1795260246637,
 "s": ["match 3 games pvp","match 3 games puzzle","match 3 games paid","match 3 games premium","match 3 games playrix"]
@@ -19906,10 +19406,6 @@
 "match 3 games t": {
 "t": 1795260257268,
 "s": ["match 3 games tile","match 3 games that pay real money","jewel temple match 3 games","match 3 tiles games free","travel match 3 games"]
-},
-"match 3 games w": {
-"t": 1794483003299,
-"s": ["match 3 games with storyline","match 3 games with no ads","match 3 games win real money","match 3 games without ads","match 3 games with a story"]
 },
 "match 3 games with a storyline": {
 "t": 1795002815083,
@@ -19978,6 +19474,18 @@
 "math ga": {
 "t": 1796358941258,
 "s": ["math games","math games for kids","math games for adults","math games for kids of age 8 to 10","math games for 4th graders"]
+},
+"math game": {
+"t": 1796927369491,
+"s": ["math games","math games for kids","math games for adults","math games for kids of age 8 to 10","math games for 4th graders"]
+},
+"math games": {
+"t": 1796927369918,
+"s": ["math games","math games for kids","math games for adults","math games for kids of age 8 to 10","math games for 4th graders"]
+},
+"math games ": {
+"t": 1796927369056,
+"s": ["math games for kids","math games for adults","math games for kids of age 8 to 10","math games for 4th graders","math games for 5th graders"]
 },
 "max": {
 "t": 1794568467181,
@@ -20055,6 +19563,10 @@
 "t": 1796358985097,
 "s": ["meal planner","meal planner free","meal planner and shopping list","meal planner app","meal planner free app"]
 },
+"meal planner": {
+"t": 1796927382333,
+"s": ["meal planner","meal planner free","meal planner and shopping list","meal planner app","meal planner free app"]
+},
 "meal planner ": {
 "t": 1796359002632,
 "s": ["meal planner free","meal planner and shopping list","meal planner app","meal planner for weight loss free","meal planner free app"]
@@ -20070,6 +19582,10 @@
 "meal planner app aldi": {
 "t": 1796359003024,
 "s": ["meal planner app aldi"]
+},
+"meal planner f": {
+"t": 1796927381928,
+"s": ["meal planner free","meal planner for weight loss free","meal planner free app","meal planner filipino","meal planner family"]
 },
 "meal plans": {
 "t": 1794741176272,
@@ -20095,6 +19611,26 @@
 "t": 1796359014884,
 "s": ["medical courier driver app","medica","medication reminder","medicare gov mobile app","medical mutual app"]
 },
+"medical": {
+"t": 1796927425157,
+"s": ["medical courier driver app","medical mutual app","medical supplies","medical guardian app","medical"]
+},
+"medical ": {
+"t": 1796927428970,
+"s": ["medical courier driver app","medical supplies","medical mutual app","medical guardian app","medical apps"]
+},
+"medical couri": {
+"t": 1796927424751,
+"s": ["medical courier driver app","medical courier","medical courier delivery app","medical courier apps","medical courier elite"]
+},
+"medical courier driver app": {
+"t": 1796927424348,
+"s": ["medical courier driver app","medical courier delivery driver app"]
+},
+"medical supplies": {
+"t": 1796927428575,
+"s": ["medical supplies","medical supplies app","medical supplies delivery","medical supplies game","medical supplies store"]
+},
 "medicat": {
 "t": 1796359030807,
 "s": ["medication reminder","medication tracker","medication list app","medication","medication reminder free"]
@@ -20110,6 +19646,14 @@
 "medication r": {
 "t": 1796359014485,
 "s": ["medication reminder","medication reminder free","medication reminder app","medication reminder apps free","medication reminder tracker"]
+},
+"medication reminder ": {
+"t": 1796927561201,
+"s": ["medication reminder free","medication reminder app","medication reminder apps free","medication reminder and tracker","medication reminder tracker"]
+},
+"medication reminder cute": {
+"t": 1796927561597,
+"s": []
 },
 "medication reminder w": {
 "t": 1796359036916,
@@ -20127,9 +19671,25 @@
 "t": 1796359062358,
 "s": ["meditation","meditation apps free","meditation apps","meditation timer","meditation music"]
 },
+"meditati": {
+"t": 1796927395056,
+"s": ["meditation","meditation apps free","meditation apps","meditation timer","meditation music"]
+},
 "meditation": {
 "t": 1795612285943,
 "s": ["meditation","meditation apps free","meditation apps","meditation timer","meditation music"]
+},
+"meditation a": {
+"t": 1796927395459,
+"s": ["meditation apps free","meditation apps","meditation app in bangla","meditation app offline","meditation app hindi"]
+},
+"meditation app": {
+"t": 1796927395854,
+"s": ["meditation apps free","meditation apps","meditation app in bangla","meditation app offline","meditation app hindi"]
+},
+"meditation app ": {
+"t": 1796927394599,
+"s": ["meditation app free","meditation app in bangla","meditation app free offline","meditation app offline","meditation app hindi"]
 },
 "meds": {
 "t": 1794741194257,
@@ -20799,10 +20359,6 @@
 "t": 1795347451062,
 "s": ["millionaire quiz trivia games"]
 },
-"min": {
-"t": 1794482826453,
-"s": ["minecraft","mint mobile app","minecraft education edition","minimuse","minecraft mods"]
-},
 "mine": {
 "t": 1794568769610,
 "s": ["minecraft","minecraft education edition","minecraft mods","minecraft games","minecraft 2"]
@@ -20810,10 +20366,6 @@
 "miner": {
 "t": 1794568769208,
 "s": ["miner","miner games","miner tycoon","minecraft","miners settlement"]
-},
-"mini": {
-"t": 1794482826038,
-"s": ["minimuse","minion rush","minivan","mini reels","mini games"]
 },
 "mini ": {
 "t": 1794741428932,
@@ -20858,30 +20410,6 @@
 "moba games": {
 "t": 1795347455107,
 "s": ["moba games","moba games 5v5","moba games offline","moba games trivia","moba games offline 5v5"]
-},
-"mobi": {
-"t": 1794482873559,
-"s": ["mobile legends","mobile patrol","mobile payment apps","mobile passport control app","mobizen"]
-},
-"mobil": {
-"t": 1794482874387,
-"s": ["mobile legends","mobile patrol","mobile payment apps","mobile passport control app","mobile banking apps"]
-},
-"mobile": {
-"t": 1794482873966,
-"s": ["mobile legends","mobile patrol","mobile payment apps","mobile passport control app","mobile banking apps"]
-},
-"mobile ": {
-"t": 1794483124382,
-"s": ["mobile legends","mobile patrol","mobile payment apps","mobile passport control app","mobile banking apps"]
-},
-"mobile b": {
-"t": 1794482873142,
-"s": ["mobile banking apps","mobile banking","mobile banks","mobile banking apps keybank","mobile bank app"]
-},
-"mobile s": {
-"t": 1794483123979,
-"s": ["mobile security","mobile security and antivirus","mobile serve","mobilesheets","mobile strike"]
 },
 "mobili": {
 "t": 1794652837874,
@@ -20938,10 +20466,6 @@
 "money m": {
 "t": 1794652880860,
 "s": ["money making apps","money manager","money making games","money making games win real money","money making apps for cash app"]
-},
-"moni": {
-"t": 1794483392188,
-"s": ["moniepoint app","moniepoint business app updated version","monitoring app","monica","monitor plus"]
 },
 "monster ": {
 "t": 1796358950156,
@@ -21026,6 +20550,10 @@
 "mood tracker ": {
 "t": 1796359175215,
 "s": ["mood tracker free","mood tracker bipolar","mood tracker journal","mood tracker app","mood tracker for bipolar"]
+},
+"mood tracker a": {
+"t": 1796927408508,
+"s": ["mood tracker app","mood tracker and journal","mood tracker app free","mood tracker and diary","mood tracker autism"]
 },
 "mood tracker free": {
 "t": 1796359163791,
@@ -21179,10 +20707,6 @@
 "t": 1796358962484,
 "s": ["music games rhythm tiles","music games rock","vi recharge music games tv","music rhythm games","music games with rhythm challenges"]
 },
-"music m": {
-"t": 1794483035436,
-"s": ["music maker","music maker studio","music making apps","music maker jam","music mixer"]
-},
 "music p": {
 "t": 1796359186390,
 "s": ["music player","music player offline","music player downloader","music piano 7","music performance games"]
@@ -21191,8 +20715,16 @@
 "t": 1796359197622,
 "s": ["music player","music player offline","music player downloader","music player no ads","music player for android"]
 },
+"music play": {
+"t": 1796927416837,
+"s": ["music player","music player offline","music player downloader","music player no ads","music player for android"]
+},
 "music playe": {
 "t": 1796835524930,
+"s": ["music player","music player offline","music player downloader","music player no ads","music player for android"]
+},
+"music player": {
+"t": 1796927417266,
 "s": ["music player","music player offline","music player downloader","music player no ads","music player for android"]
 },
 "music player ": {
@@ -21238,14 +20770,6 @@
 "muslim p": {
 "t": 1794916991637,
 "s": ["muslim pro","muslim prayer app","muslim pro free app","muslim prayer times","muslim prayer"]
-},
-"my": {
-"t": 1794483406482,
-"s": ["mychart","myq","my verizon app","my singing monsters","my walmart"]
-},
-"mys": {
-"t": 1794483406059,
-"s": ["mystery games","myspace","mysynchrony mobile app","mysubaru app","myschoolbucks"]
 },
 "myster": {
 "t": 1796265733473,
@@ -21300,24 +20824,24 @@
 "s": ["nail salon","nail games","nailed it","nail the pitch","nail designs app"]
 },
 "nam": {
-"t": 1795697673200,
-"s": ["namaz app","nameless cat","namecheap","name generators","name that tune"]
+"t": 1796927453888,
+"s": ["nameless cat","namaz app","namecheap","name generators","namecheap private email"]
 },
 "name": {
-"t": 1795867428784,
-"s": ["nameless cat","namecheap","name generators","name that tune","namecheap private email"]
+"t": 1796927434664,
+"s": ["nameless cat","namecheap","name generators","namecheap private email","name that tune"]
 },
 "name ": {
-"t": 1795697673596,
-"s": ["name generators","name that tune","name that song app","name wallpaper","name tag"]
+"t": 1796927454294,
+"s": ["name generators","name that tune","name drawing app","name that song app","name wallpaper"]
 },
 "name g": {
-"t": 1795697672810,
-"s": ["name generators","name generator app","name generator app free fire","name game","name generator for all country"]
+"t": 1796927435116,
+"s": ["name generators","name generator app","name game","name guess game","name generator app free fire"]
 },
 "name ge": {
-"t": 1795867428364,
-"s": ["name generators","name generator app","name generator app free fire","name generator for pubg","name generator ff"]
+"t": 1796927434237,
+"s": ["name generators","name generator app","name generator app free fire","name generator ff","name generator bgmi"]
 },
 "name generator a": {
 "t": 1794652887839,
@@ -22088,8 +21612,8 @@
 "s": ["notepad","notepad free for android","notepad free app","notepad for android","notepad offline"]
 },
 "notes": {
-"t": 1795867463107,
-"s": ["notes","notes app for android free","notes app free","noteshelf","notesnook"]
+"t": 1796927459486,
+"s": ["notes","notes app for android free","notes app","noteshelf","notesnook"]
 },
 "notes ": {
 "t": 1796651337661,
@@ -22098,6 +21622,22 @@
 "notes a": {
 "t": 1796651336809,
 "s": ["notes app for android free","notes app free","notes ai","notes apps","notes apple"]
+},
+"notes ap": {
+"t": 1796927459908,
+"s": ["notes app for android free","notes app","notes apple","notes app for android free no ads","notes app no ads"]
+},
+"notes app": {
+"t": 1796927447343,
+"s": ["notes app for android free","notes app","notes apple","notes app for android free no ads","notes app no ads"]
+},
+"notes app ": {
+"t": 1796927447738,
+"s": ["notes app for android free","notes app free","notes app for android free no ads","notes app no ads","notes app with lock"]
+},
+"notes app c": {
+"t": 1796927446942,
+"s": ["notes app cute","notes app class 10","notes app class 9","notes app class 12","notes app class 11"]
 },
 "numb": {
 "t": 1794740965502,
@@ -22127,14 +21667,6 @@
 "t": 1796740735500,
 "s": ["outlook","offline games","offer up","okta verify","opera"]
 },
-"ob": {
-"t": 1794482986500,
-"s": ["obsidian","obd2 scanner","obelisk miner","obey me","obs studio"]
-},
-"obb": {
-"t": 1794482986084,
-"s": ["obby parkour","obby games","obb","obby parkour escape run","obb train austria"]
-},
 "obd": {
 "t": 1794916994040,
 "s": ["obd2 scanner","obdeleven","obdlink","obd fusion","obdlink mx plus"]
@@ -22147,18 +21679,6 @@
 "t": 1794916993604,
 "s": ["obd2 car scanner","obd2 code reader","obd2 codes list","obd2 code guide","obd2 car scanner eobd facile"]
 },
-"obj": {
-"t": 1794483331828,
-"s": ["object remover","object finding games","obj","object eraser","object identifier"]
-},
-"obje": {
-"t": 1794483300153,
-"s": ["object remover","object finding games","object eraser","object identifier","object remover from photo"]
-},
-"object": {
-"t": 1794483300557,
-"s": ["object remover","object finding games","object eraser","object identifier","object remover from photo"]
-},
 "object ": {
 "t": 1794568653690,
 "s": ["object remover","object finding games","object eraser","object identifier","object remover from photo"]
@@ -22166,10 +21686,6 @@
 "object g": {
 "t": 1794568653290,
 "s": ["object games offline","object game hidden object game","object game hidden","object games","free hidden object games"]
-},
-"objects": {
-"t": 1794483299749,
-"s": ["objects","objects hidden","objects remover from photo","objects game","objects remover"]
 },
 "ocean m": {
 "t": 1795347500457,
@@ -22331,10 +21847,6 @@
 "t": 1795347659785,
 "s": ["offline games bingo","offline games bike","offline games bingo free","offline games billiard","offline games bike racing"]
 },
-"offline games c": {
-"t": 1794483013006,
-"s": ["offline games car","offline games car games","offline games cooking","offline games cute","offline games coloring"]
-},
 "offline games d": {
 "t": 1795347664819,
 "s": ["offline games driving","offline games dress up","offline games dominoes","offline games dinosaur","offline games drawing"]
@@ -22410,42 +21922,6 @@
 "offline games fis": {
 "t": 1795175678307,
 "s": ["offline games fishing","offline games fishing games","offline games fish","offline games fish games","offline games fish eating"]
-},
-"offline games for": {
-"t": 1794483080982,
-"s": ["offline games for free for boys","offline games for girls","offline games for free","offline games for kids","offline games for boys"]
-},
-"offline games for ": {
-"t": 1794483063670,
-"s": ["offline games for free for boys","offline games for girls","offline games for free","offline games for kids","offline games for boys"]
-},
-"offline games for g": {
-"t": 1794483053648,
-"s": ["offline games for girls","offline games for girls of age 12 to 15","offline games for girls no wifi","offline games for girls dress up","offline games for girls free"]
-},
-"offline games for gi": {
-"t": 1794483064502,
-"s": ["offline games for girls","offline games for girls of age 12 to 15","offline games for girls no wifi","offline games for girls dress up","offline games for girls free"]
-},
-"offline games for gir": {
-"t": 1794483064084,
-"s": ["offline games for girls","offline games for girls of age 12 to 15","offline games for girls no wifi","offline games for girls dress up","offline games for girls free"]
-},
-"offline games for girl": {
-"t": 1794483054054,
-"s": ["offline games for girls","offline games for girls of age 12 to 15","offline games for girls no wifi","offline games for girls dress up","offline games for girls free"]
-},
-"offline games for girls ": {
-"t": 1794483054465,
-"s": ["offline games for girls of age 12 to 15","offline games for girls no wifi","offline games for girls free","offline games for girls dress up","offline games for girls 12"]
-},
-"offline games for girls 1": {
-"t": 1794483053250,
-"s": ["offline games for girls 12","offline games for girls 1000","offline games for girls 10 years old","offline games for girls 11 years old","offline games for girls 18 years old"]
-},
-"offline games for girls n": {
-"t": 1794483069810,
-"s": ["offline games for girls no wifi","offline games for girls no ads","offline games for girls new","offline games for girls new 2026","offline games for girls nail salon"]
 },
 "offline games g": {
 "t": 1795347681617,
@@ -22903,18 +22379,6 @@
 "t": 1794917309822,
 "s": ["online trivia","online trivia games with friends","online trivia games","online trip game","online train"]
 },
-"op": {
-"t": 1794482920931,
-"s": ["opera","opera mini","open bubbles","opera gx","opay"]
-},
-"ope": {
-"t": 1794482921340,
-"s": ["opera","opera mini","open bubbles","opera gx","open camera"]
-},
-"open": {
-"t": 1794482920506,
-"s": ["open bubbles","open camera","opentable","open world games","openvpn"]
-},
 "ou": {
 "t": 1796651637555,
 "s": ["outlook","oura","outback steakhouse app","oumi","outlook authenticator"]
@@ -22951,6 +22415,10 @@
 "t": 1796359235045,
 "s": ["outfit planner","outfit planning apps for daily wear","outfit planner game","outfit planner app","outfit planner fashion game offline"]
 },
+"outfit plann": {
+"t": 1796927466097,
+"s": ["outfit planner","outfit planner game","outfit planning apps for daily wear","outfit planner fashion game offline","outfit planner app"]
+},
 "outfit planne": {
 "t": 1796359247129,
 "s": ["outfit planner","outfit planner game","outfit planner fashion game","outfit planner app","outfit planner fashion game offline"]
@@ -22979,6 +22447,10 @@
 "t": 1796359245907,
 "s": ["outfit planner free","wardrobe outfit planner free","my closet outfit planner free"]
 },
+"outfit planner m": {
+"t": 1796927465701,
+"s": ["outfit planner makeup game","outfit planner men","my wardrobe outfit planner","my closet outfit planner","mystylist ai outfit planner"]
+},
 "ov": {
 "t": 1794653174863,
 "s": ["overpeak","ovpnspider","overgeared hero","ovenbreak","over the hill"]
@@ -22994,10 +22466,6 @@
 "pa": {
 "t": 1796651453530,
 "s": ["paypal","paramount plus","pandora","papa johns","parkmobile"]
-},
-"pai": {
-"t": 1794483332859,
-"s": ["paint","paint by number","painting app","paired","paint hide and seek"]
 },
 "paint": {
 "t": 1796161120528,
@@ -23034,26 +22502,6 @@
 "par": {
 "t": 1796651453957,
 "s": ["paramount plus","parkmobile","parentsquare","parental control","partiful"]
-},
-"parental ": {
-"t": 1794483126280,
-"s": ["parental control","parental controls app","parental control apps free","parental control findmykids","parental controls family link"]
-},
-"parental cont": {
-"t": 1794483126704,
-"s": ["parental control","parental controls app","parental control apps free","parental control findmykids","parental controls family link"]
-},
-"parental contro": {
-"t": 1794483127122,
-"s": ["parental control","parental controls app","parental control apps free","parental control findmykids","parental controls family link"]
-},
-"parental control": {
-"t": 1794483127574,
-"s": ["parental control","parental controls app","parental control apps free","parental control findmykids","parental controls family link"]
-},
-"parental control ": {
-"t": 1794483125872,
-"s": ["parental control app","parental control apps free","parental control findmykids","parental control nintendo switch","parental control app for child phone"]
 },
 "park": {
 "t": 1796651453116,
@@ -23399,6 +22847,14 @@
 "t": 1796359315510,
 "s": ["pdf reader","pdf reader for android free","pdf reader free app for android","pdf reader google","pdf reader pro"]
 },
+"pdf reade": {
+"t": 1796927483435,
+"s": ["pdf reader","pdf reader for android free","pdf reader without ads","pdf reader google","pdf reader free app for android"]
+},
+"pdf reader": {
+"t": 1796927483828,
+"s": ["pdf reader","pdf reader for android free","pdf reader without ads","pdf reader google","pdf reader free app for android"]
+},
 "pdf reader ": {
 "t": 1796559318366,
 "s": ["pdf reader for android free","pdf reader free","pdf reader free app for android","pdf reader free app","pdf reader for android free no ads"]
@@ -23442,10 +22898,6 @@
 "pdf scann": {
 "t": 1794653154041,
 "s": ["pdf scanner","pdf scanner free","pdf scanner free for android","pdf scanner document","pdf scanner app"]
-},
-"pdf v": {
-"t": 1794482922851,
-"s": ["pdf viewer","pdf viewer free","pdf viewer for android","pdf viewer google","pdf voice reader"]
 },
 "pe": {
 "t": 1796359340765,
@@ -23507,6 +22959,10 @@
 "t": 1796472666143,
 "s": ["period tracker","period tracker for women free","period tracker app","period tracker period calendar","period tracking app"]
 },
+"period tra": {
+"t": 1796927511091,
+"s": ["period tracker","period tracker for women free","period tracker app","period tracker period calendar","period tracking app"]
+},
 "period track": {
 "t": 1796472666549,
 "s": ["period tracker","period tracker for women free","period tracker app","period tracker period calendar","period tracking app"]
@@ -23518,6 +22974,26 @@
 "period tracker ": {
 "t": 1796472667361,
 "s": ["period tracker for teens","period tracker for women free","period tracker app","period tracker for kids","period tracker for teens free"]
+},
+"period tracker f": {
+"t": 1796927511951,
+"s": ["period tracker for teens","period tracker for women free","period tracker for kids","period tracker for teens free","period tracker free for women"]
+},
+"period tracker fr": {
+"t": 1796927511522,
+"s": ["period tracker free","period tracker free for women","period tracker free app offline","period tracker free app for teens","period tracker free for kids"]
+},
+"period tracker fre": {
+"t": 1796927518975,
+"s": ["period tracker free","period tracker free for women","period tracker free app offline","period tracker free app for teens","period tracker free for kids"]
+},
+"period tracker free": {
+"t": 1796927510670,
+"s": ["period tracker free","period tracker free for women","period tracker free app offline","period tracker free app for teens","period tracker free for kids"]
+},
+"period tracker free app": {
+"t": 1796927518516,
+"s": ["period tracker free app","period tracker free app offline","period tracker free app for teens","flo period tracker free app","my period tracker free app"]
 },
 "period tracker m": {
 "t": 1796472665744,
@@ -23561,10 +23037,6 @@
 },
 "ph": {
 "t": 1796651583236,
-"s": ["photos","photo editor","phone","photography","photoshop"]
-},
-"pho": {
-"t": 1794483137614,
 "s": ["photos","photo editor","phone","photography","photoshop"]
 },
 "phone l": {
@@ -23660,16 +23132,16 @@
 "s": ["photo enhancer free","photo enhancer pixel and blurry fix","photo enhancer to better quality","photo enhance","photo enhancement apps free"]
 },
 "photo enh": {
-"t": 1795867493455,
-"s": ["photo enhancer free","photo enhancer pixel and blurry fix","photo enhancer to better quality","photo enhancement apps free","photo enhance"]
+"t": 1796927533561,
+"s": ["photo enhancer free","photo enhancer pixel and blurry fix","photo enhancer to better quality","photo enhance","photo enhancement apps free"]
 },
 "photo enha": {
 "t": 1796472738703,
 "s": ["photo enhancer free","photo enhancer pixel and blurry fix","photo enhancer to better quality","photo enhancement apps free","photo enhance"]
 },
 "photo enhance": {
-"t": 1795867493879,
-"s": ["photo enhancer free","photo enhancer pixel and blurry fix","photo enhancer to better quality","photo enhancement apps free","photo enhance"]
+"t": 1796927533957,
+"s": ["photo enhancer free","photo enhancer pixel and blurry fix","photo enhancer to better quality","photo enhance app free","photo enhance"]
 },
 "photo enhancer": {
 "t": 1796472737479,
@@ -23678,6 +23150,14 @@
 "photo enhancer ": {
 "t": 1796472739109,
 "s": ["photo enhancer free","photo enhancer pixel and blurry fix","photo enhancer to better quality","photo enhancer app","photo enhancer hd quality"]
+},
+"photo enhancer a": {
+"t": 1796927532755,
+"s": ["photo enhancer app","photo enhancer app free","photo enhancer and editor","photo enhancer and background remover","photo enhancer app for free"]
+},
+"photo enhancer ai": {
+"t": 1796927533166,
+"s": ["photo enhancer ai free","photo enhancer ai","pixxy photo enhancer ai art","ai photo enhancer gene art","crips ai photo enhancer"]
 },
 "photo enhancer f": {
 "t": 1795867494749,
@@ -23703,29 +23183,9 @@
 "t": 1796472737882,
 "s": ["photo enhancer to better quality free","photo enhancer to better quality free app"]
 },
-"photo g": {
-"t": 1794483100003,
-"s": ["photo grid","photo gallery","photo grid for android","photo generator","photo grid collage maker"]
-},
-"photo m": {
-"t": 1794483261235,
-"s": ["photomath","photo merge","photo maker","photo metadata remover","photo mixer"]
-},
-"photo ma": {
-"t": 1794483261642,
-"s": ["photomath","photo maker","photo manager","photo makeup editor","photo markup"]
-},
-"photo mag": {
-"t": 1794483260418,
-"s": ["photo magic","photo magic eraser","photo magic editor","photo magnifier","photo magic app"]
-},
 "phy": {
 "t": 1796651582823,
 "s": ["phyphox","physics games","physics toolbox","physics","physics puzzle games"]
-},
-"phys": {
-"t": 1794483089843,
-"s": ["physics games","physics puzzle games","physics","physics toolbox","physics sandbox"]
 },
 "physi": {
 "t": 1796472775678,
@@ -23791,10 +23251,6 @@
 "t": 1794741240588,
 "s": ["physics puzzle games","physics puzzle","physics pamphlet 10 12","physics puzzle rpg games","physics playground"]
 },
-"physics pu": {
-"t": 1794483089017,
-"s": ["physics puzzle games","physics puzzle","physics puzzle games offline","physics puzzle games for adults offline","physics puzzle games for adults"]
-},
 "physics puzz": {
 "t": 1794741241876,
 "s": ["physics puzzle games","physics puzzle","physics puzzle games offline","physics puzzle games for adults offline","physics puzzle games for adults"]
@@ -23802,10 +23258,6 @@
 "physics puzzle": {
 "t": 1794741242294,
 "s": ["physics puzzle games","physics puzzle","physics puzzle games offline","physics puzzle games for adults offline","physics puzzle games for adults"]
-},
-"physics puzzle games": {
-"t": 1794483088594,
-"s": ["physics puzzle games","physics puzzle games offline","physics puzzle games for adults offline","physics puzzle games for adults","physics puzzle games with ragdolls"]
 },
 "physics puzzles": {
 "t": 1794741241022,
@@ -24243,10 +23695,6 @@
 "t": 1796472719794,
 "s": ["planet fitness","plants vs zombies","plants vs zombies 2","plane","planning center"]
 },
-"plann": {
-"t": 1794483403758,
-"s": ["planning center","planner","planner 5d","planning center app","planned parenthood"]
-},
 "plans": {
 "t": 1794829428990,
 "s": ["plansource mobile app","plansource","plans","plants vs zombies","plans games"]
@@ -24316,8 +23764,8 @@
 "s": ["plant identifier app","plant identifier app free","plant identifier","plant id","plant identification"]
 },
 "plant ide": {
-"t": 1796160676750,
-"s": ["plant identifier app","plant identifier app free","plant identifier","plant identification","plant identifier app free to use"]
+"t": 1796927548440,
+"s": ["plant identifier app","plant identifier app free","plant identifier","plant identifier app free to use","plant identification"]
 },
 "plant iden": {
 "t": 1796472721721,
@@ -24340,11 +23788,11 @@
 "s": ["plant identifier app","plant identifier app free","plant identifier","plant identifier app free to use","plant identifier free"]
 },
 "plant identifier": {
-"t": 1796160679195,
+"t": 1796927548925,
 "s": ["plant identifier app","plant identifier app free","plant identifier","plant identifier app free to use","plant identifier free"]
 },
 "plant identifier ": {
-"t": 1796160676322,
+"t": 1796927549386,
 "s": ["plant identifier app","plant identifier app free","plant identifier app free to use","plant identifier free","plant identifier app free offline"]
 },
 "plant identifier a": {
@@ -24374,6 +23822,10 @@
 "plant identifier app free": {
 "t": 1796472719372,
 "s": ["plant identifier app free","plant identifier app free to use","plant identifier app free no subscription","plant identifier app free offline","ai plant identifier app free"]
+},
+"plant identifier f": {
+"t": 1796927548013,
+"s": ["plant identifier free","plant identifier free app","plant identifier free to use","plant identifier for free","picture this plant identifier free"]
 },
 "plant n": {
 "t": 1796741127080,
@@ -24451,10 +23903,6 @@
 "t": 1796651525917,
 "s": ["poly ai","pokemon go","pokemon","powerschool","pof"]
 },
-"pod": {
-"t": 1794482844398,
-"s": ["podcast","podcast addict","pod runner","podcasts app for android","podium"]
-},
 "pom": {
 "t": 1796651525476,
 "s": ["pomodoro","pomodoro timer clock","pomodoro timer app","pomelo","pomocat"]
@@ -24527,13 +23975,17 @@
 "t": 1796472920627,
 "s": ["pomodoro timer clock","pomodoro timer app","pomodoro timer","pomodoro timer for study offline","pomodoro timer study"]
 },
+"pomodoro tim": {
+"t": 1796927558617,
+"s": ["pomodoro timer clock","pomodoro timer app","pomodoro timer","pomodoro timer for study offline","pomodoro timer study"]
+},
 "pomodoro timer": {
-"t": 1794652975595,
-"s": ["pomodoro timer clock","pomodoro timer app","pomodoro timer","pomodoro timer for study","pomodoro timer for study offline"]
+"t": 1796927559016,
+"s": ["pomodoro timer clock","pomodoro timer app","pomodoro timer","pomodoro timer for study offline","pomodoro timer study"]
 },
 "pomodoro timer ": {
-"t": 1794652976020,
-"s": ["pomodoro timer clock","pomodoro timer app","pomodoro timer for study","pomodoro timer for study offline","pomodoro timer study"]
+"t": 1796927559405,
+"s": ["pomodoro timer clock","pomodoro timer app","pomodoro timer for study offline","pomodoro timer study","pomodoro timer lite"]
 },
 "pomodoro timer a": {
 "t": 1794652975168,
@@ -24542,6 +23994,10 @@
 "pomodoro timer c": {
 "t": 1794652994528,
 "s": ["pomodoro timer clock","pomodoro timer cute","pomodoro timer clock free","pomodoro timer cat","pomodoro timer coffee"]
+},
+"pomodoro timer f": {
+"t": 1796927558223,
+"s": ["pomodoro timer for study","pomodoro timer free","pomodoro timer for study offline","pomodoro timer for study free","pomodoro timer for study aesthetic"]
 },
 "poo": {
 "t": 1796472764487,
@@ -24587,18 +24043,6 @@
 "t": 1796472806747,
 "s": ["pool games offline 2 player","pool games offline 2 player 3d","pool games offline 2 player 2026","billard 8 pool games offline 2 player","pool table games 2 players offline"]
 },
-"pop": {
-"t": 1794483098031,
-"s": ["popeyes","poppy playtime","popeyes app","poppy playtime chapter 5","poppo live"]
-},
-"pop c": {
-"t": 1794483098437,
-"s": ["pop color","pop color by number","popcap","popcorn","pop cat"]
-},
-"pop cu": {
-"t": 1794483097623,
-"s": ["pop culture trivia games","pop culture","pop culture crossword","pop culture trivia","pop cut"]
-},
 "por": {
 "t": 1794741037323,
 "s": ["portillos app","porter","portal","portsip","pornstar martini"]
@@ -24626,6 +24070,14 @@
 "postu": {
 "t": 1796740778450,
 "s": ["postureletics","posture","posture correction exercise","posture scale","posture reminder"]
+},
+"posture": {
+"t": 1796927583411,
+"s": ["postureletics","posture","posture correction exercise","posture scale","posture reminder"]
+},
+"posture ": {
+"t": 1796927582543,
+"s": ["posture correction exercise","posture scale","posture reminder","posture flow app","posture unc"]
 },
 "posture c": {
 "t": 1794653040147,
@@ -24700,12 +24152,20 @@
 "s": ["posture flow app","posture flow","posture fix","posture fix app","posture fixing app"]
 },
 "posture s": {
-"t": 1794653060084,
-"s": ["posture scale","posture screen","posture screen mobile","posture scan","posture scale app"]
+"t": 1796927584284,
+"s": ["posture scale","posture screen","posture screen mobile","posture scan","posture screen app"]
 },
 "posture sca": {
 "t": 1794653059660,
 "s": ["posture scale","posture scale app","posture scan","posture scanner","posture smart scale"]
+},
+"posture scr": {
+"t": 1796927583853,
+"s": ["posture screen","posture screen mobile","posture screen app","posture screening","posture screen lite"]
+},
+"posture screen": {
+"t": 1796927582975,
+"s": ["posture screen","posture screen mobile","posture screen app","posture screening","posture screen lite"]
 },
 "posture sm": {
 "t": 1794653065825,
@@ -24739,45 +24199,41 @@
 "t": 1796835681500,
 "s": ["prank call","prank","prayer time","praktika","prank sounds"]
 },
-"pract": {
-"t": 1794483240526,
-"s": ["practice better","practiscore","practo","practice better app","practice space"]
-},
-"practice": {
-"t": 1794483240937,
-"s": ["practice better","practice better app","practice space","practice portuguese","practice trading app"]
-},
-"practice ": {
-"t": 1794483241341,
-"s": ["practice better","practice better app","practice space","practice portuguese","practice trading app"]
-},
-"practice t": {
-"t": 1794483240118,
-"s": ["practice trading app","practice tree drag racing","practice test for driver s license","practice typing","practice trading"]
-},
 "pray": {
-"t": 1795867597135,
-"s": ["prayer time","prayer app","pray","prayer","pray as you go app"]
+"t": 1796927601034,
+"s": ["prayer time","prayer app","prayer","pray","pray as you go app"]
 },
 "prayer": {
-"t": 1795612449398,
-"s": ["prayer time","prayer app","prayer","prayer lock","prayer now"]
+"t": 1796927601463,
+"s": ["prayer time","prayer app","prayer","prayer lock","prayer journal"]
 },
 "prayer ": {
-"t": 1795612448594,
-"s": ["prayer time","prayer app","prayer lock","prayer now","prayer journal"]
+"t": 1796927469096,
+"s": ["prayer time","prayer app","prayer lock","prayer journal","prayer now"]
 },
 "prayer t": {
-"t": 1795612450208,
-"s": ["prayer time","prayer times app","prayer times azan","prayer times qibla and hadees","prayer time dawateislami"]
+"t": 1796927600615,
+"s": ["prayer time","prayer times app","prayer times azan","prayer tracker","prayer times qibla and hadees"]
 },
 "prayer ti": {
 "t": 1795612449801,
 "s": ["prayer time","prayer times app","prayer times azan","prayer times qibla and hadees","prayer time dawateislami"]
 },
+"prayer tim": {
+"t": 1796927469487,
+"s": ["prayer time","prayer times app","prayer times azan","prayer times qibla and hadees","prayer times and qibla"]
+},
 "prayer time": {
 "t": 1795867614931,
 "s": ["prayer time","prayer times app","prayer times azan","prayer times qibla and hadees","prayer time dawateislami"]
+},
+"prayer time ": {
+"t": 1796927469888,
+"s": ["prayer time app","prayer time widget","prayer time shia","prayer time app dawateislami","prayer time no ads"]
+},
+"prayer time q": {
+"t": 1796927468691,
+"s": ["prayer time qibla","prayer time qatar","prayer time qibla and hadees","prayer time qibla and namaz","prayer time qibla and salah"]
 },
 "prayer times": {
 "t": 1795612448996,
@@ -24803,25 +24259,9 @@
 "t": 1795867614510,
 "s": ["prayer times sri lanka","prayer times sri lanka offline","prayer times azan in sri lanka","sri lankan prayer times and azan","sri lanka prayer times azan offline"]
 },
-"pregna": {
-"t": 1794482934900,
-"s": ["pregnancy apps","pregnancy test app","pregnant games","pregnancy games","pregnant"]
-},
-"pregnancy": {
-"t": 1794482935317,
-"s": ["pregnancy apps","pregnancy test app","pregnancy games","pregnancy test checker","pregnancy test app fingerprint"]
-},
-"pregnancy ": {
-"t": 1794482935726,
-"s": ["pregnancy apps","pregnancy test app","pregnancy games","pregnancy test checker","pregnancy test app fingerprint"]
-},
 "pregnancy a": {
 "t": 1794741146099,
 "s": ["pregnancy apps","pregnancy apps free","pregnancy apps test","pregnancy apps free fingerprint","pregnancy app and baby tracker"]
-},
-"pregnancy t": {
-"t": 1794482934491,
-"s": ["pregnancy tracking app","pregnancy test app","pregnancy test checker","pregnancy test app fingerprint","pregnancy tracker and calculator"]
 },
 "prem": {
 "t": 1794653166250,
@@ -24830,14 +24270,6 @@
 "premi": {
 "t": 1794653165816,
 "s": ["premier bank app","premier league","premiere pro","premium parking","premium"]
-},
-"pres": {
-"t": 1794483372605,
-"s": ["president","presto","president simulator","preschool games","pressreader"]
-},
-"press": {
-"t": 1794483372192,
-"s": ["press under pressure","pressreader","press your luck","pressure washer simulator","pressure pal"]
 },
 "pressu": {
 "t": 1794652811551,
@@ -24943,6 +24375,14 @@
 "t": 1796472943730,
 "s": ["price tracker","price tracker app","price tracking app","price tag scanner","price travel"]
 },
+"price ta": {
+"t": 1796927475840,
+"s": ["price tag scanner","price tag maker","price tag","price tag label maker","price tag maker app"]
+},
+"price tag maker": {
+"t": 1796927475448,
+"s": ["price tag maker","price tag maker app","price tag label maker"]
+},
 "price tr": {
 "t": 1796472944943,
 "s": ["price tracker","price tracker app","price tracking app","price tracker amazon flipkart","price tracker sg"]
@@ -24982,6 +24422,10 @@
 "price tracker flipkart": {
 "t": 1796472950958,
 "s": ["price tracker flipkart","price tracker amazon flipkart"]
+},
+"price tracker for best buy": {
+"t": 1796927608664,
+"s": []
 },
 "pu": {
 "t": 1796651461749,
@@ -25575,9 +25019,17 @@
 "t": 1796472963730,
 "s": ["qr code scanner","qr code scanner free","qr code scanner for wifi password","qr code scanning app","qr code scanner google"]
 },
+"qr code sca": {
+"t": 1796927617739,
+"s": ["qr code scanner","qr code scanner free","qr code scanner for wifi password","qr code scan","qr code scanner google"]
+},
 "qr code scann": {
 "t": 1796472964132,
 "s": ["qr code scanner","qr code scanner free","qr code scanner for wifi password","qr code scanning app","qr code scanner google"]
+},
+"qr code scanne": {
+"t": 1796927618554,
+"s": ["qr code scanner","qr code scanner free","qr code scanner for wifi password","qr code scanner google","qr code scanner free app"]
 },
 "qr code scanner": {
 "t": 1796472964535,
@@ -25590,6 +25042,18 @@
 "qr code scanner a": {
 "t": 1796472963326,
 "s": ["qr code scanner app","qr code scanner android","qr code scanner and scanner app","qr code scanner and reader","qr code scanner app free"]
+},
+"qr code scanner fo": {
+"t": 1796927619358,
+"s": ["qr code scanner for android","qr code scanner for android free","qr code scanner for wifi password","qr code scanner for wifi password show","qr code scanner for smart watch"]
+},
+"qr code scanner for a": {
+"t": 1796927618959,
+"s": ["qr code scanner for android","qr code scanner for android free","qr code scanner for android phone","qr code scanner for android tv","qr code scanner for attendance"]
+},
+"qr code scanner for android": {
+"t": 1796927618141,
+"s": ["qr code scanner for android","qr code scanner for android free","qr code scanner for android phone","qr code scanner for android tv","qr code scanner for android offline"]
 },
 "qr code scanner free": {
 "t": 1796472991858,
@@ -25622,22 +25086,6 @@
 "quad ": {
 "t": 1795439233714,
 "s": ["quad drums","quad touch","quad games","quad ai","quad9"]
-},
-"quad b": {
-"t": 1794483108201,
-"s": ["quad bike games offroad offline","quad bike","quad bike games offroad","quad bike games racing","quad busters"]
-},
-"quad bi": {
-"t": 1794483107785,
-"s": ["quad bike games offroad offline","quad bike","quad bike games offroad","quad bike games racing","quad bike games"]
-},
-"quad bik": {
-"t": 1794483107377,
-"s": ["quad bike games offroad offline","quad bike","quad bike games offroad","quad bike games racing","quad bike games"]
-},
-"quad bike ": {
-"t": 1794483106548,
-"s": ["quad bike games offroad offline","quad bike games offroad","quad bike games racing","quad bike games","quad bike race game"]
 },
 "quad r": {
 "t": 1795439233296,
@@ -25767,6 +25215,10 @@
 "t": 1796473014503,
 "s": ["quiz games","quiz games general knowledge","quiz games for kids","quiz game offline","quiz games earn money"]
 },
+"quiz game": {
+"t": 1796927628704,
+"s": ["quiz games","quiz games general knowledge","quiz games for kids","quiz game offline","quiz games earn money"]
+},
 "quiz games": {
 "t": 1796473015332,
 "s": ["quiz games","quiz games general knowledge","quiz games for kids","quiz games free","quiz games earn money"]
@@ -25775,29 +25227,53 @@
 "t": 1796473015740,
 "s": ["quiz games general knowledge","quiz games for kids","quiz games earn money","quiz games free","quiz games with friends"]
 },
+"quiz games g": {
+"t": 1796927628278,
+"s": ["quiz games general knowledge","quiz games general knowledge offline","quiz games gk","quiz games general knowledge kannada","quiz games general knowledge malayalam"]
+},
 "quiz games o": {
 "t": 1796473014909,
 "s": ["quiz games offline","quiz games offline all subjects","quiz games offline brain test","quiz games online","quiz games offline tagalog"]
+},
+"quiz games off": {
+"t": 1796927637758,
+"s": ["quiz games offline","quiz games offline all subjects","quiz games offline brain test","quiz games offline tagalog","quiz games offline math"]
 },
 "quiz games offli": {
 "t": 1796473014096,
 "s": ["quiz games offline","quiz games offline all subjects","quiz games offline brain test","quiz games offline tagalog","quiz games offline in nepali"]
 },
+"quiz games offline": {
+"t": 1796927637346,
+"s": ["quiz games offline","quiz games offline all subjects","quiz games offline brain test","quiz games offline tagalog","quiz games offline math"]
+},
 "quiz games offline all subjects": {
 "t": 1796473013688,
 "s": ["quiz games offline all subjects"]
 },
+"quiza": {
+"t": 1796927492566,
+"s": ["quizard","quizai","quizado","quizard ai","quizal"]
+},
+"quizar": {
+"t": 1796927492138,
+"s": ["quizard","quizard ai","quizara","quiz arena","quizard app"]
+},
+"quizard": {
+"t": 1796927491707,
+"s": ["quizard","quizard ai","quizard app","uizard io","quizard ai scan and solve"]
+},
 "qur": {
-"t": 1795783315494,
-"s": ["quran","quran app","quran majeed","quranly","quran english"]
+"t": 1796927652060,
+"s": ["quran","quran app","quran majeed","quran english","quranly"]
 },
 "qura": {
-"t": 1796160709620,
-"s": ["quran","quran app","quran majeed","quranly","quran english"]
+"t": 1796927644177,
+"s": ["quran","quran app","quran majeed","quran english","quranly"]
 },
 "quran": {
-"t": 1796160711506,
-"s": ["quran","quran app","quran majeed","quranly","quran english"]
+"t": 1796927652486,
+"s": ["quran","quran app","quran majeed","quran english","quranly"]
 },
 "quran ": {
 "t": 1796472741336,
@@ -25838,6 +25314,10 @@
 "quran app warsh": {
 "t": 1796472747022,
 "s": ["quran app warsh","quran app warshu","quran app warsi","full quran app warsh","al quran warsh app"]
+},
+"quran e": {
+"t": 1796927643774,
+"s": ["quran english","quran explorer","quran english translation","quran english translation free","quran explorer for android"]
 },
 "quran en": {
 "t": 1794653079410,
@@ -25884,12 +25364,8 @@
 "s": ["roblox","reddit","roku remote","ring","rocket money"]
 },
 "ra": {
-"t": 1795612479590,
-"s": ["racing games","rar","raising canes app","radio","rapid paycard app"]
-},
-"rac": {
-"t": 1794483307845,
-"s": ["racing games","racetrac rewards app","racing master","racejoy","race"]
+"t": 1796927497026,
+"s": ["racing games","rakuten","rar","rainbet","raising cane s app"]
 },
 "race clic": {
 "t": 1795089297640,
@@ -26599,14 +26075,6 @@
 "t": 1794568712340,
 "s": ["relief app","relief","relieve","relief migraine tracker","relieve mix"]
 },
-"rem": {
-"t": 1794482976668,
-"s": ["remitly","remind","remote","remini","reminder app"]
-},
-"remo": {
-"t": 1794483102356,
-"s": ["remote","remote control for tv","remote desktop","remote play","remote control"]
-},
 "remov": {
 "t": 1794653183446,
 "s": ["remove background","remove objects from photo","remove virus android free","remove watermark from video","remove apps"]
@@ -26620,19 +26088,15 @@
 "s": ["remover","removery tattoo removal","removery","remover photo editor free","removery tattoo removal app"]
 },
 "res": {
-"t": 1795697687605,
-"s": ["resident portal","resideo","resy","resideo connect","resmed myair app"]
-},
-"rest": {
-"t": 1794483323125,
-"s": ["restaurant apps","restaurant games","restaurant365","restockd","restaurant"]
+"t": 1796927501511,
+"s": ["resident portal","resy","resideo","resmed myair app","resident evil"]
 },
 "restaurant game": {
 "t": 1794568240472,
 "s": ["restaurant games","restaurant games offline","restaurant games simulator","restaurant games offline free","restaurant games 2026"]
 },
 "resu": {
-"t": 1795697686814,
+"t": 1796927501109,
 "s": ["resume builder app free","resume template app free","resume app free","resume generator","resume builder free"]
 },
 "resume": {
@@ -26783,13 +26247,9 @@
 "t": 1795439395236,
 "s": ["retro rpg","retro rpg games","retro rpg games free offline","retro rpg frum saga offline","retro rpg offline"]
 },
-"rew": {
-"t": 1794482891685,
-"s": ["rewards","rewarded play","rewards apps","rewards arcade","rewlo rust"]
-},
 "rh": {
-"t": 1794568419462,
-"s": ["rhythm hive","rhyme game","rheem econet app","rheem","rhymers block"]
+"t": 1796927506035,
+"s": ["rhythm hive","rhythm games","rhyme game","rheem econet app","rheem"]
 },
 "rhyt": {
 "t": 1796472762178,
@@ -27006,18 +26466,6 @@
 "ri": {
 "t": 1796740649564,
 "s": ["ring","ring doorbell app","ringtone","rips by triumph","ringtone maker"]
-},
-"rid": {
-"t": 1794483362613,
-"s": ["ridmik keyboard","rider","rideshare and taxis","ride with gps","ride"]
-},
-"rin": {
-"t": 1794482837933,
-"s": ["ring","ringtone","ring doorbell app","ringtone maker","ringcentral"]
-},
-"ring": {
-"t": 1794482838338,
-"s": ["ring","ringtone","ring doorbell app","ringtone maker","ringcentral"]
 },
 "ringt": {
 "t": 1796473078656,
@@ -27259,10 +26707,6 @@
 "t": 1796472875747,
 "s": ["roguelike hack and slash games","roguelike hero","roguelike horror","roguelike hack and slash","roguelike horde survival"]
 },
-"roguelike i": {
-"t": 1794483128609,
-"s": ["roguelike idle rpg games","roguelike incremental","roguelike idle","roguelike idle rpg","roguelike idle games"]
-},
 "roguelike in": {
 "t": 1795002893089,
 "s": ["roguelike incremental","roguelike indie","roguelike infinito","roguelike sin internet"]
@@ -27331,10 +26775,6 @@
 "t": 1796472930422,
 "s": ["roguelike puzzle","coin pusher roguelike"]
 },
-"roguelike r": {
-"t": 1794483139116,
-"s": ["roguelike rpg","roguelike rpg games","roguelike role playing games","roguelike rpg offline","roguelike rpg games offline"]
-},
 "roguelike s": {
 "t": 1796472932174,
 "s": ["roguelike strategy games","roguelike survival","roguelike slots","roguelike shooter","roguelike shooter games"]
@@ -27394,14 +26834,6 @@
 "roll": {
 "t": 1794568371002,
 "s": ["rolling sky","rollercoaster tycoon","roller coaster","rolling ball","roller coaster games"]
-},
-"roo": {
-"t": 1794483328295,
-"s": ["root","roomba home app","root insurance","root checker","rooms"]
-},
-"room": {
-"t": 1794483327880,
-"s": ["roomba home app","rooms","rooms to go app","room sort","roomba irobot app"]
 },
 "room ": {
 "t": 1794653135088,
@@ -27784,28 +27216,40 @@
 "s": ["running games","running apps","running tracker","running","running fred"]
 },
 "running": {
-"t": 1795697701283,
-"s": ["running games","running apps","running tracker","running","running fred"]
+"t": 1796927689816,
+"s": ["running games","running apps","running","running tracker","running fred"]
 },
 "running ": {
 "t": 1795697700082,
 "s": ["running games","running apps","running tracker","running fred","running app free"]
 },
 "running a": {
-"t": 1795954187507,
-"s": ["running apps","running app free","running adidas","running apps offline","running app tracker"]
+"t": 1796927688594,
+"s": ["running apps","running app free","running adidas","running app adidas","running away"]
 },
 "running ap": {
 "t": 1795954211511,
 "s": ["running apps","running app free","running apps offline","running app tracker","running app adidas"]
 },
 "running app": {
-"t": 1795954187907,
-"s": ["running apps","running app free","running apps offline","running app tracker","running app adidas"]
+"t": 1796927690218,
+"s": ["running apps","running app free","running apps offline","running app adidas","running app tracker"]
 },
 "running app ": {
-"t": 1795954187113,
-"s": ["running app free","running app tracker","running app adidas","running app for beginners","running app for beginners free"]
+"t": 1796927691021,
+"s": ["running app free","running app tracker","running app for beginners","running app adidas","running app gps run tracker"]
+},
+"running app g": {
+"t": 1796927690622,
+"s": ["running app gps run tracker","running app game","running app gps","running app gps tracker","running app gps run tracker offline"]
+},
+"running app gp": {
+"t": 1796927689411,
+"s": ["running app gps run tracker","running app gps","running app gps tracker","running app gps run tracker offline","running app gps running tracker"]
+},
+"running app gps run tracker": {
+"t": 1796927689000,
+"s": ["running app gps run tracker","running app gps run tracker offline","running app gps run tracker free","1 running app gps run tracker"]
 },
 "running app gps track": {
 "t": 1796472978359,
@@ -27890,18 +27334,6 @@
 "salesforce authenticator for android": {
 "t": 1796472981048,
 "s": ["salesforce authenticator for android","salesforce authenticator app for android"]
-},
-"salo": {
-"t": 1794483140563,
-"s": ["salon games","salon centric","salon","salon centric app","salo"]
-},
-"salon ": {
-"t": 1794483140994,
-"s": ["salon games","salon centric","salon centric app","salon lofts","salon games for girls"]
-},
-"salon 4": {
-"t": 1794483140133,
-"s": ["salon 4","salon 4 toca boca","salon 4 hair salon 4","toca hair salon 4","hair salon 4 netflix"]
 },
 "san": {
 "t": 1796651479369,
@@ -28383,9 +27815,37 @@
 "t": 1794653255599,
 "s": ["scary horror escape games","scary horror escape","scary horror escape games offline","scary horror escape room games","scary horror escape room"]
 },
+"sch": {
+"t": 1796927513694,
+"s": ["schwab","schoology","schoolboy runaway","scheels","schlotzskys app"]
+},
 "sci": {
 "t": 1794740910266,
 "s": ["scientific calculator","scintilla","scintilla app","science","scintilla in store app"]
+},
+"scooter h": {
+"t": 1796927699078,
+"s": ["scooter hacker utility shu","scooter hacking utility navee","scooter hell"]
+},
+"scooter hi": {
+"t": 1796927701274,
+"s": ["scooter hire","scooter hill","scooter hiking app","hiboy scooter app","hiqis scooter app"]
+},
+"scooter hik": {
+"t": 1796927700843,
+"s": ["scooter hiking app","hikerboy scooter"]
+},
+"scooter hiki": {
+"t": 1796927700411,
+"s": ["scooter hiking app"]
+},
+"scooter hiking": {
+"t": 1796927699952,
+"s": ["scooter hiking app"]
+},
+"scooter hiking app": {
+"t": 1796927699514,
+"s": ["scooter hiking app"]
 },
 "scr": {
 "t": 1794653012888,
@@ -28411,6 +27871,10 @@
 "t": 1796473111202,
 "s": ["screen recorder","screen rotation","screen recorder for samsung","screen recorder az","screen recorder with internal audio"]
 },
+"screen re": {
+"t": 1796927711433,
+"s": ["screen recorder","screen recorder for samsung","screen recorder az","screen reader","screen recording apps"]
+},
 "screen rec": {
 "t": 1796473120405,
 "s": ["screen recorder","screen recorder for samsung","screen recorder az","screen recorder with internal audio","screen recording apps"]
@@ -28421,6 +27885,10 @@
 },
 "screen recor": {
 "t": 1796473130797,
+"s": ["screen recorder","screen recorder for samsung","screen recorder samsung","screen recorder az","screen recorder with internal audio"]
+},
+"screen recorde": {
+"t": 1796927711859,
 "s": ["screen recorder","screen recorder for samsung","screen recorder samsung","screen recorder az","screen recorder with internal audio"]
 },
 "screen recorder": {
@@ -28434,6 +27902,10 @@
 "screen recorder f": {
 "t": 1796473121604,
 "s": ["screen recorder free","screen recorder for samsung","screen recorder free for android","screen recorder for gaming","screen recorder for free"]
+},
+"screen recorder fo": {
+"t": 1796927710991,
+"s": ["screen recorder for android","screen recorder for samsung","screen recorder for gaming","screen recorder for free","screen recorder for android free"]
 },
 "screen recorder fr": {
 "t": 1796473121203,
@@ -28463,14 +27935,6 @@
 "t": 1794741340219,
 "s": ["screen recorder video recorder","screen recorder video","screen recorder video editor","screen recorder video and audio","screen recorder video recovery app"]
 },
-"sec": {
-"t": 1794482971126,
-"s": ["securus mobile app","secure vpn","secu","second phone number","secure folder"]
-},
-"secu": {
-"t": 1794482970717,
-"s": ["securus mobile app","secure vpn","secu","security cameras","secure folder"]
-},
 "see": {
 "t": 1794568549661,
 "s": ["seek","seesaw","seeking","seeing","seekee"]
@@ -28486,18 +27950,6 @@
 "self l": {
 "t": 1794653117768,
 "s": ["self love","self lender","self love apps for women free","self lender app","self love app"]
-},
-"sen": {
-"t": 1794483222035,
-"s": ["send and manage payments","sendwave","sensi thermostat app","send anywhere","send files to tv"]
-},
-"send": {
-"t": 1794483222451,
-"s": ["send and manage payments","sendwave","send anywhere","send files to tv","send money app"]
-},
-"send ": {
-"t": 1794483221616,
-"s": ["send and manage payments","send files to tv","send anywhere","send money app","send it"]
 },
 "ser": {
 "t": 1794829416564,
@@ -28935,10 +28387,6 @@
 "t": 1795528727412,
 "s": ["shooting games with zombies"]
 },
-"shooting games z": {
-"t": 1794483149276,
-"s": ["shooting games zombie","shooting games zombie games","shooting games zombie offline","shooting games zombie multiplayer","shooting games zombie shooting games"]
-},
 "shooting games zo": {
 "t": 1794917318034,
 "s": ["shooting games zombie","shooting games zombie games","shooting games zombie offline","shooting games zombie survival","shooting games zombie multiplayer"]
@@ -28967,6 +28415,10 @@
 "t": 1796473141163,
 "s": ["shopping","shopping apps","shopping list","shopping games","shopping list apps free"]
 },
+"shoppin": {
+"t": 1796927718395,
+"s": ["shopping","shopping apps","shopping list","shopping games","shopping list apps free"]
+},
 "shopping": {
 "t": 1796473154379,
 "s": ["shopping","shopping apps","shopping list","shopping games","shopping list apps free"]
@@ -28986,6 +28438,10 @@
 "shopping list": {
 "t": 1796473142374,
 "s": ["shopping list","shopping list apps free","shopping list app","shopping list free","shopping list with price calculator"]
+},
+"shopping list ": {
+"t": 1796927717967,
+"s": ["shopping list apps free","shopping list app","shopping list free","shopping list with price calculator","shopping list widget"]
 },
 "shopping list app": {
 "t": 1796473141572,
@@ -29010,6 +28466,10 @@
 "sign l": {
 "t": 1796473182688,
 "s": ["sign language","sign language apps for free","sign language translator","sign language dictionary","sign language apps"]
+},
+"sign la": {
+"t": 1796927734477,
+"s": ["sign language","sign language apps for free","sign language translator","sign language apps","sign language dictionary"]
 },
 "sign lan": {
 "t": 1796473182278,
@@ -29038,6 +28498,22 @@
 "sign language d": {
 "t": 1796473181868,
 "s": ["sign language dictionary","sign language dictionary free","sign language deaf","sign language dictionary app","sign language dictionary offline"]
+},
+"sign language l": {
+"t": 1796927736210,
+"s": ["sign language learning app","sign language learning app free","sign language learning","sign language learning app offline","sign language learning app isl"]
+},
+"sign language lea": {
+"t": 1796927735768,
+"s": ["sign language learning app","sign language learning app free","sign language learning","sign language learning app offline","sign language learning app isl"]
+},
+"sign language learni": {
+"t": 1796927735345,
+"s": ["sign language learning app","sign language learning app free","sign language learning","sign language learning app offline","sign language learning app isl"]
+},
+"sign language learning app": {
+"t": 1796927734899,
+"s": ["sign language learning app","sign language learning app free","sign language learning app offline","sign language learning app isl","sign language learning app for free"]
 },
 "sim": {
 "t": 1796651421103,
@@ -29447,6 +28923,10 @@
 "t": 1794568406462,
 "s": ["simulator pro","simulator pro usa","simulator pro us","simulator pro game","simulator pro europe"]
 },
+"simulator t": {
+"t": 1796927530293,
+"s": ["simulator truck","simulator tycoon","simulator teacher","simulator truck simulator","simulator truck games offline"]
+},
 "simulator u": {
 "t": 1794917068902,
 "s": ["simulator ultimate","simulator usa","simulator ultimate with bmw mod","simulator ultimate bus simulator ultimate","simulator ultimate bmw mod"]
@@ -29575,6 +29055,22 @@
 "t": 1796558897811,
 "s": ["sleep tracker","sleep tracker free","sleep tracker free app","sleep tracker free offline","sleep tracker ai"]
 },
+"sleep tracker": {
+"t": 1796927759237,
+"s": ["sleep tracker","sleep tracker free","sleep tracker free app","sleep tracker free offline","sleep tracker ai"]
+},
+"sleep tracker ": {
+"t": 1796927758374,
+"s": ["sleep tracker free","sleep tracker free app","sleep tracker free offline","sleep tracker ai","sleep tracker tempur pedic"]
+},
+"sleep tracker a": {
+"t": 1796927759698,
+"s": ["sleep tracker ai","sleep tracker and sleep recorder","sleep tracker app","sleep tracker ai app","sleep tracker alarm"]
+},
+"sleep tracker app": {
+"t": 1796927758805,
+"s": ["sleep tracker app","sleep tracker app free","free sleep tracker apps for android","health sleep tracker app","baby sleep tracker app"]
+},
 "sleepe": {
 "t": 1794653140801,
 "s": ["sleeper","sleepers fantasy football","sleeper fantasy","sleeper app","sleeper fantasy football app"]
@@ -29585,10 +29081,6 @@
 },
 "smar": {
 "t": 1794741249346,
-"s": ["smart switch","smartthings","smart home manager","smart life","smart launcher"]
-},
-"smart": {
-"t": 1794482884395,
 "s": ["smart switch","smartthings","smart home manager","smart life","smart launcher"]
 },
 "smart ": {
@@ -29602,18 +29094,6 @@
 "smart al": {
 "t": 1794741248906,
 "s": ["smart alarm","smart alec your library","smart alec","smart alarm clock","smart all in one calculator lic"]
-},
-"smart l": {
-"t": 1794482997851,
-"s": ["smart life","smart launcher","smart lock","smart life smart home","smart lighting"]
-},
-"smart li": {
-"t": 1794482998265,
-"s": ["smart life","smart life smart home","smart lighting","smart light","smart life tuya"]
-},
-"smart liv": {
-"t": 1794482997449,
-"s": ["smart living app","smart living","smart live app","smart live","smart live smart living"]
 },
 "sn": {
 "t": 1796651451596,
@@ -29967,10 +29447,6 @@
 "t": 1796740834455,
 "s": ["social","southwest airlines app","sonic","soundcloud","solitaire"]
 },
-"soc": {
-"t": 1794483297791,
-"s": ["social","soccer","soccer games","social security app","soccer star"]
-},
 "socc": {
 "t": 1794568571025,
 "s": ["soccer","soccer games","soccer star","soccer manager","soccer hero"]
@@ -30150,22 +29626,6 @@
 "solitaire fa": {
 "t": 1794829166131,
 "s": ["solitaire farm","solitaire farm adventure","solitaire family","solitaire fairytale","solitaire farm games"]
-},
-"solitaire fo": {
-"t": 1794483165597,
-"s": ["solitaire for cash","solitaire for seniors","solitaire for real money","solitaire for money","solitaire for cash real money"]
-},
-"solitaire for": {
-"t": 1794483165170,
-"s": ["solitaire for cash","solitaire for seniors","solitaire for real money","solitaire for money","solitaire for cash real money"]
-},
-"solitaire for m": {
-"t": 1794483164761,
-"s": ["solitaire for money","play solitaire for money","solitaire for real money","solitaire games for real money","solitaire games for money"]
-},
-"solitaire for money": {
-"t": 1794483164339,
-"s": ["solitaire for money","play solitaire for money","solitaire for real money","solitaire games for real money","solitaire games for money"]
 },
 "solitaire g": {
 "t": 1795612182549,
@@ -30371,22 +29831,6 @@
 "t": 1795783522881,
 "s": ["solitaire tripeaks","solitaire truck","solitaire tripeaks journey","solitaire tripledot","solitaire tripeaks island adventure"]
 },
-"solitaire tr": {
-"t": 1794483249286,
-"s": ["solitaire tripeaks","solitaire truck","solitaire tripeaks journey","solitaire tripeaks island adventure","solitaire tripledot"]
-},
-"solitaire tri": {
-"t": 1794483248866,
-"s": ["solitaire tripeaks","solitaire tripeaks journey","solitaire tripeaks island adventure","solitaire tripledot","solitaire tripeaks offline"]
-},
-"solitaire tripl": {
-"t": 1794483248462,
-"s": ["solitaire tripledot","solitaire tripledot studios","solitaire triple match","solitaire triple","mahjong solitaire triple"]
-},
-"solitaire tripledot": {
-"t": 1794483248054,
-"s": ["solitaire tripledot","solitaire tripledot studios","tripledot solitaire free","tripledot solitaire game"]
-},
 "solitaire u": {
 "t": 1795612273620,
 "s": ["solitaire unity","solitaire under the sea","solitaire update","solitaire ultra","solitaire uni"]
@@ -30507,18 +29951,6 @@
 "t": 1795612320475,
 "s": ["solitario yukon","solitario y casual games","solitario y decoración","solitario yukon gratis","solitario sin anuncios y sin internet"]
 },
-"son": {
-"t": 1794482860139,
-"s": ["sonic","sonic app","sonos","sony headphones connect","sonic the hedgehog"]
-},
-"song": {
-"t": 1794482860542,
-"s": ["songsterr","song maker","song","song identifier","songspot"]
-},
-"songs": {
-"t": 1794482859725,
-"s": ["songsterr","songspot","songs","songsterr app","songs app"]
-},
 "soul": {
 "t": 1794568681698,
 "s": ["soul knight","soul","soultalk","soulear","soultalk ai"]
@@ -30529,10 +29961,6 @@
 },
 "soun": {
 "t": 1794568411341,
-"s": ["soundcloud","soundcore","soundboard","sound booster","soundhound"]
-},
-"sound": {
-"t": 1794483337150,
 "s": ["soundcloud","soundcore","soundboard","sound booster","soundhound"]
 },
 "sound ": {
@@ -30546,10 +29974,6 @@
 "sound m": {
 "t": 1794568410938,
 "s": ["sound meter","sound machine","sound meter decibel","sound machine sleep","sound maker"]
-},
-"sounds": {
-"t": 1794483336734,
-"s": ["sounds","soundsync","sounds and alerts","sounds effects","soundscape"]
 },
 "sounds ": {
 "t": 1794741253307,
@@ -30658,22 +30082,6 @@
 "spanish e": {
 "t": 1794829602194,
 "s": ["spanish english translator","spanish english dictionary","spanish english bible","spanish english","spanish english dictionary offline"]
-},
-"spe": {
-"t": 1794482944544,
-"s": ["spectrum app","speedway","speed test","spectrum tv","speed stars"]
-},
-"spea": {
-"t": 1794482944139,
-"s": ["speaker booster","speaker cleaner","speak","speaker cleaner free app","speak language learning"]
-},
-"speak ": {
-"t": 1794483168135,
-"s": ["speak language learning","speak to text","speak and spell","speak benefits mobile app","speak app"]
-},
-"speak e": {
-"t": 1794483167728,
-"s": ["speak english","speak easy app","speakeasy","speak english with loora ai","speak eloquently free app"]
 },
 "spee": {
 "t": 1794568459561,
@@ -30807,8 +30215,16 @@
 "t": 1796558931232,
 "s": ["spot the difference","spot the difference adults","spot the difference adults only","spot the difference games","spot the difference offline games"]
 },
+"spot the di": {
+"t": 1796927781294,
+"s": ["spot the difference","spot the difference adults","spot the difference adults only","spot the difference games","spot the difference offline games"]
+},
 "spot the differ": {
 "t": 1796558937882,
+"s": ["spot the difference","spot the difference adults","spot the difference adults only","spot the difference games","spot the difference offline games"]
+},
+"spot the differe": {
+"t": 1796927781714,
 "s": ["spot the difference","spot the difference adults","spot the difference adults only","spot the difference games","spot the difference offline games"]
 },
 "spot the differenc": {
@@ -30822,6 +30238,10 @@
 "spot the difference ": {
 "t": 1796558937488,
 "s": ["spot the difference adults","spot the difference adults only","spot the difference games","spot the difference offline games","spot the difference kids"]
+},
+"spot the difference a": {
+"t": 1796927780873,
+"s": ["spot the difference adults","spot the difference adults only","spot the difference adults free","spot the difference adults only offline","spot the difference adults hard"]
 },
 "spot them": {
 "t": 1794829352923,
@@ -30863,6 +30283,10 @@
 "t": 1796558943283,
 "s": ["step counter","step counter free","step counter free app","step counter pedometer","step cash advance"]
 },
+"step co": {
+"t": 1796927789515,
+"s": ["step counter","step counter free","step counter free app","step counter pedometer","step count"]
+},
 "step cou": {
 "t": 1796558944080,
 "s": ["step counter","step counter free","step counter free app","step counter pedometer","step count"]
@@ -30879,9 +30303,17 @@
 "t": 1796558944475,
 "s": ["step counter","step counter free","step counter free app","step counter pedometer","step counter app"]
 },
+"step counter ": {
+"t": 1796927789929,
+"s": ["step counter free","step counter pedometer","step counter free app","step counter app","step counter game"]
+},
 "step counter app": {
 "t": 1796558943686,
 "s": ["step counter app","step counter app free","step counter app offline","step counter app download","step counter app free download"]
+},
+"step counter f": {
+"t": 1796927789118,
+"s": ["step counter free","step counter free app","step counter free app offline","step counter for money","step counter for kids"]
 },
 "stick": {
 "t": 1796472844958,
@@ -31023,14 +30455,6 @@
 "t": 1795612333003,
 "s": ["stimulation clicker","simulation car games","stimulation clicker neal fun","simulation car","stimulation clicker games"]
 },
-"sto": {
-"t": 1794482960324,
-"s": ["stop and shop app","stockx","stop motion","storyreel","storygraph"]
-},
-"stor": {
-"t": 1794482959906,
-"s": ["storyreel","storygraph","storyteller","storage treasures","storage cleaner"]
-},
 "stori": {
 "t": 1794652661814,
 "s": ["stories","stories life","storid","stories your choice","stories app"]
@@ -31047,16 +30471,12 @@
 "t": 1794741376262,
 "s": ["stories life","stories app","stories your choice","stories games","stories for kids"]
 },
-"story": {
-"t": 1794483414527,
-"s": ["storyreel","storygraph","storyteller","story games","story"]
-},
 "str": {
 "t": 1796651509736,
 "s": ["strava","straight talk","strategy games","street league football","stripe"]
 },
 "stra": {
-"t": 1795954284049,
+"t": 1796927562395,
 "s": ["strava","straight talk","strategy games","strawberry shortcake","stranger things"]
 },
 "straig": {
@@ -31076,7 +30496,7 @@
 "s": ["straight pool scoring app","straight pool","straight poker","straight posture workout","straight posture"]
 },
 "strat": {
-"t": 1795954264628,
+"t": 1796927561996,
 "s": ["strategy games","strategy","strategy board games","stratis","stratego"]
 },
 "strate": {
@@ -31415,6 +30835,10 @@
 "t": 1796472859525,
 "s": ["stremio","street league football","street fighter","stream","streamlabs"]
 },
+"stremio": {
+"t": 1796927565165,
+"s": ["stremio","stremio app for movies","stremio app","stremio mobile and tv","stremio addons"]
+},
 "stres": {
 "t": 1794741459863,
 "s": ["stress relief games","stress","stress games","stress relief","stress crusher"]
@@ -31436,7 +30860,7 @@
 "s": ["stretching apps","stretch zone mobile app","stretch","stretching","stretchlab app"]
 },
 "stretc": {
-"t": 1796160883104,
+"t": 1796927798695,
 "s": ["stretching apps","stretch zone mobile app","stretch","stretching","stretchlab app"]
 },
 "stretch": {
@@ -31450,6 +30874,10 @@
 "stretchin": {
 "t": 1796558970329,
 "s": ["stretching apps","stretching","stretching exercises","stretching apps free","stretching games"]
+},
+"stretching ": {
+"t": 1796927799100,
+"s": ["stretching apps","stretching exercises","stretching apps free","stretching games","stretching and flexibility"]
 },
 "stretching a": {
 "t": 1794741007712,
@@ -31474,6 +30902,10 @@
 "stretching apps for men": {
 "t": 1794741007288,
 "s": ["stretching apps for men"]
+},
+"stretching e": {
+"t": 1796927798297,
+"s": ["stretching exercises","stretching exercises for beginners","stretching exercises for men","stretching exercise app","stretching exercises for women"]
 },
 "stri": {
 "t": 1794568360070,
@@ -31578,6 +31010,10 @@
 "subs": {
 "t": 1796740723605,
 "s": ["substack","subscriptions google play","subscription manager","subscriptions","subscription cancellation app"]
+},
+"subsc": {
+"t": 1796927577852,
+"s": ["subscriptions google play","subscription manager","subscriptions","subscription cancellation app","subscription manager google play"]
 },
 "subscri": {
 "t": 1796558979359,
@@ -31907,22 +31343,6 @@
 "t": 1795697736822,
 "s": ["sudoku puzzles","sudoku paperlike","sudokupad","sudoku puzzle games","sudoku pro"]
 },
-"sudoku paperlike": {
-"t": 1794483274972,
-"s": ["sudoku paperlike"]
-},
-"sudoku pr": {
-"t": 1794483282854,
-"s": ["sudoku premium","sudoku pro","sudoku practice","sudoku premium genina","sudoku privacy friendly"]
-},
-"sudoku prem": {
-"t": 1794483282438,
-"s": ["sudoku premium","sudoku premium genina","sudoku master premium offline","sudoku master premium"]
-},
-"sudoku premium": {
-"t": 1794483282020,
-"s": ["sudoku premium","sudoku premium genina","sudoku master premium offline","sudoku master premium"]
-},
 "sudoku q": {
 "t": 1795697408479,
 "s": ["sudoku quest","sudoku queen","sudoku quarzo apps","sudoku quiz","sudoku q"]
@@ -32107,10 +31527,6 @@
 "t": 1795697495190,
 "s": ["sudoku za djecu","sudoku za decu","sudoku za darmo"]
 },
-"sudokup": {
-"t": 1794483296316,
-"s": ["sudokupad","sudokupuzzle","sudoku puzzle games","sudoku premium","sudoku paperlike"]
-},
 "sugar": {
 "t": 1794917065846,
 "s": ["sugarhouse casino app","sugar rush adventure","sugargoo","sugarwod","sugar smash"]
@@ -32127,10 +31543,6 @@
 "t": 1794917065410,
 "s": ["sugar care app","sugar car game","sugar car","sugar care bp monitor","blood sugar care"]
 },
-"sup": {
-"t": 1794482868235,
-"s": ["super vpn","superlive","super bear adventure","supreme duelist","super proxy"]
-},
 "supr": {
 "t": 1794829081107,
 "s": ["supreme duelist","supremacy","supra ekey","supremacy 1914","supra ekey app"]
@@ -32142,10 +31554,6 @@
 "surv": {
 "t": 1796835836567,
 "s": ["survival games","survival horror games","survey","survivor io","surveys on the go"]
-},
-"surve": {
-"t": 1794483027174,
-"s": ["survey","survey pop","surveys on the go","survey spin","survey junkie"]
 },
 "survi": {
 "t": 1796472866471,
@@ -32679,21 +32087,13 @@
 "t": 1796651066741,
 "s": ["survivor kingdoms","survivor knight","survivor kingdoms roguelike","survivor kingdoms offline","survivor karne wala game"]
 },
-"survivors q": {
-"t": 1794483305302,
-"s": ["survivors quest puzzle games","survivors quest","vampire survivors q","survivors the quest 2","survivors quete ile deserte"]
-},
-"survivors quest match 3 games": {
-"t": 1794483305714,
-"s": []
-},
 "t": {
 "t": 1796835692444,
 "s": ["tiktok","telegram","textnow","tiktok pro","tinder"]
 },
 "ta": {
-"t": 1796047365056,
-"s": ["taco bell","talkie","target","tang luck","tagged"]
+"t": 1796927657971,
+"s": ["talkie","taco bell","target","tailscale","talking tom"]
 },
 "tab": {
 "t": 1794652723069,
@@ -32767,10 +32167,6 @@
 "t": 1794829286523,
 "s": ["talkie","talking tom","talking ben","talking angela","talking points"]
 },
-"talking": {
-"t": 1794482948783,
-"s": ["talking tom","talking angela","talking ben","talking points","talking tom and friends"]
-},
 "talking ": {
 "t": 1794829286931,
 "s": ["talking tom","talking ben","talking angela","talking points","talking tom and friends"]
@@ -32778,18 +32174,6 @@
 "talking t": {
 "t": 1794829287343,
 "s": ["talking tom","talking tom and friends","talking tom games","talking tom 2","talking tom gold run"]
-},
-"talking to": {
-"t": 1794482949194,
-"s": ["talking tom","talking tom and friends","talking tom games","talking tom 2","talking tom gold run"]
-},
-"talking tom ": {
-"t": 1794482949610,
-"s": ["talking tom and friends","talking tom games","talking tom 2","talking tom gold run","talking tom and angela"]
-},
-"talking tom f": {
-"t": 1794482948374,
-"s": ["talking tom friends","talking tom friends 2","talking tom friends world","talking tom family","talking tom free"]
 },
 "talking tr": {
 "t": 1794829286121,
@@ -32894,22 +32278,6 @@
 "tap rh": {
 "t": 1796651068677,
 "s": ["tap rhythm","tap rhythm games","tap tiles rhythm game","tap tiles rhythm"]
-},
-"tap t": {
-"t": 1794483310935,
-"s": ["tap tap send","tap to pay app","tap titans","tap tile","tap tap run"]
-},
-"tap tap ": {
-"t": 1794483311346,
-"s": ["tap tap send","tap tap run","tap tap dash","tap tap fish","tap tap breaker"]
-},
-"tap tap c": {
-"t": 1794483311766,
-"s": ["tap tap chop","tap tap clicker","tap tap clicker games","tap tap coin","tap tap cn"]
-},
-"tap tap cl": {
-"t": 1794483310524,
-"s": ["tap tap clicker","tap tap clicker games","tap tap cloud gaming","tap tap clicker games offline","tap tap click"]
 },
 "tar": {
 "t": 1794829085505,
@@ -33075,6 +32443,10 @@
 "t": 1796558994619,
 "s": ["text to speech","text to speech reader","text to speech reader free","text to speech free","text to speech free app"]
 },
+"text to spe": {
+"t": 1796927809826,
+"s": ["text to speech","text to speech reader","text to speech reader free","text to speech free","text to speech free app"]
+},
 "text to speech": {
 "t": 1796558995431,
 "s": ["text to speech","text to speech reader","text to speech reader free","text to speech free","text to speech free app"]
@@ -33090,6 +32462,14 @@
 "text to speech app": {
 "t": 1796558995027,
 "s": ["text to speech app","text to speech app free","text to speech app free download","text to speech apps for android free","text to speech app for free"]
+},
+"text to speech g": {
+"t": 1796927810231,
+"s": ["text to speech google","text to speech generator","text to speech gujarati","text to speech girl voice","text to speech google voice"]
+},
+"text to speech google": {
+"t": 1796927809410,
+"s": ["text to speech google","text to speech google voice","text to speech google docs","text to speech google app","text to speech google ai studio"]
 },
 "text to v": {
 "t": 1796740988091,
@@ -33107,10 +32487,6 @@
 "t": 1796740986894,
 "s": ["text to video ai generator","text to video ai generator free app","text to video ai generator free unlimited with voice","text to video ai generator for free","text to video ai generator free unlimited"]
 },
-"th": {
-"t": 1794482900876,
-"s": ["threads","the weather channel","the choicer voicer","themes","thunder vpn"]
-},
 "the best z": {
 "t": 1795697511843,
 "s": ["the best zombie game","the best zombie games in the world","the best zombie shooting game","the best zoom camera","the best zombie"]
@@ -33124,7 +32500,7 @@
 "s": ["themes","theme pack","theme park","themes and wallpapers","theme park samsung"]
 },
 "ti": {
-"t": 1795697343453,
+"t": 1796927579461,
 "s": ["tiktok","tinder","tiktok pro","tiktok lite","ticketmaster app"]
 },
 "tic": {
@@ -33143,21 +32519,9 @@
 "t": 1794653075447,
 "s": ["tile","tiles survive","tile explorer","tile match","tiles hop"]
 },
-"tim": {
-"t": 1794483265686,
-"s": ["timestamp camera","timer","tim hortons","timetree","time4care"]
-},
 "time": {
 "t": 1794568435467,
 "s": ["timestamp camera","timer","timetree","time4care","timeleft"]
-},
-"time ": {
-"t": 1794483266087,
-"s": ["time tree","time clock app","time calculator","time clock","time management games"]
-},
-"time w": {
-"t": 1794483265279,
-"s": ["time warp scan","time warp","time works plus employee","time widget","time widget for home screen"]
 },
 "times": {
 "t": 1794568435065,
@@ -33196,7 +32560,7 @@
 "s": ["tipsy","tip calculator free","tip calculator","tiphaus","tipsy chat live your story"]
 },
 "tip ": {
-"t": 1796160972894,
+"t": 1796927828153,
 "s": ["tip calculator free","tip calculator","tip top","tip tracker","tip calculator free android"]
 },
 "tip c": {
@@ -33211,13 +32575,21 @@
 "t": 1796559010167,
 "s": []
 },
+"tips": {
+"t": 1796927587734,
+"s": ["tipsy","tipsy chat live your story","tips","tipsy chat ai","tipsy ai chat"]
+},
+"tipst": {
+"t": 1796927587305,
+"s": ["tipsy","tipster predictions","tipstop","tipster","tipster chat"]
+},
+"tipste": {
+"t": 1796927586878,
+"s": ["tipster predictions","tipster chat","tipsterarea app","tipsters football predictions","tipster pro"]
+},
 "to": {
 "t": 1796651442950,
 "s": ["toca boca","tor","toyota app for android","too good to go","touchtunes"]
-},
-"toc": {
-"t": 1794483068302,
-"s": ["toca boca","toca boca jr","toca boca kitchen","toca boca hair salon","toca boca cooking"]
 },
 "tod": {
 "t": 1796559025807,
@@ -33259,6 +32631,10 @@
 "t": 1796559019508,
 "s": ["todo list","todo list app","todo list widget","todo list and reminder","todo list free"]
 },
+"todo list": {
+"t": 1796927839061,
+"s": ["todo list","todo list app","todo list app free","todo list and reminder","todo list widget"]
+},
 "todo list ": {
 "t": 1796559020304,
 "s": ["todo list app","todo list widget","todo list and reminder","todo list with reminder","todo list free"]
@@ -33266,6 +32642,14 @@
 "todo list app": {
 "t": 1796559013981,
 "s": ["todo list app","todo list app free","todo list app for study","todo list app offline","todo list app with reminder"]
+},
+"todo list c": {
+"t": 1796927838624,
+"s": ["todo list cute","todo list calendar","cute todo list app","clear minimalist todo list","ticktick todo list and calendar"]
+},
+"todo list cute": {
+"t": 1796927838200,
+"s": ["todo list cute","cute todo list app"]
 },
 "todo list g": {
 "t": 1796559020713,
@@ -33279,6 +32663,10 @@
 "t": 1796559019112,
 "s": ["todo list google","google todo list app"]
 },
+"todo list m": {
+"t": 1796927849050,
+"s": ["todo list microsoft","todo list maker","todo list minimalist","todo list minimal","meow todo list and task"]
+},
 "toe": {
 "t": 1794653236279,
 "s": ["toe3","toem","toes","toefl preparation app","toefl"]
@@ -33290,18 +32678,6 @@
 "toe 2 player": {
 "t": 1794740882892,
 "s": ["tic tac toe 2 player xoxo","tic tac toe 2 player online","tic tac toe 2 player offline","tic tac toe 2 player"]
-},
-"tom": {
-"t": 1794482953033,
-"s": ["tom","tomodachi life","tommy s express car wash","tom and friends","tom thumb"]
-},
-"tom ": {
-"t": 1794482953446,
-"s": ["tom and friends","tom tom","tom thumb","tom gold run","tom and jerry"]
-},
-"tom f": {
-"t": 1794482952624,
-"s": ["tom friends","tom friends 2","tom fit","tom friends world","tom fit pro"]
 },
 "top ": {
 "t": 1795697513893,
@@ -33348,8 +32724,8 @@
 "s": ["township","tower defense","tower","tower war","towbook"]
 },
 "towe": {
-"t": 1795783556212,
-"s": ["tower defense","tower","tower of fantasy","tower defense games offline","tower defense offline"]
+"t": 1796927605911,
+"s": ["tower defense","tower","tower war","tower of fantasy","tower defense games offline"]
 },
 "tower": {
 "t": 1795783555812,
@@ -33647,10 +33023,6 @@
 "t": 1795954392642,
 "s": ["tower defense td","tower defense tycoon","tower defense tower defense","tower defense tank","tower defense towerlands"]
 },
-"tower defense td": {
-"t": 1794483324681,
-"s": ["tower defense td games","tower defense td 2","tower defense td offline","tower defense td","rush royale tower defense td"]
-},
 "tower defense to": {
 "t": 1794568236445,
 "s": ["tower defense toy war","tower defense towerlands","tower defense tower","tower defense toy war 2","tower defense together"]
@@ -33767,6 +33139,14 @@
 "t": 1796359093139,
 "s": ["tractor parking game","tractor parking","tractor parking game 3d old","tractor parking game 3d simulator","tractor parking games new 2020"]
 },
+"tradin": {
+"t": 1796927661992,
+"s": ["tradingview","trading","trading cards","trading game","trading 212"]
+},
+"tradingview": {
+"t": 1796927661551,
+"s": ["tradingview","tradingview update 2026","tradingview com app","tradingview chart","tradingview free"]
+},
 "traf": {
 "t": 1794568268645,
 "s": ["traffic rider","traffic racer","traffic jam","traffic flow","traffic escape"]
@@ -33774,6 +33154,10 @@
 "trai": {
 "t": 1796472870618,
 "s": ["train","train games","traintime","train simulator","train simulator games"]
+},
+"trail": {
+"t": 1796927609093,
+"s": ["trailmakers","trails","trailcam go","trailforks","trailer park boys"]
 },
 "trail ": {
 "t": 1794829243537,
@@ -33783,9 +33167,21 @@
 "t": 1794829243123,
 "s": ["trailmakers","trail maps","trail maps for hiking","trail maps for atv","trail maps free"]
 },
-"train": {
-"t": 1794483355588,
-"s": ["train","train games","traintime","train simulator","trainerize"]
+"trails": {
+"t": 1796927611992,
+"s": ["trails","trails end","trails offroad","trailsense","trails end popcorn app"]
+},
+"trails ": {
+"t": 1796927611561,
+"s": ["trails end","trails offroad","trails end popcorn app","trails offroad app","trails in the sky"]
+},
+"trails e": {
+"t": 1796927611137,
+"s": ["trails end","trails end popcorn app","trails end app","trials evolution","trials extreme"]
+},
+"trails end": {
+"t": 1796927610707,
+"s": ["trails end","trails end popcorn app","trails end app","ragnarok endless trails"]
 },
 "train ": {
 "t": 1796472871035,
@@ -33835,38 +33231,6 @@
 "t": 1794741343140,
 "s": ["train time","train track puzzle","train time mta","train tracks","train tycoon"]
 },
-"train y": {
-"t": 1794483349638,
-"s": ["train your brain","train yard simulator","train your dragon","train yard","train your brain memory games"]
-},
-"train yo": {
-"t": 1794483348410,
-"s": ["train your brain","train your dragon","train your brain memory games","train your brain games","train your brain attention"]
-},
-"train you": {
-"t": 1794483357912,
-"s": ["train your brain","train your dragon","train your brain memory games","train your brain games","train your brain attention"]
-},
-"train your ": {
-"t": 1794483358743,
-"s": ["train your brain","train your dragon","train your brain memory games","train your brain games","train your brain attention"]
-},
-"train your b": {
-"t": 1794483359148,
-"s": ["train your brain","train your brain memory games","train your brain games","train your brain memory games senior game","train your brain games offline"]
-},
-"train your br": {
-"t": 1794483358318,
-"s": ["train your brain","train your brain memory games","train your brain games","train your brain memory games senior game","train your brain games offline"]
-},
-"train your brain ": {
-"t": 1794483357498,
-"s": ["train your brain memory games","train your brain games","train your brain attention","train your brain memory games senior game","train your brain games offline"]
-},
-"traini": {
-"t": 1794483355169,
-"s": ["trainingpeaks","training","training grid","training connect","training app"]
-},
 "trainin": {
 "t": 1794568277913,
 "s": ["trainingpeaks","training","training grid","training connect","training app"]
@@ -33888,8 +33252,8 @@
 "s": ["training games","train games","train games simulator","train games 2020","train games offline"]
 },
 "trans": {
-"t": 1795697712795,
-"s": ["translate","transit","transformers","transunion credit app","transfer to ios"]
+"t": 1796927854424,
+"s": ["translate","transit","transformers","transunion credit app","transparency app"]
 },
 "transl": {
 "t": 1796651088541,
@@ -33923,6 +33287,10 @@
 "t": 1796651089447,
 "s": ["translator english to spanish","translator spanish to english","translator app free","translator app for android free","translator app for android"]
 },
+"translator a": {
+"t": 1796927853994,
+"s": ["translator app free","translator app for android","translator app for android free","translator apps","translator ai voice and camera"]
+},
 "translator e": {
 "t": 1795954409641,
 "s": ["translator english to spanish","translator english to portuguese","translator earbuds app","translate english to spanish free app","translate english to french"]
@@ -33950,6 +33318,14 @@
 "translator for c": {
 "t": 1794829477226,
 "s": ["translator for cats","translator for cats and dogs","translator for chat","translator for chinese","translator for china"]
+},
+"translator g": {
+"t": 1796927865076,
+"s": ["translator google translate","translator go","translate g","translator go app","translator go ai translate"]
+},
+"translator go": {
+"t": 1796927864672,
+"s": ["translator google translate","translator go","translator go app","translator go ai translate","translate google translate app"]
 },
 "translator k": {
 "t": 1796651083315,
@@ -34143,10 +33519,6 @@
 "t": 1795867034975,
 "s": ["new trivia games 2026","new trivia games"]
 },
-"trivia games o": {
-"t": 1794483377735,
-"s": ["trivia games offline","trivia games offline tagalog","trivia games online","trivia games offline free","trivia games offline science"]
-},
 "trivia games q": {
 "t": 1795783224147,
 "s": ["erudite trivia game quiz","trivia star quiz games offline","trivia quiz games offline","quiz trivia games","millionaire quiz trivia games"]
@@ -34170,10 +33542,6 @@
 "trivia games spelling": {
 "t": 1795783224969,
 "s": []
-},
-"trivia games t": {
-"t": 1794483389604,
-"s": ["trivia games that pay real money","trivia games to play with friends","trivia games tamil","trivia games tagalog","tv trivia games free"]
 },
 "trivia games w": {
 "t": 1794568239042,
@@ -34811,6 +34179,14 @@
 "t": 1794568508952,
 "s": ["true finance app","true finance","true fear","true for two","true fear 2"]
 },
+"truec": {
+"t": 1796927330598,
+"s": ["truecaller","truecaller app for android","truecar","truecaller id app free for android","truecoach"]
+},
+"truecaller": {
+"t": 1796927330189,
+"s": ["truecaller","truecaller app for android","truecaller id app free for android","truecaller apk 2026 new","truecaller spam call blocker"]
+},
 "tt": {
 "t": 1794916920323,
 "s": ["tt","ttlock","ttf","ttp global entry","tt pro"]
@@ -34835,26 +34211,6 @@
 "t": 1796740698235,
 "s": ["turn based rpg games","turn up","turno cleaner app","turn based","turning point app"]
 },
-"turn ba": {
-"t": 1794483409705,
-"s": ["turn based rpg games","turn based","turn based strategy","turn based rpg","turn based games"]
-},
-"turn based ": {
-"t": 1794483408421,
-"s": ["turn based rpg games","turn based strategy","turn based rpg","turn based games","turn based role playing games"]
-},
-"turn based r": {
-"t": 1794483410570,
-"s": ["turn based rpg games","turn based rpg","turn based role playing games","turn based rpg games offline","turn based roguelike"]
-},
-"turn based rp": {
-"t": 1794483410131,
-"s": ["turn based rpg games","turn based rpg","turn based rpg games offline","turn based rpg games anime","turn based rpg offline"]
-},
-"turn based rpg": {
-"t": 1794483409260,
-"s": ["turn based rpg games","turn based rpg","turn based rpg games offline","turn based rpg games anime","turn based rpg offline"]
-},
 "turn based rpg games g": {
 "t": 1795439492624,
 "s": ["turn based rpg gacha games"]
@@ -34862,30 +34218,6 @@
 "turn based rpg games gacha": {
 "t": 1795439493042,
 "s": ["turn based rpg gacha games"]
-},
-"turn based rpg games offline": {
-"t": 1794483408833,
-"s": ["turn based rpg games offline","turn based rpg games offline free"]
-},
-"tut": {
-"t": 1794483039159,
-"s": ["tutotoons","tuta","tutti","tutamail app","tutanota free secure email"]
-},
-"tuto": {
-"t": 1794483038747,
-"s": ["tutotoons","tutotoons games","tutor","tutor app","tuto"]
-},
-"tv": {
-"t": 1794483078201,
-"s": ["tv streaming apps","tv remote","tv","tv guide","tv apps"]
-},
-"tv ": {
-"t": 1794483170755,
-"s": ["tv streaming apps","tv remote","tv guide","tv apps","tv cast"]
-},
-"tv r": {
-"t": 1794483170292,
-"s": ["tv remote","tv remote samsung","tv remote control","tv remote free","tv remote vizio"]
 },
 "tv t": {
 "t": 1794917372036,
@@ -35356,7 +34688,7 @@
 "s": ["unit converter","unit converter app free","unit converter app","unit conversion","unit 1 app"]
 },
 "unit c": {
-"t": 1795783236661,
+"t": 1796927888646,
 "s": ["unit converter","unit converter app free","unit converter app","unit conversion","unit conversion app"]
 },
 "unit con": {
@@ -35364,11 +34696,11 @@
 "s": ["unit converter","unit converter app free","unit converter app","unit conversion","unit conversion app"]
 },
 "unit conv": {
-"t": 1795783237091,
+"t": 1796927889044,
 "s": ["unit converter","unit converter app free","unit converter app","unit conversion","unit conversion app"]
 },
 "unit conver": {
-"t": 1795783237488,
+"t": 1796927880002,
 "s": ["unit converter","unit converter app free","unit converter app","unit conversion","unit conversion app"]
 },
 "unit convert": {
@@ -35386,6 +34718,18 @@
 "unit converter c": {
 "t": 1796741153812,
 "s": ["unit converter calculator","unit converter calculator offline","unit converter calculator app","unit converter construction","area unit converter calculator"]
+},
+"unit converter o": {
+"t": 1796927880827,
+"s": ["unit converter offline","unit converter app offline","unit converter calculator offline","unit of measure converter"]
+},
+"unit converter of": {
+"t": 1796927880430,
+"s": ["unit converter offline","unit converter app offline","unit converter calculator offline"]
+},
+"unit converter offline": {
+"t": 1796927879604,
+"s": ["unit converter offline","unit converter app offline","unit converter app free offline","unit converter calculator offline"]
 },
 "units": {
 "t": 1794829133353,
@@ -35943,6 +35287,34 @@
 "t": 1796559057763,
 "s": ["video editor","video editor free","video editor with photo and music and text","video editing apps free","video editor free app android"]
 },
+"video edit": {
+"t": 1796927908477,
+"s": ["video editor","video editor free","video editor with photo and music and text","video editing apps free","video editor free app android"]
+},
+"video edito": {
+"t": 1796927896989,
+"s": ["video editor","video editor free","video editor with photo and music and text","video editor free app android","video editor with music"]
+},
+"video editor": {
+"t": 1796927897791,
+"s": ["video editor","video editor free","video editor with photo and music and text","video editor free app android","video editor with music"]
+},
+"video editor ": {
+"t": 1796927898594,
+"s": ["video editor free","video editor with photo and music and text","video editor app","video editor free app android","video editor no watermark"]
+},
+"video editor a": {
+"t": 1796927898195,
+"s": ["video editor app","video editor ai","video editor app free","video editor ai free","video editor add music"]
+},
+"video editor ai": {
+"t": 1796927897393,
+"s": ["video editor ai","video editor ai free","video editor ai app","video editor ai app free","video editor ai video editor"]
+},
+"video editor f": {
+"t": 1796927917599,
+"s": ["video editor free","video editor free app android","video editor for youtube","video editor free app","video editor for free"]
+},
 "video editor fr": {
 "t": 1796559057368,
 "s": ["video editor free","video editor free app android","video editor free ai app","video editor free app","video editor free offline app"]
@@ -35950,6 +35322,10 @@
 "video editor free app android": {
 "t": 1796559056962,
 "s": ["video editor free app android","video editor free app android offline","video editor free app android 2026","video editor free app android without watermark","video editor free app android ai"]
+},
+"video editor m": {
+"t": 1796927934772,
+"s": ["video editor maker","video editor music","video editor microsoft","video editor maker inshot","video editor mivi"]
 },
 "video g": {
 "t": 1795783505143,
@@ -36283,14 +35659,6 @@
 "t": 1795697414787,
 "s": ["wallpapers","wallpapers free","wallpapers for android","wallpapers for girls","wallpapers and backgrounds"]
 },
-"wallpapers h": {
-"t": 1794483174777,
-"s": ["wallpapers hd","wallpapers halloween","wallpapers hello kitty","wallpapers hd backgrounds 4k","wallpapers hd 4k"]
-},
-"war": {
-"t": 1794483271184,
-"s": ["warhammer 40k","warframe","war thunder","war","war games"]
-},
 "war ": {
 "t": 1794741005804,
 "s": ["war thunder","war games","war robots","war strategy games","war dogs"]
@@ -36306,14 +35674,6 @@
 "ward": {
 "t": 1794741164977,
 "s": ["war dogs","warden","warden offenders","wardrobe app","ward bullet"]
-},
-"warp": {
-"t": 1794483271599,
-"s": ["warp","warplanes","warpath","warpinator","warpi vpn"]
-},
-"warp ": {
-"t": 1794483270779,
-"s": ["warp vpn","warp scan","warp driver app","warp cloudflare","warp vpn 1111"]
 },
 "wat": {
 "t": 1796836022009,
@@ -36463,10 +35823,6 @@
 "t": 1796559184691,
 "s": ["weight loss","weight watchers","weight tracker","weigh my truck","weigel s app"]
 },
-"weigh": {
-"t": 1794483203392,
-"s": ["weight loss","weight watchers","weight tracker","weigh my truck","weight loss apps free"]
-},
 "weight": {
 "t": 1796559185083,
 "s": ["weight loss","weight watchers","weight tracker","weight loss apps free","weight loss tracker"]
@@ -36512,7 +35868,7 @@
 "s": ["weight tracker app free","free weight loss tracker app"]
 },
 "wh": {
-"t": 1795697460241,
+"t": 1796927639293,
 "s": ["whatsapp","whatnot","whatsapp business","whataburger","whipp"]
 },
 "whatsa": {
@@ -36567,22 +35923,6 @@
 "t": 1796559250852,
 "s": ["whipp","white castle app","whisper","white noise","whiteout survival"]
 },
-"whispe": {
-"t": 1794482816726,
-"s": ["whisper","wispr","whisper stories","whisper secrets","whisperborne"]
-},
-"whisper ": {
-"t": 1794482817557,
-"s": ["wispr flow","whisper stories","whisper secrets","whisper social","whisper gf"]
-},
-"whisper f": {
-"t": 1794482817138,
-"s": ["wispr flow","whisper from the star","whisper flow app","whisper flow ai","whisper fm"]
-},
-"whisper flow": {
-"t": 1794482816311,
-"s": ["wispr flow","whisper flow ai","whisper flow app","whisper flow for android","wispr flow ai voice dictation"]
-},
 "whit": {
 "t": 1796559251643,
 "s": ["white castle app","whiteout survival","white noise","whiteboard","white noise for sleep"]
@@ -36630,18 +35970,6 @@
 "wi": {
 "t": 1796651493817,
 "s": ["wingstop","wizz","wise","widget","wic app"]
-},
-"widg": {
-"t": 1794483055896,
-"s": ["widget","widgetable","widgetsmith","widgetclub","widgetopia"]
-},
-"widget": {
-"t": 1794483056302,
-"s": ["widget","widgetable","widgetsmith","widgetclub","widgetopia"]
-},
-"widgets": {
-"t": 1794483055493,
-"s": ["widgets","widgetsmith","widgets for android free","widgets for android","widgets app"]
 },
 "wif": {
 "t": 1796559268383,
@@ -36738,10 +36066,6 @@
 "wo": {
 "t": 1796651422666,
 "s": ["workday","word","wordle","workforce app","word search"]
-},
-"wonders": {
-"t": 1794483069383,
-"s": ["wondershare filmora","wondershare","wondersnap","wonderschool","wondershare mobiletrans"]
 },
 "woo": {
 "t": 1794652894261,
@@ -37263,25 +36587,9 @@
 "t": 1794829057783,
 "s": ["word puzzle","word puzzle games","word puzzle games for adults","word puzzles games free","word puzzles games free for adults"]
 },
-"word puz": {
-"t": 1794482820854,
-"s": ["word puzzle","word puzzle games","word puzzle games for adults","word puzzles games free","word puzzles games free for adults"]
-},
 "word puzzle ": {
 "t": 1795867147193,
 "s": ["word puzzle games","word puzzle games for adults","word puzzle offline games","word puzzle games for adults free","word puzzle for kids"]
-},
-"word puzzle g": {
-"t": 1794482822084,
-"s": ["word puzzle games","word puzzle games for adults","word puzzle games offline","word puzzle game cash reward","word puzzle game 2026"]
-},
-"word puzzle ga": {
-"t": 1794482821670,
-"s": ["word puzzle games","word puzzle games for adults","word puzzle games offline","word puzzle game cash reward","word puzzle game 2026"]
-},
-"word puzzle game": {
-"t": 1794482820444,
-"s": ["word puzzle games","word puzzle games for adults","word puzzle games offline","word puzzle game cash reward","word puzzle game 2026"]
 },
 "word puzzle games ": {
 "t": 1795867147755,
@@ -37383,6 +36691,10 @@
 "t": 1796740683561,
 "s": ["word solitaire","word solitaire games","word solitaire associations","word solitaire now","word solitaire go"]
 },
+"word w": {
+"t": 1796927647812,
+"s": ["word with friends","word wars","word with friends 2","word web","word wars word game free"]
+},
 "word y": {
 "t": 1795867174125,
 "s": ["word yatzy","word yahtzee","word yoga","word yatzy fast cash","word yahtzee free"]
@@ -37406,14 +36718,6 @@
 "word yat": {
 "t": 1795867173131,
 "s": ["word yatzy","word yatzy fast cash","word yahtzee","word yatzy games","word yahtzee free"]
-},
-"words ": {
-"t": 1794482847253,
-"s": ["words with friends","words with friends 2","words of wonder","words game","words everywhere pro"]
-},
-"words o": {
-"t": 1794482846428,
-"s": ["words of wonder","words of wonder free game","words of wonders search","words of wonders crossword","words of wonder guru"]
 },
 "work": {
 "t": 1796651573170,
@@ -38576,8 +37880,8 @@
 "s": ["zombies","zombies run","zombies games","zombies vs plants","zombies versus plants"]
 },
 "zoo": {
-"t": 1795867535860,
-"s": ["zoom","zoox app","zoom earth app","zooba","woodoku"]
+"t": 1796927654664,
+"s": ["zoom","zooba","zoom earth app","woodoku","zoo"]
 },
 "zoo ": {
 "t": 1795867533409,
@@ -38606,6 +37910,14 @@
 "zoo parking games": {
 "t": 1796740898967,
 "s": []
+},
+"zoox": {
+"t": 1796927655526,
+"s": ["zoox robotaxi","zoox las vegas","zoox san francisco","zoox tools","zoox app las vegas"]
+},
+"zoox app": {
+"t": 1796927655098,
+"s": ["zoox app","zoox app money","zoox app money in botswana","zoox app download","zoox app las vegas"]
 },
 "zupee m": {
 "t": 1796047368851,
