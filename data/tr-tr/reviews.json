@@ -36,7 +36,7 @@
 "content": 0
 },
 "absworkout.bellyfatworkout.waistworkout.abdominalworkout": {
-"t": 1794829674453,
+"t": 1797432307466,
 "n": 100,
 "neg": 0.08,
 "any": 0.03,
@@ -157,9 +157,9 @@
 "content": 0
 },
 "air.com.FDGEntertainment.Lonewolf.gp": {
-"t": 1794829673964,
+"t": 1797432306791,
 "n": 100,
-"neg": 0.06,
+"neg": 0.08,
 "any": 0.01,
 "ads": 0,
 "pay": 0.01,
@@ -373,7 +373,7 @@
 "content": 0
 },
 "air.nn.mobile.app.main": {
-"t": 1794483426008,
+"t": 1797432298842,
 "n": 100,
 "neg": 0.63,
 "any": 0.06,
@@ -481,12 +481,12 @@
 "content": 0
 },
 "app.meditasyon": {
-"t": 1794829680933,
+"t": 1797432316086,
 "n": 100,
 "neg": 0.44,
-"any": 0.23,
+"any": 0.22,
 "ads": 0.01,
-"pay": 0.22,
+"pay": 0.21,
 "content": 0.02
 },
 "app.monee": {
@@ -634,11 +634,11 @@
 "content": 0
 },
 "autoclicker.clicker.autoclickerapp.autoclickerforgames": {
-"t": 1794829676637,
+"t": 1797432268964,
 "n": 100,
-"neg": 0.06,
-"any": 0,
-"ads": 0,
+"neg": 0.08,
+"any": 0.02,
+"ads": 0.02,
 "pay": 0,
 "content": 0
 },
@@ -652,9 +652,9 @@
 "content": 0.02
 },
 "backgroundvideorecorder.backgroundcamera.hiddenrecord": {
-"t": 1794829650700,
-"n": 17,
-"neg": 0.12,
+"t": 1797432277389,
+"n": 18,
+"neg": 0.11,
 "any": 0,
 "ads": 0,
 "pay": 0,
@@ -953,12 +953,12 @@
 "content": 0
 },
 "co.appnation.geniechat": {
-"t": 1794829688768,
+"t": 1797432313875,
 "n": 100,
-"neg": 0.37,
-"any": 0.11,
+"neg": 0.42,
+"any": 0.12,
 "ads": 0.01,
-"pay": 0.1,
+"pay": 0.11,
 "content": 0
 },
 "co.beije.mobile": {
@@ -2166,7 +2166,7 @@
 "content": 0
 },
 "com.TechGameGroup.ProjetoGrau": {
-"t": 1794829690435,
+"t": 1797432270411,
 "n": 100,
 "neg": 0.27,
 "any": 0.04,
@@ -2773,9 +2773,9 @@
 "content": 0
 },
 "com.albiononline": {
-"t": 1794829686362,
+"t": 1797432320370,
 "n": 100,
-"neg": 0.35,
+"neg": 0.37,
 "any": 0.06,
 "ads": 0.01,
 "pay": 0.05,
@@ -2944,9 +2944,9 @@
 "content": 0.01
 },
 "com.amanotes.duetfriends": {
-"t": 1794829669512,
+"t": 1797432266951,
 "n": 100,
-"neg": 0.18,
+"neg": 0.19,
 "any": 0.1,
 "ads": 0.09,
 "pay": 0,
@@ -3151,13 +3151,13 @@
 "content": 0
 },
 "com.ansangha.drjb": {
-"t": 1794047579744,
+"t": 1797432286699,
 "n": 100,
-"neg": 0.17,
-"any": 0.05,
-"ads": 0.04,
+"neg": 0.16,
+"any": 0.03,
+"ads": 0.03,
 "pay": 0,
-"content": 0.01
+"content": 0
 },
 "com.ansangha.drparking4": {
 "t": 1795260485833,
@@ -3305,6 +3305,15 @@
 "any": 0.03,
 "ads": 0.01,
 "pay": 0.02,
+"content": 0
+},
+"com.arliadem.driverapp": {
+"t": 1797432280350,
+"n": 63,
+"neg": 0.03,
+"any": 0,
+"ads": 0,
+"pay": 0,
 "content": 0
 },
 "com.arrowstar.FunnyFoodsLite": {
@@ -3596,7 +3605,7 @@
 "content": 0
 },
 "com.babycenter.pregnancytracker": {
-"t": 1794829655954,
+"t": 1797432290139,
 "n": 100,
 "neg": 0.12,
 "any": 0,
@@ -4117,8 +4126,8 @@
 "content": 0.03
 },
 "com.block.puzzle.jewel.games.blast.free": {
-"t": 1794829649782,
-"n": 85,
+"t": 1797432274852,
+"n": 86,
 "neg": 0.05,
 "any": 0.02,
 "ads": 0.01,
@@ -4835,6 +4844,15 @@
 "pay": 0.07,
 "content": 0.01
 },
+"com.chekku.qr": {
+"t": 1797432277927,
+"n": 2,
+"neg": 0.5,
+"any": 0,
+"ads": 0,
+"pay": 0,
+"content": 0
+},
 "com.chess": {
 "t": 1795260474745,
 "n": 100,
@@ -4971,9 +4989,9 @@
 "content": 0
 },
 "com.cocoplay.richgirl": {
-"t": 1794829654187,
+"t": 1797432288955,
 "n": 100,
-"neg": 0.26,
+"neg": 0.25,
 "any": 0.05,
 "ads": 0.02,
 "pay": 0.03,
@@ -5146,13 +5164,13 @@
 "content": 0
 },
 "com.connected2.ozzy.c2m": {
-"t": 1794829677118,
+"t": 1797432309219,
 "n": 100,
-"neg": 0.68,
-"any": 0.08,
-"ads": 0.02,
-"pay": 0.06,
-"content": 0.01
+"neg": 0.72,
+"any": 0.14,
+"ads": 0.03,
+"pay": 0.1,
+"content": 0.02
 },
 "com.connectionstabilizerbooster": {
 "t": 1796836264859,
@@ -5477,6 +5495,15 @@
 "pay": 0,
 "content": 0.01
 },
+"com.dedi.game.pisti": {
+"t": 1797432278928,
+"n": 100,
+"neg": 0.27,
+"any": 0.04,
+"ads": 0.04,
+"pay": 0,
+"content": 0
+},
 "com.deepl.mobiletranslator": {
 "t": 1795528959682,
 "n": 100,
@@ -5585,7 +5612,7 @@
 "content": 0.01
 },
 "com.devgame.robocar.poli.city.game.amber.kids.free": {
-"t": 1794829679752,
+"t": 1797432314450,
 "n": 100,
 "neg": 0.26,
 "any": 0.08,
@@ -5729,7 +5756,7 @@
 "content": 0
 },
 "com.disney.emojimatch_goo": {
-"t": 1794829680414,
+"t": 1797432315557,
 "n": 100,
 "neg": 0.27,
 "any": 0.08,
@@ -5745,6 +5772,15 @@
 "ads": 0.24,
 "pay": 0.01,
 "content": 0.01
+},
+"com.dktlabs.anytranscribe": {
+"t": 1797432276346,
+"n": 10,
+"neg": 0.3,
+"any": 0.1,
+"ads": 0,
+"pay": 0.1,
+"content": 0
 },
 "com.dmall.mfandroid": {
 "t": 1797377878442,
@@ -5828,13 +5864,13 @@
 "content": 0.01
 },
 "com.dolap.android": {
-"t": 1794829657025,
+"t": 1797432291730,
 "n": 100,
-"neg": 0.65,
-"any": 0.08,
-"ads": 0.03,
-"pay": 0.04,
-"content": 0.01
+"neg": 0.54,
+"any": 0.04,
+"ads": 0.01,
+"pay": 0.01,
+"content": 0.02
 },
 "com.doldurmobile.tamsarj": {
 "t": 1797185297087,
@@ -5891,7 +5927,7 @@
 "content": 0
 },
 "com.dp.hidden.objects": {
-"t": 1794829658116,
+"t": 1797432264017,
 "n": 100,
 "neg": 0.39,
 "any": 0.25,
@@ -6255,11 +6291,11 @@
 "content": 0.01
 },
 "com.easybrain.crossword.puzzles": {
-"t": 1794829672273,
-"n": 86,
+"t": 1797432305006,
+"n": 87,
 "neg": 0.44,
 "any": 0.13,
-"ads": 0.12,
+"ads": 0.11,
 "pay": 0,
 "content": 0.01
 },
@@ -6597,9 +6633,9 @@
 "content": 0
 },
 "com.ercu.kelimebul": {
-"t": 1793963496228,
+"t": 1797432275409,
 "n": 100,
-"neg": 0.64,
+"neg": 0.66,
 "any": 0.03,
 "ads": 0.02,
 "pay": 0,
@@ -6925,13 +6961,13 @@
 "content": 0
 },
 "com.fatmerge.global": {
-"t": 1794829666847,
+"t": 1797432265662,
 "n": 100,
-"neg": 0.54,
-"any": 0.31,
-"ads": 0.25,
-"pay": 0.07,
-"content": 0.02
+"neg": 0.61,
+"any": 0.38,
+"ads": 0.33,
+"pay": 0.06,
+"content": 0.01
 },
 "com.fatsecret.android": {
 "t": 1795439523103,
@@ -7024,12 +7060,12 @@
 "content": 0
 },
 "com.finansbank.mobile.cepsube": {
-"t": 1794829670000,
+"t": 1797432301554,
 "n": 100,
-"neg": 0.33,
-"any": 0.01,
+"neg": 0.4,
+"any": 0,
 "ads": 0,
-"pay": 0.01,
+"pay": 0,
 "content": 0
 },
 "com.finazzi.distquake": {
@@ -7109,12 +7145,12 @@
 "content": 0
 },
 "com.firsttouchgames.mpx": {
-"t": 1794829685351,
+"t": 1797432269478,
 "n": 100,
-"neg": 0.34,
-"any": 0.06,
+"neg": 0.29,
+"any": 0.05,
 "ads": 0.04,
-"pay": 0.02,
+"pay": 0.01,
 "content": 0
 },
 "com.firsttouchgames.smp": {
@@ -7163,13 +7199,13 @@
 "content": 0
 },
 "com.flatgames.football.referee.simulator": {
-"t": 1794829662608,
+"t": 1797432294989,
 "n": 100,
-"neg": 0.58,
-"any": 0.5,
-"ads": 0.34,
-"pay": 0.19,
-"content": 0.02
+"neg": 0.46,
+"any": 0.42,
+"ads": 0.35,
+"pay": 0.09,
+"content": 0
 },
 "com.flight.simulator_racinggames2019": {
 "t": 1796651687260,
@@ -7208,13 +7244,13 @@
 "content": 0.01
 },
 "com.flow.mobile": {
-"t": 1794829667990,
+"t": 1797432296662,
 "n": 100,
-"neg": 0.29,
-"any": 0.1,
-"ads": 0.06,
-"pay": 0.05,
-"content": 0
+"neg": 0.7,
+"any": 0.09,
+"ads": 0.05,
+"pay": 0.03,
+"content": 0.02
 },
 "com.fluffyfairygames.idleminertycoon": {
 "t": 1796359388062,
@@ -7226,11 +7262,11 @@
 "content": 0
 },
 "com.flyingwhalegames.carout": {
-"t": 1794829672966,
-"n": 86,
-"neg": 0.3,
-"any": 0.2,
-"ads": 0.2,
+"t": 1797432267744,
+"n": 85,
+"neg": 0.29,
+"any": 0.19,
+"ads": 0.19,
 "pay": 0,
 "content": 0.01
 },
@@ -7788,11 +7824,11 @@
 "content": 0
 },
 "com.gamepark.clothing.store.outlet.simulator.game": {
-"t": 1794829676102,
+"t": 1797432305652,
 "n": 100,
-"neg": 0.37,
-"any": 0.25,
-"ads": 0.25,
+"neg": 0.4,
+"any": 0.27,
+"ads": 0.27,
 "pay": 0,
 "content": 0
 },
@@ -8283,9 +8319,9 @@
 "content": 0.01
 },
 "com.gogo.Fashion.Braid.Hairstyles.Salon": {
-"t": 1794829670498,
+"t": 1797432300216,
 "n": 100,
-"neg": 0.57,
+"neg": 0.56,
 "any": 0.07,
 "ads": 0.03,
 "pay": 0,
@@ -8391,12 +8427,12 @@
 "content": 0
 },
 "com.google.android.apps.books": {
-"t": 1794829651749,
+"t": 1797432282058,
 "n": 100,
-"neg": 0.15,
-"any": 0.03,
+"neg": 0.23,
+"any": 0.06,
 "ads": 0,
-"pay": 0.03,
+"pay": 0.06,
 "content": 0
 },
 "com.google.android.apps.chromecast.app": {
@@ -8724,11 +8760,11 @@
 "content": 0
 },
 "com.gp.pilot.simulator.airplanegames": {
-"t": 1794829653556,
+"t": 1797432288399,
 "n": 100,
-"neg": 0.23,
-"any": 0.16,
-"ads": 0.16,
+"neg": 0.18,
+"any": 0.11,
+"ads": 0.11,
 "pay": 0,
 "content": 0.01
 },
@@ -8943,6 +8979,15 @@
 "t": 1794483462381,
 "n": 4,
 "neg": 0.25,
+"any": 0,
+"ads": 0,
+"pay": 0,
+"content": 0
+},
+"com.happygogame.makeUpCollection3": {
+"t": 1797432271872,
+"n": 22,
+"neg": 0.27,
 "any": 0,
 "ads": 0,
 "pay": 0,
@@ -9523,6 +9568,15 @@
 "pay": 0,
 "content": 0
 },
+"com.idea.backup.smscontacts": {
+"t": 1797432295966,
+"n": 100,
+"neg": 0.36,
+"any": 0.07,
+"ads": 0.04,
+"pay": 0.05,
+"content": 0
+},
 "com.idle.drift": {
 "t": 1796927965608,
 "n": 78,
@@ -9605,12 +9659,12 @@
 "content": 0
 },
 "com.ilovepdf.www": {
-"t": 1794829683056,
+"t": 1797432318476,
 "n": 100,
-"neg": 0.27,
-"any": 0.05,
+"neg": 0.28,
+"any": 0.06,
 "ads": 0.01,
-"pay": 0.04,
+"pay": 0.05,
 "content": 0
 },
 "com.iltelis.kbbtrafik": {
@@ -9762,12 +9816,12 @@
 "n": 0
 },
 "com.inditex.ecommerce.bershka": {
-"t": 1794829664167,
+"t": 1797432297270,
 "n": 100,
-"neg": 0.49,
-"any": 0.08,
+"neg": 0.51,
+"any": 0.06,
 "ads": 0.01,
-"pay": 0.07,
+"pay": 0.05,
 "content": 0
 },
 "com.indymobileapp.document.scanner": {
@@ -9849,6 +9903,15 @@
 "any": 0.03,
 "ads": 0.03,
 "pay": 0,
+"content": 0
+},
+"com.instabridge.android": {
+"t": 1797432285903,
+"n": 100,
+"neg": 0.48,
+"any": 0.05,
+"ads": 0.04,
+"pay": 0.01,
 "content": 0
 },
 "com.instagram.android": {
@@ -10309,9 +10372,9 @@
 "content": 0
 },
 "com.keplerians.horrorbrawl": {
-"t": 1794829690950,
+"t": 1797432261805,
 "n": 100,
-"neg": 0.28,
+"neg": 0.29,
 "any": 0.03,
 "ads": 0.03,
 "pay": 0,
@@ -10767,9 +10830,9 @@
 "content": 0
 },
 "com.lajeuneandassociatesllc.barberchopdev": {
-"t": 1794829679239,
+"t": 1797432311874,
 "n": 100,
-"neg": 0.29,
+"neg": 0.28,
 "any": 0.04,
 "ads": 0.02,
 "pay": 0,
@@ -10836,6 +10899,15 @@
 "any": 0.03,
 "ads": 0.02,
 "pay": 0.01,
+"content": 0
+},
+"com.lazyboydevelopments.usafootballsuperstar2": {
+"t": 1797432278410,
+"n": 3,
+"neg": 0.33,
+"any": 0,
+"ads": 0,
+"pay": 0,
 "content": 0
 },
 "com.lbrc.PeriodCalendar": {
@@ -11023,9 +11095,9 @@
 "content": 0
 },
 "com.longpath.trd": {
-"t": 1794829682030,
+"t": 1797432260191,
 "n": 100,
-"neg": 0.21,
+"neg": 0.22,
 "any": 0.02,
 "ads": 0.02,
 "pay": 0,
@@ -11158,7 +11230,7 @@
 "content": 0
 },
 "com.lydia.wordsgame.word.talent": {
-"t": 1794829682493,
+"t": 1797432316687,
 "n": 2,
 "neg": 1,
 "any": 0.5,
@@ -11311,7 +11383,7 @@
 "content": 0.01
 },
 "com.mamara.bakery": {
-"t": 1794829653020,
+"t": 1797432287668,
 "n": 100,
 "neg": 0.19,
 "any": 0.02,
@@ -11638,6 +11710,15 @@
 "pay": 0,
 "content": 0
 },
+"com.mehmetemin.fifakuraa": {
+"t": 1797432281417,
+"n": 6,
+"neg": 0,
+"any": 0,
+"ads": 0,
+"pay": 0,
+"content": 0
+},
 "com.melesta.coffeeshop": {
 "t": 1795612614843,
 "n": 100,
@@ -11675,7 +11756,7 @@
 "content": 0.02
 },
 "com.mergemaster.dinosaurs": {
-"t": 1794829675583,
+"t": 1797432308645,
 "n": 100,
 "neg": 0.32,
 "any": 0.12,
@@ -11929,6 +12010,15 @@
 "t": 1796559345683,
 "n": 2,
 "neg": 0.5,
+"any": 0,
+"ads": 0,
+"pay": 0,
+"content": 0
+},
+"com.minhthua.spinfootballteam": {
+"t": 1797432279849,
+"n": 1,
+"neg": 0,
 "any": 0,
 "ads": 0,
 "pay": 0,
@@ -12196,12 +12286,12 @@
 "content": 0
 },
 "com.mobillium.papara": {
-"t": 1794829685847,
+"t": 1797432319732,
 "n": 100,
-"neg": 0.19,
-"any": 0.01,
+"neg": 0.36,
+"any": 0.02,
 "ads": 0,
-"pay": 0.01,
+"pay": 0.02,
 "content": 0
 },
 "com.mobilsozluk": {
@@ -12265,6 +12355,15 @@
 "any": 0.02,
 "ads": 0.01,
 "pay": 0.01,
+"content": 0
+},
+"com.mobiroller.mobi2406214031592": {
+"t": 1797432280832,
+"n": 47,
+"neg": 0.34,
+"any": 0.11,
+"ads": 0,
+"pay": 0.11,
 "content": 0
 },
 "com.modifiyelitofas.slxdriftpro": {
@@ -12389,11 +12488,11 @@
 "content": 0
 },
 "com.mp.care.relaxing.asmr.makeover.games": {
-"t": 1794829658673,
+"t": 1797432291142,
 "n": 100,
-"neg": 0.38,
-"any": 0.18,
-"ads": 0.17,
+"neg": 0.3,
+"any": 0.15,
+"ads": 0.14,
 "pay": 0.01,
 "content": 0.02
 },
@@ -12569,7 +12668,7 @@
 "content": 0
 },
 "com.nailsalon.acrylic.polish.designs.nails.art.game.forgirls": {
-"t": 1794829678221,
+"t": 1797432311308,
 "n": 100,
 "neg": 0.38,
 "any": 0.04,
@@ -12705,6 +12804,15 @@
 "any": 0.02,
 "ads": 0.02,
 "pay": 0,
+"content": 0
+},
+"com.netease.racerna": {
+"t": 1797432274280,
+"n": 100,
+"neg": 0.31,
+"any": 0.03,
+"ads": 0.02,
+"pay": 0.02,
 "content": 0
 },
 "com.netflix.NGP.FarmingSimulator23": {
@@ -13050,9 +13158,9 @@
 "content": 0.01
 },
 "com.nordcurrent.fashion": {
-"t": 1794829689820,
+"t": 1797432323349,
 "n": 100,
-"neg": 0.54,
+"neg": 0.55,
 "any": 0.11,
 "ads": 0.05,
 "pay": 0.04,
@@ -13702,9 +13810,9 @@
 "content": 0
 },
 "com.ovoStudios.egeaDriftParkingSimulator": {
-"t": 1794483430613,
+"t": 1797432276826,
 "n": 100,
-"neg": 0.14,
+"neg": 0.13,
 "any": 0.01,
 "ads": 0.01,
 "pay": 0,
@@ -13864,13 +13972,13 @@
 "content": 0.01
 },
 "com.pepsico.kazandirio": {
-"t": 1794829687330,
+"t": 1797432321559,
 "n": 100,
-"neg": 0.48,
-"any": 0.04,
-"ads": 0.03,
-"pay": 0.01,
-"content": 0
+"neg": 0.55,
+"any": 0.03,
+"ads": 0.02,
+"pay": 0,
+"content": 0.01
 },
 "com.pg.indian.bridal.wedding.dressup.games": {
 "t": 1794310280247,
@@ -14003,7 +14111,7 @@
 "content": 0
 },
 "com.pickle.HelicopterFlyingRescueSimulator": {
-"t": 1794829667452,
+"t": 1797432266455,
 "n": 100,
 "neg": 0.26,
 "any": 0,
@@ -14776,13 +14884,13 @@
 "content": 0
 },
 "com.readygo.dark.gp": {
-"t": 1794829659200,
+"t": 1797432293835,
 "n": 100,
-"neg": 0.44,
-"any": 0.11,
-"ads": 0.08,
-"pay": 0.04,
-"content": 0.01
+"neg": 0.43,
+"any": 0.1,
+"ads": 0.05,
+"pay": 0.05,
+"content": 0.02
 },
 "com.realbyteapps.moneymanagerfree": {
 "t": 1795528954450,
@@ -14821,13 +14929,13 @@
 "content": 0.02
 },
 "com.redvel.soccer.star.football.legends.games.clash.multiplayer.online": {
-"t": 1794829657535,
+"t": 1797432258910,
 "n": 100,
 "neg": 0.34,
-"any": 0.12,
+"any": 0.13,
 "ads": 0.12,
 "pay": 0.02,
-"content": 0
+"content": 0.01
 },
 "com.reeder.calculator": {
 "t": 1795867708626,
@@ -16120,7 +16228,7 @@
 "content": 0
 },
 "com.smartwho.SmartAllCurrencyConverter": {
-"t": 1794829649273,
+"t": 1797432262811,
 "n": 82,
 "neg": 0.1,
 "any": 0,
@@ -16402,12 +16510,12 @@
 "content": 0
 },
 "com.sparklingsociety.cityisland5": {
-"t": 1794829677692,
+"t": 1797432310619,
 "n": 100,
-"neg": 0.17,
-"any": 0.06,
+"neg": 0.16,
+"any": 0.05,
 "ads": 0.04,
-"pay": 0.02,
+"pay": 0.01,
 "content": 0
 },
 "com.sparklingsociety.zoolifeanimalparkgame": {
@@ -16474,7 +16582,7 @@
 "content": 0
 },
 "com.spgame.app.driftpark": {
-"t": 1794829686860,
+"t": 1797432320986,
 "n": 100,
 "neg": 0.56,
 "any": 0.27,
@@ -16964,7 +17072,7 @@
 "content": 0
 },
 "com.t11.skyviewfree": {
-"t": 1794829673482,
+"t": 1797432306194,
 "n": 100,
 "neg": 0.21,
 "any": 0.02,
@@ -17144,6 +17252,15 @@
 "neg": 0.5,
 "any": 0.5,
 "ads": 0.5,
+"pay": 0,
+"content": 0
+},
+"com.techtool.wifiqrcodepasswordscanner": {
+"t": 1797432292733,
+"n": 29,
+"neg": 0.34,
+"any": 0,
+"ads": 0,
 "pay": 0,
 "content": 0
 },
@@ -17984,11 +18101,11 @@
 "content": 0.01
 },
 "com.turkcell.ott": {
-"t": 1794829665751,
+"t": 1797432297944,
 "n": 100,
-"neg": 0.63,
-"any": 0.06,
-"ads": 0.02,
+"neg": 0.59,
+"any": 0.04,
+"ads": 0,
 "pay": 0.04,
 "content": 0
 },
@@ -18752,13 +18869,13 @@
 "content": 0
 },
 "com.wb.goog.injustice.brawler2017": {
-"t": 1794829660516,
+"t": 1797432259483,
 "n": 100,
 "neg": 0.41,
 "any": 0.04,
 "ads": 0.01,
 "pay": 0,
-"content": 0.04
+"content": 0.03
 },
 "com.wb.goog.mkx": {
 "t": 1795347871801,
@@ -18779,9 +18896,9 @@
 "content": 0
 },
 "com.weather.nold.forecast": {
-"t": 1794829692024,
+"t": 1797432261111,
 "n": 100,
-"neg": 0.09,
+"neg": 0.11,
 "any": 0.01,
 "ads": 0.01,
 "pay": 0,
@@ -19214,11 +19331,20 @@
 "content": 0
 },
 "com.yadavapp.analogclocklivewallpaper": {
-"t": 1794829648723,
+"t": 1797432273460,
 "n": 100,
 "neg": 0.22,
 "any": 0.04,
 "ads": 0.04,
+"pay": 0,
+"content": 0
+},
+"com.yadavapp.clocklivewallpaper": {
+"t": 1797432271351,
+"n": 100,
+"neg": 0.16,
+"any": 0.02,
+"ads": 0.02,
 "pay": 0,
 "content": 0
 },
@@ -19266,6 +19392,10 @@
 "ads": 0.06,
 "pay": 0.03,
 "content": 0
+},
+"com.yateland.racingkids": {
+"t": 1797432275820,
+"n": 0
 },
 "com.yazio.android": {
 "t": 1795439518739,
@@ -19582,9 +19712,9 @@
 "content": 0
 },
 "com.zinfox.kpss": {
-"t": 1793440611715,
+"t": 1797432279424,
 "n": 100,
-"neg": 0.16,
+"neg": 0.18,
 "any": 0.09,
 "ads": 0,
 "pay": 0.08,
@@ -19744,9 +19874,9 @@
 "content": 0
 },
 "com.zynga.pottermatch": {
-"t": 1794829675042,
+"t": 1797432308016,
 "n": 100,
-"neg": 0.22,
+"neg": 0.23,
 "any": 0.09,
 "ads": 0.07,
 "pay": 0.03,
@@ -20544,20 +20674,20 @@
 "content": 0
 },
 "in.krosbits.musicolet": {
-"t": 1794829684773,
+"t": 1797432319286,
 "n": 100,
-"neg": 0.1,
+"neg": 0.12,
 "any": 0,
 "ads": 0,
 "pay": 0,
 "content": 0
 },
 "in.playsimple.tripcross": {
-"t": 1794829666261,
+"t": 1797432299539,
 "n": 100,
-"neg": 0.35,
-"any": 0.25,
-"ads": 0.24,
+"neg": 0.36,
+"any": 0.26,
+"ads": 0.25,
 "pay": 0,
 "content": 0.04
 },
@@ -20697,13 +20827,13 @@
 "content": 0.06
 },
 "io.supercent.ageofdinosaurs": {
-"t": 1794829683745,
+"t": 1797432258093,
 "n": 100,
-"neg": 0.41,
+"neg": 0.4,
 "any": 0.23,
-"ads": 0.21,
+"ads": 0.2,
 "pay": 0,
-"content": 0.02
+"content": 0.03
 },
 "io.supercent.burgersimulator": {
 "t": 1794917446608,
@@ -20967,9 +21097,9 @@
 "content": 0
 },
 "life.channel.accurate.local.weather.forecast": {
-"t": 1794829663143,
+"t": 1797432294423,
 "n": 100,
-"neg": 0.06,
+"neg": 0.05,
 "any": 0.01,
 "ads": 0.01,
 "pay": 0,
@@ -22265,9 +22395,9 @@
 "content": 0
 },
 "ringtone.maker.mp3.audio": {
-"t": 1794829648197,
+"t": 1797432272604,
 "n": 100,
-"neg": 0.52,
+"neg": 0.53,
 "any": 0.25,
 "ads": 0.14,
 "pay": 0.12,
@@ -23097,11 +23227,11 @@
 "content": 0
 },
 "vng.sniper.shooting3d.zombie": {
-"t": 1794829665217,
+"t": 1797432264714,
 "n": 100,
-"neg": 0.24,
-"any": 0.13,
-"ads": 0.13,
+"neg": 0.25,
+"any": 0.14,
+"ads": 0.14,
 "pay": 0.02,
 "content": 0.01
 },
@@ -23142,9 +23272,9 @@
 "content": 0
 },
 "water.eject.speaker.cleaner": {
-"t": 1794829669014,
+"t": 1797432301111,
 "n": 100,
-"neg": 0.26,
+"neg": 0.27,
 "any": 0.12,
 "ads": 0.05,
 "pay": 0.09,
