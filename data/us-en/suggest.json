@@ -383,10 +383,6 @@
 "t": 1796835469437,
 "s": ["2 player games offline","2 player games offline games","2 player games online with friends car","2 player games online with friends shooting","2 player games offline stickman"]
 },
-"2 player games of": {
-"t": 1795783562102,
-"s": ["2 player games offline","2 player games offline fighting","2 player games offline car","2 player games offline clash","2 player games offline games"]
-},
 "2 player games off": {
 "t": 1797100118575,
 "s": ["2 player games offline","2 player games offline games","2 player games offline car","2 player games offline horror","2 player games offline 1234"]
@@ -394,10 +390,6 @@
 "2 player games offlin": {
 "t": 1797100118173,
 "s": ["2 player games offline","2 player games offline fighting","2 player games offline clash","2 player games offline games","2 player games offline car"]
-},
-"2 player games offline": {
-"t": 1795783561709,
-"s": ["2 player games offline","2 player games offline fighting","2 player games offline car","2 player games offline clash","2 player games offline games"]
 },
 "2 player games offline games": {
 "t": 1797100117762,
@@ -3555,10 +3547,6 @@
 "t": 1796741021042,
 "s": ["block blast","block craft","block blast lite","block out","block games"]
 },
-"block": {
-"t": 1795783603265,
-"s": ["block blast","block craft","block games","block crazy","blocks"]
-},
 "block ": {
 "t": 1796741021471,
 "s": ["block blast","block craft","block blast lite","block out","block world"]
@@ -3574,10 +3562,6 @@
 "block pu": {
 "t": 1796740680742,
 "s": ["block puzzle games","block puncher","block puzzle classic","block puzzle games offline","block punch"]
-},
-"block puz": {
-"t": 1795783594215,
-"s": ["block puzzle games","block puzzle classic","block puzzle games offline","block puzzle jewel","block puzzle"]
 },
 "block puzz": {
 "t": 1796740679805,
@@ -3602,14 +3586,6 @@
 "block puzzle game": {
 "t": 1797431967089,
 "s": ["block puzzle games","block puzzle games offline","block puzzle games 2025","block puzzle games no ads","block puzzle games 2026"]
-},
-"block puzzle games offline": {
-"t": 1795783593012,
-"s": ["block puzzle games offline","block puzzle games offline low mb","block puzzle games offline free","block puzzle games offline 2026","block puzzle games offline 2024"]
-},
-"block puzzle jewel": {
-"t": 1795783602860,
-"s": ["block puzzle jewel","block puzzle jewel game","block puzzle jewel win cash","block puzzle jewel cash","block puzzle jewel win cash early access"]
 },
 "block puzzle l": {
 "t": 1797018802183,
@@ -3646,10 +3622,6 @@
 "blood d": {
 "t": 1796927765875,
 "s": ["blood donor app","blood donor","blood donor american red cross","blood donation app","blood detector"]
-},
-"blood p": {
-"t": 1795783609274,
-"s": ["blood pressure app","blood pressure monitor","blood pressure tracker","blood pressure","blood pressure app fingerprint"]
 },
 "blood pr": {
 "t": 1796651127135,
@@ -4404,20 +4376,20 @@
 "s": ["brave","brawl stars","brain games","brave frontier","brawlhalla"]
 },
 "brai": {
-"t": 1797377183056,
-"s": ["brain games","brain puzzle","brain puzzle tricky test","brain it on","brain fm"]
+"t": 1798280389085,
+"s": ["brain games","brain puzzle","brain puzzle tricky test","brain it on","brain puzzle 3"]
 },
 "brain": {
 "t": 1797277320847,
 "s": ["brain games","brain puzzle","brain puzzle tricky test","brain it on","brain fm"]
 },
 "brain ": {
-"t": 1797100187763,
-"s": ["brain games","brain puzzle","brain puzzle tricky test","brain it on","brain fm"]
+"t": 1798280389491,
+"s": ["brain games","brain puzzle","brain puzzle tricky test","brain it on","brain puzzle 3"]
 },
 "brain g": {
-"t": 1797100185100,
-"s": ["brain games","brain games for adults","brain games free","brain games free for adults","brain games for kids"]
+"t": 1798280388681,
+"s": ["brain games","brain games free","brain games for kids","brain games free for adults","brain games for adults offline"]
 },
 "brain ga": {
 "t": 1796047196922,
@@ -5115,22 +5087,6 @@
 "t": 1797587655636,
 "s": ["bus simulator ultimate","bus simulator indonesia","bus simulator games","bus simulator 3d","bus simulator india"]
 },
-"bus simulator c": {
-"t": 1795783628282,
-"s": ["bus simulator coach master","bus simulator city drive","bus simulator city ride","bus simulator coach","bus simulator coach master 2026"]
-},
-"bus simulator coa": {
-"t": 1795783627874,
-"s": ["bus simulator coach master","bus simulator coach","bus simulator coach game 2026","bus simulator coach 2026","bus simulator coach games 2026 early access"]
-},
-"bus simulator coach ": {
-"t": 1795783627457,
-"s": ["bus simulator coach master","bus simulator coach games 2026","bus simulator coach 2026","bus simulator coach games 2026 early access","bus simulator coach driving"]
-},
-"bus simulator coach master": {
-"t": 1795783626627,
-"s": ["bus simulator coach master","bus simulator coach master ios","bus simulator coach master last gear games","bus simulator coach master tanzania","bus simulator coach master offline game"]
-},
 "bus simulator g": {
 "t": 1797587647003,
 "s": ["bus simulator games","bus simulator games 3d","bus simulator games india","bus simulator games 2026","bus simulator games offline"]
@@ -5468,8 +5424,8 @@
 "s": ["car factory","car factory simulator","car factory tycoon","car factory games","car factory game offline"]
 },
 "car g": {
-"t": 1797276779791,
-"s": ["car games","car guru","car games simulator","car games offline","car games for kids"]
+"t": 1798280405519,
+"s": ["car games","carguru","car games simulator","car games for kids","car games car games"]
 },
 "car ga": {
 "t": 1797587673072,
@@ -5484,12 +5440,12 @@
 "s": ["car games","car games simulator","car games for kids","car games car games","car games 3d"]
 },
 "car games": {
-"t": 1797587673463,
+"t": 1798280412806,
 "s": ["car games","car games simulator","car games for kids","car games 3d","car games car games"]
 },
 "car games ": {
-"t": 1797587670589,
-"s": ["car games simulator","car games offline","car games for kids","car games 3d","car games car games"]
+"t": 1798280414034,
+"s": ["car games offline","car games simulator","car games for kids","car games car games","car games 3d"]
 },
 "car games 3d": {
 "t": 1796651146362,
@@ -5788,7 +5744,7 @@
 "s": ["car games new 2026","car games new 2026 offline","car games new 2026 india","car games new 2026 song","car games new 2026 online"]
 },
 "car games o": {
-"t": 1797587779309,
+"t": 1798280413628,
 "s": ["car games offline","car games online","car games open world","car games offline open world","car games offline off road"]
 },
 "car games of": {
@@ -5796,16 +5752,16 @@
 "s": ["car games offline","car games offline open world","car games offline off road","car games off road driving","car games offline parking"]
 },
 "car games off": {
-"t": 1797587780514,
-"s": ["car games offline","car games offline open world","car games offline off road","car games off road driving","car games offline parking"]
+"t": 1798280413210,
+"s": ["car games offline","car games offline 2026","car games offline open world","car games offline off road","car games off road driving"]
 },
 "car games offl": {
 "t": 1797587780115,
 "s": ["car games offline","car games offline 2026","car games offline open world","car games offline off road","car games offline parking"]
 },
 "car games offline": {
-"t": 1797587779710,
-"s": ["car games offline","car games offline 2026","car games offline open world","car games offline off road","car games offline parking"]
+"t": 1798280412393,
+"s": ["car games offline","car games offline 2026","car games offline 3d","car games offline 2027","car games offline open world"]
 },
 "car games offline 2026": {
 "t": 1797587778905,
@@ -6852,20 +6808,20 @@
 "s": ["cash app","cash advance","caseys rewards app","castle","casino games"]
 },
 "casu": {
-"t": 1797587382084,
-"s": ["casual games","casual","casualties unknown","casual dating apps free for adults","casual dieting"]
+"t": 1798280441266,
+"s": ["casual games","casual dating","casualties unknown","casual dating apps free for adults","casual dieting"]
 },
 "casua": {
 "t": 1797100204154,
 "s": ["casual games","casual","casualties unknown","casual dating apps free for adults","casual dieting"]
 },
 "casual": {
-"t": 1797587382488,
-"s": ["casual games","casual","casualties unknown","casual dating apps free for adults","casual dieting"]
+"t": 1798280441677,
+"s": ["casual games","casual dating","casualties unknown","casual dating apps free for adults","casual dating app"]
 },
 "casual ": {
-"t": 1797587357844,
-"s": ["casual games","casual dating","casual dating apps free for adults","casual dieting","casual azur games"]
+"t": 1798280426984,
+"s": ["casual games","casual dating","casual dating apps free for adults","casual music rhythm games","casual dating app"]
 },
 "casual az": {
 "t": 1797100192282,
@@ -6964,20 +6920,24 @@
 "s": ["casual dress up games offline"]
 },
 "casual g": {
-"t": 1797587381691,
-"s": ["casual games","casual games offline for boys","casual games offline for girls","casual game center","casual games offline"]
+"t": 1798280383111,
+"s": ["casual games","casual games offline for boys","casual games offline for girls","casual game center","casual games car"]
 },
 "casual ga": {
 "t": 1797672512231,
 "s": ["casual games","casual games offline for boys","casual games offline for girls","casual game center","casual games car"]
 },
 "casual game": {
-"t": 1797587380259,
+"t": 1798280427384,
 "s": ["casual games","casual games offline for boys","casual games offline for girls","casual game center","casual games car"]
 },
+"casual games": {
+"t": 1798280383930,
+"s": ["casual games","casual games offline for boys","casual games offline for girls","casual games car","casual games for fun"]
+},
 "casual games ": {
-"t": 1797587380657,
-"s": ["casual games for adults","casual games offline","casual games for girls","casual games no ads","casual games offline for boys"]
+"t": 1798280385586,
+"s": ["casual games for adults","casual games offline","casual games for girls","casual games no ads","casual games with simple controls"]
 },
 "casual games a": {
 "t": 1797759080243,
@@ -7020,8 +6980,28 @@
 "s": ["casual games earn money gcash","casual music games featuring electronic beats","casual azur games evolution","solitaire e casual games"]
 },
 "casual games f": {
-"t": 1797100367386,
+"t": 1798280385169,
 "s": ["casual games for adults","casual games for girls","casual games for fun","casual games free","casual games for kids"]
+},
+"casual games fo": {
+"t": 1798280384749,
+"s": ["casual games for adults","casual games for girls","casual games for fun","casual games for kids","offline casual games for free"]
+},
+"casual games for ": {
+"t": 1798280435466,
+"s": ["casual games for adults","casual games for girls","casual games for fun","casual games for kids","casual games offline for boys"]
+},
+"casual games for a": {
+"t": 1798280384329,
+"s": ["casual games for adults"]
+},
+"casual games for adults": {
+"t": 1798280383522,
+"s": ["casual games for adults"]
+},
+"casual games for girls": {
+"t": 1798280435047,
+"s": ["casual games for girls","casual games offline for girls"]
 },
 "casual games g": {
 "t": 1797672519089,
@@ -7398,10 +7378,6 @@
 "chess g": {
 "t": 1796047281554,
 "s": ["chess games","chess game offline","chess games online","chess games for kids","chess games free"]
-},
-"chess games": {
-"t": 1795783646666,
-"s": ["chess games","chess games offline","chess games for kids","chess games online","chess games 2 player"]
 },
 "chess go": {
 "t": 1796047292054,
@@ -7875,10 +7851,6 @@
 "t": 1796651178651,
 "s": ["clicker games","clicker games with upgrades","clicker games offline","clicker games asmr","clicker games diy"]
 },
-"clicker gam": {
-"t": 1795783399949,
-"s": ["clicker games","clicker games diy","clicker games with upgrades","clicker games idle","clicker games offline"]
-},
 "clicker game": {
 "t": 1797277345711,
 "s": ["clicker games","clicker games with upgrades","clicker games offline","clicker games asmr","clicker games diy"]
@@ -7993,10 +7965,6 @@
 },
 "clicker games with u": {
 "t": 1796651203879,
-"s": ["clicker games with upgrades","clicker games with upgrades and prestige"]
-},
-"clicker games with upgrades": {
-"t": 1795783399155,
 "s": ["clicker games with upgrades","clicker games with upgrades and prestige"]
 },
 "clicker games with upgrades and prestige": {
@@ -8519,21 +8487,9 @@
 "t": 1796835570697,
 "s": ["coloring book app","coloring book for kids","coloring book for adults","coloring book games","coloring book maker free"]
 },
-"coloring book a": {
-"t": 1795783664937,
-"s": ["coloring book app","coloring book apps for kids","coloring book adult","coloring book app free","coloring book apps for adults free"]
-},
-"coloring book ap": {
-"t": 1795783664536,
-"s": ["coloring book app","coloring book apps for kids","coloring book app anime","coloring book apps whatsapp","coloring book app free"]
-},
 "coloring book app": {
 "t": 1796161055580,
 "s": ["coloring book app","coloring book apps for kids","coloring book app anime","coloring book apps whatsapp","coloring book app kids"]
-},
-"coloring book apps": {
-"t": 1795783663737,
-"s": ["coloring book app","coloring book apps for kids","coloring book app anime","coloring book apps whatsapp","coloring book app free"]
 },
 "coloring book apps ": {
 "t": 1796161049114,
@@ -8738,10 +8694,6 @@
 "cookin": {
 "t": 1796740902537,
 "s": ["cooking games","cookingo","cooking mama","cooking fever","cookingdom"]
-},
-"cooking": {
-"t": 1795783672141,
-"s": ["cooking games","cooking mama","cookingo","cooking fever","cookingdom"]
 },
 "cooking ": {
 "t": 1797100266344,
@@ -9455,14 +9407,6 @@
 "t": 1796161406702,
 "s": ["crossword go","crossword go free","crossword go game","crossword go app","crossword go no ads"]
 },
-"crossword p": {
-"t": 1795783690105,
-"s": ["crossword puzzles","crossword puzzle free","crossword puzzles offline","crossword puzzle games","crossword puzzle redstone"]
-},
-"crossword puzzle free": {
-"t": 1795783689700,
-"s": ["crossword puzzle free","crossword puzzle free redstone","crossword puzzle free by redstone games","crossword puzzle free offline","crossword puzzle free by redstone"]
-},
 "crossword t": {
 "t": 1797100309021,
 "s": ["crossword trivia games","crossword trivia","crossword together","crossword theme","crossword type games"]
@@ -9534,14 +9478,6 @@
 "curre": {
 "t": 1796265305752,
 "s": ["current","currency converter","current events","currency","currency exchange app"]
-},
-"curren": {
-"t": 1795783408969,
-"s": ["current","currency converter","current events","currency","current credit card app"]
-},
-"currenc": {
-"t": 1795783408165,
-"s": ["currency converter","currency","currency exchange app","currency exchange","currency converter plus"]
 },
 "currency": {
 "t": 1796265306150,
@@ -17248,7 +17184,7 @@
 "s": ["identify bird species with a mobile app","identify bird calls","identify bird sounds","identify bird sounds app free","identify bird"]
 },
 "idl": {
-"t": 1797277174754,
+"t": 1798280455000,
 "s": ["idle","idle games","idle obelisk miner","idle rpg games","idle engine"]
 },
 "idle": {
@@ -17256,8 +17192,8 @@
 "s": ["idle","idle games","idle obelisk miner","idle rpg games","idle engine"]
 },
 "idle ": {
-"t": 1797277175160,
-"s": ["idle games","idle obelisk miner","idle rpg games","idle engine","idle cpu"]
+"t": 1798280455409,
+"s": ["idle games","idle obelisk miner","idle rpg games","idle engine","idle rpg"]
 },
 "idle c": {
 "t": 1797431816365,
@@ -17316,7 +17252,7 @@
 "s": ["idle farm","idle fishing","idle factory","idle farming empire","idle forest fire"]
 },
 "idle g": {
-"t": 1797587341792,
+"t": 1798280444663,
 "s": ["idle games","idle games offline","idle games tycoon","idle guy","idle guild master"]
 },
 "idle ga": {
@@ -19306,10 +19242,6 @@
 "kids games fre": {
 "t": 1796358895293,
 "s": ["kids games free","kids games free 2048 endless games","kids games free offline","kids games free no ads","kids games free 4 years old"]
-},
-"kids games free": {
-"t": 1795783261497,
-"s": ["kids games free","kids games free 2048 endless games","kids games free 4 years old","kids games free 3 years old","kids games free download"]
 },
 "kids games free ": {
 "t": 1796358900315,
@@ -22828,8 +22760,8 @@
 "s": ["notes","notepad","nordvpn","nova launcher","notion"]
 },
 "no ": {
-"t": 1796740758586,
-"s": ["no wifi games free","no limit 2","no ads games","no man s sky","no wifi games"]
+"t": 1798280465394,
+"s": ["no wifi games free","no limit 2","no ads games","no wifi games","no mans sky"]
 },
 "no w": {
 "t": 1797018639700,
@@ -22874,10 +22806,6 @@
 "no wifi games ": {
 "t": 1797935337341,
 "s": ["no wifi games free","no wifi games for girls","no wifi games free for girl","no wifi games for boys","no wifi games free and fun no ads"]
-},
-"no wifi games 2": {
-"t": 1795783312508,
-"s": ["no wifi games 2 player","no wifi games 2 player games","no wifi games 2","no wifi games 2026","best no wifi games 2026"]
 },
 "no wifi games a": {
 "t": 1797935337743,
@@ -23287,10 +23215,6 @@
 "t": 1796835792203,
 "s": ["none to run","none to run app"]
 },
-"nono": {
-"t": 1795783427233,
-"s": ["nonogram","nonogram puzzles","nonograms katana","nonogram game","nonocross"]
-},
 "nonog": {
 "t": 1796835476764,
 "s": ["nonogram","nonogram puzzles","nonograms katana","nonogram game","nonogram color"]
@@ -23492,16 +23416,16 @@
 "s": []
 },
 "of": {
-"t": 1796651350918,
+"t": 1798280478853,
 "s": ["offline games","offer up","offender locator","offline music","offroad outlaws"]
 },
 "off": {
-"t": 1796651351337,
+"t": 1798280479268,
 "s": ["offline games","offer up","offender locator","offline music","offroad outlaws"]
 },
 "offl": {
-"t": 1796651350482,
-"s": ["offline games","offline music","offline games for free for boys","offline games for girls","offline maps"]
+"t": 1798280478455,
+"s": ["offline games","offline music","offline games for free for boys","offline games for girls","offline games action"]
 },
 "offli": {
 "t": 1798021348814,
@@ -23638,10 +23562,6 @@
 "offline games a": {
 "t": 1797935478317,
 "s": ["offline games action","offline games adventure","offline games asmr","offline games and 2 player games","offline games action adventure"]
-},
-"offline games action": {
-"t": 1795783442444,
-"s": ["offline games action","offline games action adventure 3d","offline games action games","offline games action gun","offline games action open world"]
 },
 "offline games ap": {
 "t": 1797935481099,
@@ -25303,10 +25223,6 @@
 "t": 1797377329296,
 "s": ["pixel watch","pixel","pixel art","pixel gun 3d","pixel flow"]
 },
-"pixel": {
-"t": 1795783433193,
-"s": ["pixel","pixel art","pixel watch","pixel gun 3d","pixel flow"]
-},
 "pixel ": {
 "t": 1797377329695,
 "s": ["pixel watch","pixel art","pixel gun 3d","pixel flow","pixel car racer"]
@@ -25346,10 +25262,6 @@
 "pixel art c": {
 "t": 1796359149605,
 "s": ["pixel art color by number","pixel art coloring","pixel art coloring games","pixel art creator","pixel art color"]
-},
-"pixel art coloring": {
-"t": 1795783432390,
-"s": ["pixel art coloring","pixel art coloring games","pixel art coloring art","pixel art coloring anime","pixel art coloring by number"]
 },
 "pixel art d": {
 "t": 1796359153435,
@@ -26596,16 +26508,16 @@
 "s": ["puzzle games","puzzles","puzzle play","puzzle adventure games","puzzles and dragons"]
 },
 "puzz": {
-"t": 1797587324808,
-"s": ["puzzle games","puzzles","puzzle play","puzzle adventure games","puzzles and dragons"]
+"t": 1798280489503,
+"s": ["puzzle games","puzzles","puzzle block torture","puzzle play","puzzle adventure games"]
 },
 "puzzl": {
 "t": 1797432099015,
 "s": ["puzzle games","puzzles","puzzle play","puzzle adventure games","puzzles and dragons"]
 },
 "puzzle": {
-"t": 1797587325207,
-"s": ["puzzle games","puzzles","puzzle play","puzzle adventure games","puzzles and dragons"]
+"t": 1798280489913,
+"s": ["puzzle games","puzzles","puzzle block torture","puzzle play","puzzle adventure games"]
 },
 "puzzle ": {
 "t": 1798108586902,
@@ -26738,6 +26650,10 @@
 "puzzle games f": {
 "t": 1798021441291,
 "s": ["puzzle games for adults with levels","puzzle games for kids","puzzle games for adults","puzzle games free","puzzle games for adults with levels offline"]
+},
+"puzzle games for kids": {
+"t": 1798280497388,
+"s": ["puzzle games for kids","puzzle games for kids offline free","puzzle games for kids of 10 years","puzzle games for kids of 12 years","puzzle games for kids of 5 to 7 years"]
 },
 "puzzle games g": {
 "t": 1798021443068,
@@ -28560,8 +28476,8 @@
 "s": ["rewards","rewarded play","rewards arcade","rewards apps","rewardia"]
 },
 "rh": {
-"t": 1796927506035,
-"s": ["rhythm hive","rhythm games","rhyme game","rheem econet app","rheem"]
+"t": 1798280106278,
+"s": ["rhythm hive","rhyme game","rheem econet app","rheem","rhythm tiles"]
 },
 "rhy": {
 "t": 1797018509891,
@@ -28588,12 +28504,12 @@
 "s": ["rhythm hive","rhythm games","rhythm music offline player","rhythm tiles","rhythm rush"]
 },
 "rhythm": {
-"t": 1797587583936,
-"s": ["rhythm hive","rhythm music offline player","rhythm tiles","rhythm rush","rhythm action games"]
+"t": 1798280107104,
+"s": ["rhythm hive","rhythm music offline player","rhythm tiles","rhythm rush","rhythm heaven"]
 },
 "rhythm ": {
-"t": 1797377204586,
-"s": ["rhythm hive","rhythm games","rhythm music offline player","rhythm tiles","rhythm rush"]
+"t": 1798280108357,
+"s": ["rhythm hive","rhythm music offline player","rhythm tiles","rhythm rush","rhythm heaven"]
 },
 "rhythm b": {
 "t": 1796472761775,
@@ -28624,12 +28540,12 @@
 "s": ["rhythm fire","rhythm free","rhythm fighter","rhythm fighting games","rhythm free tabla app"]
 },
 "rhythm g": {
-"t": 1796741194843,
-"s": ["rhythm games","rhythm games offline","rhythm guru","rhythm games rap","rhythm games that use your music"]
+"t": 1798280107940,
+"s": ["rhythm games","rhythm games offline","rhythm guru","rhythm games kpop","rhythm games that use your music"]
 },
 "rhythm ga": {
-"t": 1797587589061,
-"s": ["rhythm games","rhythm games offline","rhythm games kpop","rhythm games that use your music","rhythm games anime"]
+"t": 1798280107523,
+"s": ["rhythm games","rhythm games offline","rhythm games kpop","rhythm games that use your music","rhythm game mp3"]
 },
 "rhythm gam": {
 "t": 1796047339192,
@@ -28640,8 +28556,8 @@
 "s": ["rhythm games","rhythm games offline","rhythm games that use your music","rhythm games kpop","rhythm games anime"]
 },
 "rhythm games": {
-"t": 1797587590940,
-"s": ["rhythm games","rhythm games offline","rhythm games kpop","rhythm games that use your music","rhythm games anime"]
+"t": 1798280106697,
+"s": ["rhythm games","rhythm games offline","rhythm games kpop","rhythm games that use your music","rhythm games with custom music"]
 },
 "rhythm games ": {
 "t": 1797377204990,
@@ -28808,7 +28724,7 @@
 "s": ["rhythm tiles games","music games rhythm tiles","cat piano tiles rhythm games"]
 },
 "ri": {
-"t": 1796740649564,
+"t": 1798280115202,
 "s": ["ring","ring doorbell app","ringtone","rips by triumph","ringtone maker"]
 },
 "rid": {
@@ -28856,7 +28772,7 @@
 "s": ["ringtone maker free","ringtone maker and mp3 cutter","ringtone maker the ring app","ringtone maker video to mp3","ringtone maker free app"]
 },
 "ro": {
-"t": 1797377165351,
+"t": 1798280124825,
 "s": ["roblox","roku remote","rocket money","robinhood","royal caribbean app"]
 },
 "road t": {
@@ -28892,12 +28808,8 @@
 "s": []
 },
 "rog": {
-"t": 1796472850332,
-"s": ["roguelike games","roguelike","rogue legends","roguelite","rogue credit union"]
-},
-"rogu": {
-"t": 1795783321353,
-"s": ["roguelike games","roguelike","rogue legends","roguelite","rogue credit union"]
+"t": 1798280124424,
+"s": ["roguelike games","roguelite","rogue legends","rogue credit union","rogers"]
 },
 "rogue": {
 "t": 1797019100593,
@@ -29139,10 +29051,6 @@
 "t": 1796472937961,
 "s": ["roguelike survival","roguelike survival games","roguelike survivor","dash io roguelike survivor","station roguelike survival"]
 },
-"roguelike t": {
-"t": 1795783588494,
-"s": ["roguelike tower defense","roguelike turn based","roguelike td","roguelike tower defense games","roguelike turn based rpg"]
-},
 "roguelike u": {
 "t": 1796472947760,
 "s": ["ultrapool roguelike","undersun roguelike pixel"]
@@ -29280,7 +29188,7 @@
 "s": ["royal match 3 games","royal match 3","royal match 3 games 2024","royal match 3d","royal match 3 games 2023"]
 },
 "rp": {
-"t": 1796651086046,
+"t": 1798280131762,
 "s": ["rpg","rpg games","rpmsg","rp","rpg games free offline"]
 },
 "rpg": {
@@ -29700,8 +29608,8 @@
 "s": ["snapchat","spotify","signal","subway surfers","sams club"]
 },
 "sa": {
-"t": 1797377158190,
-"s": ["sam s club","samsung","safeway","samsung health","samsung smart switch"]
+"t": 1798280136899,
+"s": ["sams club","samsung","samsung health","safeway","samsung smart switch"]
 },
 "saf": {
 "t": 1797432042093,
@@ -29772,8 +29680,8 @@
 "s": ["salon 4","salon 4 toca boca","salon 4 netflix","toca hair salon 4","hair salon 4 netflix"]
 },
 "san": {
-"t": 1796651479369,
-"s": ["sandbox","sandbox games","santander","san andreas","santa tracker"]
+"t": 1798280136482,
+"s": ["sandbox","santander","sandbox games","santa tracker","san andreas"]
 },
 "sand": {
 "t": 1796651478955,
@@ -30172,8 +30080,8 @@
 "s": ["sandisk","sandisk app download","sandisk memory zone app for android","sandisk ultra dual drive usb type c","sandisk app for android"]
 },
 "sc": {
-"t": 1797377347999,
-"s": ["scary games","screen recorder","scanner app","scoopz","scrambly"]
+"t": 1798280146391,
+"s": ["scary games","screen recorder","scoopz","scanner app","scrambly"]
 },
 "sca": {
 "t": 1797276911492,
@@ -30480,8 +30388,8 @@
 "s": ["shadow hunter","shadow hunter lost world","shadow hunter game","shadow hunter offline game","shadow hunter legacy"]
 },
 "sho": {
-"t": 1796473147250,
-"s": ["shooting games","shop","shokz","shopping","shopify"]
+"t": 1798280159972,
+"s": ["shooting games","shop","shokz","shopify","shopping"]
 },
 "shoo": {
 "t": 1796651462818,
@@ -30490,10 +30398,6 @@
 "shoot": {
 "t": 1798109029020,
 "s": ["shooting games","shooting games offline","shooter","shoot and hide","shooting range games"]
-},
-"shooti": {
-"t": 1795783327781,
-"s": ["shooting games","shooting games offline","shooting range games","shooting games for kids","shooting games online"]
 },
 "shootin": {
 "t": 1796651458745,
@@ -30634,6 +30538,10 @@
 "shooting games endless": {
 "t": 1798195516503,
 "s": ["endless shooting games offline","endless shooting games"]
+},
+"shooting games everyone": {
+"t": 1798280075358,
+"s": ["shooting games rated everyone","shooting games for everyone"]
 },
 "shooting games f": {
 "t": 1798108855093,
@@ -30811,22 +30719,6 @@
 "t": 1798108994278,
 "s": ["shooting games offline","shooting games offline 3d","shooting games offline 2026","shooting games offline zombie","shooting games offline fps"]
 },
-"shooting games offline ": {
-"t": 1795783333012,
-"s": ["shooting games offline low mb","shooting games offline free","shooting games offline 3d","shooting games offline 2026","shooting games offline multiplayer"]
-},
-"shooting games offline l": {
-"t": 1795783332580,
-"s": ["shooting games offline low mb","shooting games offline low mb like free fire","shooting games offline low mb 3d","shooting games offline l","shooting games offline low mb 3d like free fire"]
-},
-"shooting games offline low": {
-"t": 1795783332167,
-"s": ["shooting games offline low mb","shooting games offline low mb like free fire","shooting games offline low mb 3d","shooting games offline low mb 3d like free fire","shooting games offline low mb like free fire offline"]
-},
-"shooting games offline low mb": {
-"t": 1795783331363,
-"s": ["shooting games offline low mb","shooting games offline low mb like free fire","shooting games offline low mb 3d","shooting games offline low mb 3d like free fire","shooting games offline low mb like free fire offline"]
-},
 "shooting games offline zombie": {
 "t": 1798108993879,
 "s": ["shooting games offline zombie","shooting games offline zombie survival","shooting games offline zombie apocalypse","gun shooting games offline zombie","fps shooting games offline zombie"]
@@ -30887,6 +30779,34 @@
 "t": 1798109048570,
 "s": ["shooting games team","shooting games team vs team","shooting games teer","shooting games terrorist","shooting games team offline"]
 },
+"shooting games that ": {
+"t": 1798280076182,
+"s": ["shooting games that dont need wifi","shooting games that dont need internet","shooting games that are fun","shooting games that pay real money","shooting games that are offline"]
+},
+"shooting games that y": {
+"t": 1798280078271,
+"s": ["shooting games that you can play offline","shooting games that you can play with your friends","shooting games that you can play with friends"]
+},
+"shooting games that yo": {
+"t": 1798280077852,
+"s": ["shooting games that you can play offline","shooting games that you can play with your friends","shooting games that you can play with friends"]
+},
+"shooting games that you": {
+"t": 1798280077416,
+"s": ["shooting games that you can play offline","shooting games that you can play with your friends","shooting games that you can play with friends"]
+},
+"shooting games that you c": {
+"t": 1798280076996,
+"s": ["shooting games that you can play offline","shooting games that you can play with your friends","shooting games that you can play with friends"]
+},
+"shooting games that you can pl": {
+"t": 1798280076588,
+"s": ["shooting games that you can play offline","shooting games that you can play with your friends","shooting games that you can play with friends"]
+},
+"shooting games that you can play offline": {
+"t": 1798280075778,
+"s": ["shooting games that you can play offline"]
+},
 "shooting games to": {
 "t": 1798109052077,
 "s": ["shooting games to play with friends","shooting games to play","shooting games top 10","shooting games top","shooting games for toddlers"]
@@ -30910,6 +30830,10 @@
 "shooting games v": {
 "t": 1798109071374,
 "s": ["shooting games vr","shooting games voice chat","shooting games v3","shooting games vertical","shooting games valorant"]
+},
+"shooting games very hard": {
+"t": 1798280079260,
+"s": ["very hard shooting games"]
 },
 "shooting games videos": {
 "t": 1798195610542,
@@ -30988,11 +30912,11 @@
 "s": ["shooting games zombie shooting games"]
 },
 "shop": {
-"t": 1796835997455,
-"s": ["shop","shopping","shopify","shoprite app","shopper instacart app"]
+"t": 1798280160379,
+"s": ["shop","shopify","shopping","shoprite app","shopper instacart app"]
 },
 "shopp": {
-"t": 1796473147650,
+"t": 1798280159556,
 "s": ["shopping","shopper instacart app","shopping apps","shopper app","shopping list"]
 },
 "shoppi": {
@@ -31036,8 +30960,8 @@
 "s": ["signal","simulation games","sirius xm","silver palace","sims"]
 },
 "sig": {
-"t": 1797185136569,
-"s": ["signal","signia app","sign language","signia app for android","sight bulb app"]
+"t": 1798280165112,
+"s": ["signal","signia app","sigma game","sign language","signia app for android"]
 },
 "sign": {
 "t": 1796473176135,
@@ -31403,6 +31327,10 @@
 "t": 1798195563024,
 "s": ["simulator games no ads","simulator games new","simulator games no wifi","simulator games no internet","simulator games new 2026"]
 },
+"simulator games new update": {
+"t": 1798280082777,
+"s": ["bus simulator games new update","truck simulator games new update","indian tractor simulator games new update","indian vehicle simulator games new update"]
+},
 "simulator games o": {
 "t": 1798195571633,
 "s": ["simulator games offline","simulator games offline open world","simulator games offline market","simulator games offline truck","simulator games open world"]
@@ -31507,13 +31435,33 @@
 "t": 1798195642137,
 "s": ["simulator games vehicle","simulator games village","simulator games vice city","simulator games vegas","simulator game van"]
 },
+"simulator games van": {
+"t": 1798280083778,
+"s": ["simulator game van","train simulator game vande bharat","van games simulator offline","nissan games simulator van","van games simulator traveller offline"]
+},
 "simulator games w": {
 "t": 1798195647048,
 "s": ["simulator games world","simulator games without ads","simulator games war","simulator games with friends","simulator games without internet"]
 },
+"simulator games wa": {
+"t": 1798280086781,
+"s": ["simulator games war","simulator games water park","train simulator games wap7","truck simulator games wanda software","truck simulator games wanda"]
+},
+"simulator games y": {
+"t": 1798280089830,
+"s": ["idbs bus simulator games yellow","yusibo simulator games monster","yusibo simulator games animal","yamtar simulator games tiger","yamtar simulator games"]
+},
+"simulator games yandere": {
+"t": 1798280090248,
+"s": ["yandere simulator games","games similar to yandere simulator","high school games simulator yandere","games like yandere simulator","yandere simulator fan games"]
+},
 "simulator games z": {
 "t": 1798195657331,
 "s": ["simulator games zombie","bus simulator games zimbabwe","truck simulator games zuuks","bus simulator game zuuks","zebra game simulator"]
+},
+"simulator games zoo": {
+"t": 1798280090668,
+"s": ["animal zoo games simulator","offline zoo simulator games","zoo simulator games"]
 },
 "simulator i": {
 "t": 1797501914846,
@@ -31600,15 +31548,15 @@
 "s": ["skills motocross 2","skills master","skills motocross","skills money app","skills ml"]
 },
 "sl": {
-"t": 1796651472735,
+"t": 1798280170065,
 "s": ["slack","slides","sling tv","slots games","slay the spire"]
 },
 "sle": {
-"t": 1797501793218,
+"t": 1798280169650,
 "s": ["sleeper","sled surfers","sleep number","sleep sounds","sleep"]
 },
 "slee": {
-"t": 1797377104050,
+"t": 1798280178436,
 "s": ["sleeper","sleep number","sleep sounds","sleep","sleep tracker"]
 },
 "sleep": {
@@ -31732,8 +31680,8 @@
 "s": ["smash hit","smashy road","smash karts","smash fest","smash bros"]
 },
 "sn": {
-"t": 1796651451596,
-"s": ["snapchat","snapseed","sniper games","snake","snake clash"]
+"t": 1798280183860,
+"s": ["snapchat","snapseed","snkrs","sniper games","snake"]
 },
 "snip": {
 "t": 1796160844948,
@@ -32467,6 +32415,10 @@
 "t": 1798195796522,
 "s": ["solitaire quest prize","solitaire quest","solitaire queens game free","solitaire quest games","solitaire queens"]
 },
+"solitaire queen": {
+"t": 1798280091081,
+"s": ["solitaire queens game free","solitaire queens","solitaire queens game","kings queens solitaire game","solitaire collection queens game"]
+},
 "solitaire r": {
 "t": 1797018860080,
 "s": ["solitaire revelry","solitaire revelry cash","solitaire royale","solitaire riches win cash","solitaire real money"]
@@ -32704,11 +32656,11 @@
 "s": ["sounds for sleeping","sounds for sleep","sounds for sleeping free","sounds for dogs","sounds fun voip"]
 },
 "sp": {
-"t": 1797276845427,
+"t": 1798280190417,
 "s": ["spotify","spark driver app","spectrum app","sports games","speedway"]
 },
 "spa": {
-"t": 1797377530387,
+"t": 1798280190011,
 "s": ["spark driver app","spades","space games","space flight simulator","spades plus"]
 },
 "spac": {
@@ -32827,6 +32779,10 @@
 "t": 1797431825036,
 "s": ["speech tts","text to speech tts reader","text to speech tts app","text to speech tts","text to speech tts translator"]
 },
+"speed clicker games": {
+"t": 1798280093710,
+"s": []
+},
 "spi": {
 "t": 1797276845035,
 "s": ["spider man","spin the wheel","spirit box","spider solitaire free","spicychat app"]
@@ -32864,8 +32820,8 @@
 "s": ["tip n split tip calculator","tip calculator and bill split","tip split calculator"]
 },
 "spo": {
-"t": 1797185077500,
-"s": ["spotify","sports games","sportsyou","sports betting","spothero"]
+"t": 1798280204166,
+"s": ["spotify","sports games","sports betting","sportsyou","spothero"]
 },
 "sport": {
 "t": 1798195858094,
@@ -32884,12 +32840,12 @@
 "s": ["sports trivia","sports tracker","sports trading","sports tracker app","sports trivia games free"]
 },
 "spot": {
-"t": 1796741151687,
-"s": ["spotify","spothero","spot the station","spotify for artists","spotify kids"]
+"t": 1798280204565,
+"s": ["spotify","spothero","spotify for artists","spotify kids","spotify for podcasters"]
 },
 "spot ": {
-"t": 1797432213281,
-"s": ["spot the station","spothero","spot pet insurance","spot the difference","spot hero app"]
+"t": 1798280203765,
+"s": ["spothero","spot the station","spot pet insurance","spot hero app","spot the difference"]
 },
 "spot dif": {
 "t": 1797431923574,
@@ -33036,24 +32992,24 @@
 "s": ["stickman","stick war","sticker go","stickman fight","sticker"]
 },
 "stick": {
-"t": 1797377361991,
-"s": ["stickman","stick war","sticker go","stickman fight","sticker"]
+"t": 1798280215353,
+"s": ["stickman","stick war","stickman fight","sticker go","sticker"]
 },
 "stickm": {
 "t": 1796558961432,
 "s": ["stickman","stickman fight","stickman hook","stickman war","stickman animation"]
 },
 "stickma": {
-"t": 1796472940663,
+"t": 1798280215768,
 "s": ["stickman","stickman fight","stickman hook","stickman war","stickman animation"]
 },
 "stickman": {
-"t": 1797377362384,
-"s": ["stickman","stickman fight","stickman games","stickman hook","stickman war"]
+"t": 1798280216169,
+"s": ["stickman","stickman fight","stickman hook","stickman war","stickman animation"]
 },
 "stickman ": {
-"t": 1797377362785,
-"s": ["stickman fight","stickman games","stickman party","stickman hook","stickman war"]
+"t": 1798280214937,
+"s": ["stickman games","stickman fight","stickman hook","stickman war","stickman animation"]
 },
 "stickman g": {
 "t": 1796472844561,
@@ -33212,8 +33168,8 @@
 "s": ["storygraph","storyreel","storyteller","story","story games"]
 },
 "str": {
-"t": 1797431827750,
-"s": ["strava","straight talk","strategy games","stremio","stripe"]
+"t": 1798280222217,
+"s": ["strava","straight talk","strategy games","street league football","stremio"]
 },
 "stra": {
 "t": 1796927562395,
@@ -33259,6 +33215,10 @@
 "t": 1798195879871,
 "s": ["strategy games","strategy games offline","strategy games ww2","strategy games war","strategy games offline war"]
 },
+"strategy ga": {
+"t": 1798280094580,
+"s": ["strategy games","strategy games offline","strategy games ww2","strategy games war","strategy games offline war"]
+},
 "strategy gam": {
 "t": 1798195868103,
 "s": ["strategy games","strategy games offline","strategy games ww2","strategy games war","strategy games offline war"]
@@ -33278,6 +33238,14 @@
 "strategy games a": {
 "t": 1798195867297,
 "s": ["strategy games anime","strategy games army","strategy games age of empires","strategy games ant","strategy games action"]
+},
+"strategy games ad": {
+"t": 1798280094993,
+"s": ["strategy games ad free","strategy games for adults","strategy adventure games","strategy games no ads"]
+},
+"strategy games ad free": {
+"t": 1798280094140,
+"s": ["strategy games ad free"]
 },
 "strategy games b": {
 "t": 1798195879043,
@@ -33375,9 +33343,21 @@
 "t": 1798195938684,
 "s": ["strategy games for girls"]
 },
+"strategy games granny": {
+"t": 1798280198155,
+"s": []
+},
 "strategy games h": {
 "t": 1798195948357,
 "s": ["strategy games historical","strategy games history","strategy games horror","strategy games high graphics","strategy games heroes"]
+},
+"strategy games he": {
+"t": 1798280099457,
+"s": ["strategy games heroes","strategy games hex","hex war strategy games","hex strategy games","ww2 hex strategy games"]
+},
+"strategy games hex": {
+"t": 1798280099038,
+"s": ["strategy games hex","hex war strategy games","hex strategy games","hex turn based strategy games","ww2 hex strategy games"]
 },
 "strategy games i": {
 "t": 1798195950876,
@@ -33398,6 +33378,10 @@
 "strategy games n": {
 "t": 1798195977839,
 "s": ["strategy games no ads","strategy games napoleon","strategy games new","strategy games no wifi","strategy games nations"]
+},
+"strategy games no": {
+"t": 1798280198563,
+"s": ["strategy games no ads","strategy games no wifi","strategy games no internet"]
 },
 "strategy games o": {
 "t": 1798195985816,
@@ -33443,8 +33427,84 @@
 "t": 1798195999459,
 "s": ["strategy games rpg","strategy games roblox","strategy games rts","strategy games red alert 2","strategy games risk"]
 },
+"strategy games ro": {
+"t": 1798280103695,
+"s": ["strategy games roblox","strategy games robot","strategy games roman","strategy games rome","robot strategy games"]
+},
+"strategy games rome": {
+"t": 1798280103276,
+"s": ["strategy games rome","grand war rome strategy games","grand war rome strategy games offline","rome conqueror strategy games","rome empire war strategy games"]
+},
+"strategy games s": {
+"t": 1798280113631,
+"s": ["strategy games sandbox","strategy games space","strategy games survival","strategy games stickman","strategy games stick war"]
+},
+"strategy games sh": {
+"t": 1798280113223,
+"s": ["strategy games shogun","strategy games shooting","strategy games sheru bhai game","strategy games ship","strategy games sheru bhai"]
+},
+"strategy games si": {
+"t": 1798280118440,
+"s": ["strategy games single player","strategy games simple","strategy games simulator","simple strategy games","single player strategy games offline"]
+},
+"strategy games sin": {
+"t": 1798280118024,
+"s": ["strategy games single player","single player strategy games offline","single player war strategy games"]
+},
+"strategy games single": {
+"t": 1798280117603,
+"s": ["strategy games single player","single player strategy games offline","single player war strategy games"]
+},
+"strategy games single player": {
+"t": 1798280117199,
+"s": ["strategy games single player","single player strategy games offline","single player war strategy games","single player strategy puzzle games"]
+},
+"strategy games t": {
+"t": 1798280128339,
+"s": ["strategy games tower defense","strategy games turn based","strategy games tank","strategy games tiktok","strategy games td"]
+},
+"strategy games v": {
+"t": 1798280138407,
+"s": ["strategy games viking","strategy games vpn","vertical strategy games","vampire strategy games"]
+},
+"strategy games virus": {
+"t": 1798280141346,
+"s": []
+},
+"strategy games w": {
+"t": 1798280161895,
+"s": ["strategy games ww2","strategy games war","strategy games with resource management","strategy games with criminal underworld themes","strategy games war offline"]
+},
+"strategy games wit": {
+"t": 1798280201894,
+"s": ["strategy games with resource management","strategy games with criminal underworld themes","strategy games with math based mechanics","strategy games with character growth","strategy games with tactical planning"]
+},
+"strategy games with": {
+"t": 1798280202302,
+"s": ["strategy games with resource management","strategy games with criminal underworld themes","strategy games with math based mechanics","strategy games with character growth","strategy games with tactical planning"]
+},
+"strategy games witho": {
+"t": 1798280201489,
+"s": ["strategy games without internet","offline strategy games without internet","strategy games offline free without internet"]
+},
+"strategy games without i": {
+"t": 1798280201088,
+"s": ["strategy games without internet"]
+},
+"strategy games without internet": {
+"t": 1798280200679,
+"s": ["strategy games without internet","offline strategy games without internet","strategy games offline free without internet"]
+},
+"strategy games ww": {
+"t": 1798280166612,
+"s": ["strategy games ww2","strategy games ww2 offline","strategy games ww2 map","strategy games ww3","strategy games ww"]
+},
+"strategy games z": {
+"t": 1798280168155,
+"s": ["strategy games zombie","zombie survival strategy games","zombie strategy games offline","zombie survival strategy games offline"]
+},
 "stre": {
-"t": 1797431828151,
+"t": 1798280229370,
 "s": ["stremio","street league football","street fighter","stream","streamlabs"]
 },
 "stremio": {
@@ -33468,7 +33528,7 @@
 "s": ["stress app","stress app smart health","stress autism mate","stress app free","stress and anxiety relief games"]
 },
 "stret": {
-"t": 1796558970728,
+"t": 1798280228969,
 "s": ["stretching apps","stretch zone mobile app","stretch","stretching","stretchlab app"]
 },
 "stretc": {
@@ -33612,7 +33672,7 @@
 "s": ["stylized multiplayer games","stylized match 3 games","stylized multiplayer games free fire","stylized games max","stylized games minecraft"]
 },
 "su": {
-"t": 1797431926979,
+"t": 1798280186049,
 "s": ["subway surfers","subway app","suno","superlive","substack"]
 },
 "sub": {
@@ -33652,36 +33712,156 @@
 "s": ["subscription tracker","subscription tracking","subscription tracker free","subscription tracker and manager","subscription tracker app"]
 },
 "sud": {
-"t": 1797587795048,
+"t": 1798280186451,
 "s": ["sudoku","sudoku no ads","sudoku for free","sudowrite","sudoku block puzzle"]
 },
 "sudo": {
-"t": 1797673311001,
-"s": ["sudoku","sudoku no ads","sudoku for free","sudowrite","sudoku games"]
+"t": 1798280175127,
+"s": ["sudoku","sudoku no ads","sudoku for free","sudowrite","sudoku block puzzle"]
 },
 "sudok": {
-"t": 1797185235809,
-"s": ["sudoku","sudoku no ads","sudoku for free","sudoku games","sudoku offline"]
+"t": 1798280172394,
+"s": ["sudoku","sudoku no ads","sudoku for free","sudoku block puzzle","sudoku offline"]
 },
 "sudoku": {
-"t": 1797673311534,
-"s": ["sudoku","sudoku no ads","sudoku for free","sudoku games","sudoku block puzzle"]
+"t": 1798280175530,
+"s": ["sudoku","sudoku no ads","sudoku for free","sudoku block puzzle","sudoku offline"]
 },
 "sudoku ": {
-"t": 1797673300752,
+"t": 1798280172803,
 "s": ["sudoku no ads","sudoku for free","sudoku block puzzle","sudoku games","sudoku offline"]
 },
-"sudoku free": {
-"t": 1795783539723,
-"s": ["sudoku free","sudoku free no ads","sudoku free games","sudoku free games offline","sudoku free games no ads offline"]
+"sudoku a": {
+"t": 1798280173202,
+"s": ["sudoku ad free","sudoku animals","sudoku adventure","sudoku ai factory","sudoku app"]
+},
+"sudoku a ": {
+"t": 1798280171992,
+"s": ["sudoku a day","sudoku a day number puzzle"]
+},
+"sudoku animal": {
+"t": 1798280179860,
+"s": ["sudoku animals","sudoku animals no ads","animal sudoku offline","wildoku animal sudoku","animal sudoku games"]
+},
+"sudoku b": {
+"t": 1798280181004,
+"s": ["sudoku block puzzle","sudoku blast","sudoku brainium","sudoku block","sudoku battle"]
+},
+"sudoku br": {
+"t": 1798280188394,
+"s": ["sudoku brainium","sudoku brain puzzle game","sudoku brain puzzle","sudoku brain","sudoku brain game"]
+},
+"sudoku c": {
+"t": 1798280193157,
+"s": ["sudoku coach","sudoku cat","sudoku cats master","sudoku classic","sudoku club"]
+},
+"sudoku co": {
+"t": 1798280212101,
+"s": ["sudoku coach","sudoku color","sudoku colour","sudoku competition","sudoku coach lite"]
+},
+"sudoku d": {
+"t": 1798280217637,
+"s": ["sudoku dark mode","sudoku daily","sudoku dark","sudoku detective","sudoku dojo"]
+},
+"sudoku dog": {
+"t": 1798280225806,
+"s": ["sudoku dogs","dog sudoku puzzle","dog sudoku no ads","puppy dog sudoku brain master","cat and dog sudoku"]
+},
+"sudoku e": {
+"t": 1798280226629,
+"s": ["sudoku elite","sudoku easy","sudoku easybrain","sudoku epic","sudoku extreme"]
+},
+"sudoku ea": {
+"t": 1798280226212,
+"s": ["sudoku easy","sudoku easybrain","sudoku earning app","sudoku earn money","sudoku earn real money"]
+},
+"sudoku f": {
+"t": 1798280237561,
+"s": ["sudoku for free","sudoku free","sudoku for kids","sudoku fun","sudoku free games"]
+},
+"sudoku fr": {
+"t": 1798280242313,
+"s": ["sudoku free","sudoku free no ads","sudoku free games","sudoku friends","sudoku free games no ads offline"]
 },
 "sudoku g": {
-"t": 1797185236241,
+"t": 1798280244106,
 "s": ["sudoku games","sudoku genina","sudoku genina free","sudoku genius","sudoku girls"]
 },
 "sudoku ga": {
-"t": 1797185235383,
-"s": ["sudoku games","sudoku game free download","sudoku game online","sudoku game offline","sudoku gamovation"]
+"t": 1798280243709,
+"s": ["sudoku games","sudoku games online","sudoku games offline free","sudoku game for kids","sudoku games offline"]
+},
+"sudoku games": {
+"t": 1798280243302,
+"s": ["sudoku games","sudoku games online","sudoku games offline free","sudoku games for adults","sudoku games no ads"]
+},
+"sudoku h": {
+"t": 1798280251738,
+"s": ["sudoku hard","sudoku hero","sudoku hard level","sudoku helper","sudoku hard level offline"]
+},
+"sudoku he": {
+"t": 1798280258014,
+"s": ["sudoku hero","sudoku helper","sudoku help","sudoku hexadecimal","sudoku hello kitty"]
+},
+"sudoku help": {
+"t": 1798280257566,
+"s": ["sudoku helper","sudoku help"]
+},
+"sudoku i": {
+"t": 1798280266049,
+"s": ["sudoku installed","sudoku irregular","sudoku iq test","sudoku in color","sudoku infinity"]
+},
+"sudoku in": {
+"t": 1798280265641,
+"s": ["sudoku installed","sudoku in color","sudoku infinity","sudoku investigation","sudoku infinite"]
+},
+"sudoku j": {
+"t": 1798280278554,
+"s": ["sudoku joy","sudoku jigsaw","sudoku jigsaw puzzle","sudoku joy app","sudoku journey"]
+},
+"sudoku ju": {
+"t": 1798280287949,
+"s": ["sudoku junior","sudoku just play","just sudoku","sudoku juego clásico","sudoku juego de numeros"]
+},
+"sudoku jun": {
+"t": 1798280287534,
+"s": ["sudoku junior"]
+},
+"sudoku junior": {
+"t": 1798280287121,
+"s": ["sudoku junior"]
+},
+"sudoku k": {
+"t": 1798280289878,
+"s": ["sudoku kids","sudoku killer","sudoku knockout","sudoku king","sudoku killer offline"]
+},
+"sudoku ki": {
+"t": 1798280293224,
+"s": ["sudoku kids","sudoku killer","sudoku king","sudoku killer offline","sudoku kids offline"]
+},
+"sudoku kid": {
+"t": 1798280292819,
+"s": ["sudoku kids","sudoku kids offline","sudoku kids 2x2","sudoku kids free","sudoku kids numbers"]
+},
+"sudoku l": {
+"t": 1798280301808,
+"s": ["sudoku logic","sudoku like games","sudoku logic detective case","sudoku logic puzzle","sudoku logic wiz"]
+},
+"sudoku la": {
+"t": 1798280301400,
+"s": ["sudoku large print","sudoku lab","sudoku large","sudoku landscape","sudoku soodex labs"]
+},
+"sudoku le": {
+"t": 1798280310241,
+"s": ["sudoku learning app","sudoku levels","sudoku level game","sudoku learn","sudoku level by level"]
+},
+"sudoku learn": {
+"t": 1798280309835,
+"s": ["sudoku learning app","sudoku learn","sudoku learn and play","sudoku learning","sudoku learning game"]
+},
+"sudoku m": {
+"t": 1798280315206,
+"s": ["sudoku master","sudoku microsoft","sudoku multiplayer","sudoku mobilityware","sudoku master free"]
 },
 "sudoku n": {
 "t": 1797018880087,
@@ -33787,6 +33967,94 @@
 "t": 1797184773211,
 "s": ["sudoku puzzle games","free sudoku puzzle games","puzzle games sudoku offline","sudoku crossword puzzle games","sudoku brain puzzle games"]
 },
+"sudoku q": {
+"t": 1798280322163,
+"s": ["sudoku quest","sudoku queen","sudoku quiet","sudoku quarzo apps","sudoku quarzo"]
+},
+"sudoku r": {
+"t": 1798280331576,
+"s": ["sudoku royale","sudoku rise","sudoku rpg","sudoku race","sudoku rabbit"]
+},
+"sudoku re": {
+"t": 1798280334920,
+"s": ["sudoku real cash game","sudoku no ads","sudoku for free","sudoku games","sudoku block puzzle"]
+},
+"sudoku rel": {
+"t": 1798280334504,
+"s": ["sudoku relax"]
+},
+"sudoku s": {
+"t": 1798280343128,
+"s": ["sudoku solver","sudoku solver app","sudoku samurai","sudoku spark","sudoku simple"]
+},
+"sudoku sin ": {
+"t": 1798280346378,
+"s": ["sudoku sin anuncios","sudoku sin internet","sudoku sin anuncios gratis","sudoku sin conexión","sudoku sin anuncios y sin internet"]
+},
+"sudoku sin an": {
+"t": 1798280346787,
+"s": ["sudoku sin anuncios","sudoku sin anuncios gratis","sudoku sin anuncios y sin internet"]
+},
+"sudoku sin anu": {
+"t": 1798280345964,
+"s": ["sudoku sin anuncios","sudoku sin anuncios y sin internet","sudoku sin anuncios y gratis","sudoku gratis español sin anuncios"]
+},
+"sudoku so": {
+"t": 1798280351520,
+"s": ["sudoku solver","sudoku solver app","sudoku solver offline","sudoku solver camera","sudoku solver free"]
+},
+"sudoku st": {
+"t": 1798280352565,
+"s": ["sudoku story","sudoku strategies","sudoku staple games","sudoku style games","sudoku studio"]
+},
+"sudoku t": {
+"t": 1798280354004,
+"s": ["sudoku the clean one","sudoku trainer","sudoku together","sudoku type games","sudoku tricks"]
+},
+"sudoku to": {
+"t": 1798280358208,
+"s": ["sudoku together","sudoku tournament","sudoku tower","sudoku tough","sudoku together multiplayer"]
+},
+"sudoku tr": {
+"t": 1798280361165,
+"s": ["sudoku trainer","sudoku tricks","sudoku training","sudoku tripledot","sudoku train"]
+},
+"sudoku tra": {
+"t": 1798280361994,
+"s": ["sudoku trainer","sudoku training","sudoku train","sudoku train your brain","train track sudoku"]
+},
+"sudoku trai": {
+"t": 1798280361581,
+"s": ["sudoku trainer","sudoku training","sudoku train","sudoku train your brain","train track sudoku"]
+},
+"sudoku train": {
+"t": 1798280360747,
+"s": ["sudoku trainer","sudoku training","sudoku train","sudoku train your brain","train track sudoku"]
+},
+"sudoku train your brain": {
+"t": 1798280360334,
+"s": ["sudoku train your brain"]
+},
+"sudoku u": {
+"t": 1798280367365,
+"s": ["sudoku ultimate offline puzzle","sudoku unlimited","sudoku unlimited mistakes","sudoku update","sudoku ultimate"]
+},
+"sudoku un": {
+"t": 1798280370624,
+"s": ["sudoku unlimited","sudoku unlimited mistakes","sudoku unbound","sudoku unity","sudoku universe"]
+},
+"sudoku unity": {
+"t": 1798280370221,
+"s": ["sudoku unity"]
+},
+"sudoku v": {
+"t": 1798280375185,
+"s": ["sudoku variants","sudoku variety","sudoku variations","sudoku volcano","sudoku vs"]
+},
+"sudoku ve": {
+"t": 1798280380019,
+"s": ["sudoku versus","sudoku very hard","sudoku verse","velo sudoku","sudoku verde"]
+},
 "sudoku w": {
 "t": 1797018902877,
 "s": ["sudoku without ads","sudoku with friends","sudoku wood block puzzle","sudoku with no ads","sudoku with cats"]
@@ -33807,9 +34075,33 @@
 "t": 1797587463937,
 "s": ["sudoku world","sudoku wood block puzzle","sudoku words","sudoku word puzzle","sudoku word search crossword"]
 },
-"sudoku x wing": {
-"t": 1795783220444,
-"s": []
+"sudoku x": {
+"t": 1798280387105,
+"s": ["sudoku x","sudoku xdee","sudoku 6 x 6","sudoku 12 x 12","sudoku 25 x 25"]
+},
+"sudoku y": {
+"t": 1798280391967,
+"s": ["sudoku you","sudoku y buscaminas","sudoku train your brain","sudoku y sopa de letras","sudoku yarışması"]
+},
+"sudoku y ": {
+"t": 1798280391551,
+"s": ["sudoku y buscaminas","sudoku y sopa de letras","sudoku y crucigramas","sudoku y mas juegos","sudoku y mas"]
+},
+"sudoku z": {
+"t": 1798280396722,
+"s": ["sudoku zen","sudoku zenouz","sudoku zenkai","sudoku zdarma","sudoku za decu"]
+},
+"sudoku za": {
+"t": 1798280396308,
+"s": ["sudoku za decu","sudoku za djecu","good sudoku zach gage","sudoku zagadki liczbowe","sudoku za darmo"]
+},
+"sudoku zo": {
+"t": 1798280402679,
+"s": ["sudoku zone","sudoku zoo","sudoku zor","sudoku zonder reclame","sudoku zonder advertenties"]
+},
+"sudoku zoo": {
+"t": 1798280402274,
+"s": ["sudoku zoo"]
 },
 "sudokup": {
 "t": 1797184782808,
@@ -33864,8 +34156,8 @@
 "s": ["supreme duelist","supremacy","supra ekey","supremacy 1914","supra ekey app"]
 },
 "sur": {
-"t": 1796651428524,
-"s": ["surfshark","survival games","surplife","survival horror games","survey"]
+"t": 1798280240779,
+"s": ["surfshark","surplife","survival games","survival horror games","survey"]
 },
 "surv": {
 "t": 1796835836567,
@@ -34707,8 +34999,20 @@
 "t": 1797501662609,
 "s": ["tasbih counter","tasbih counter offline","tasbih counter with dua","tasbih counter zikir","tasbih counter app"]
 },
+"tax": {
+"t": 1798280406974,
+"s": ["taxi","taxi driver","tax 2025","tax apps","taxi app"]
+},
+"taxi ": {
+"t": 1798280407370,
+"s": ["taxi games","taxi driver","taxi simulator","taxi app","taxi driver game"]
+},
+"taxi q": {
+"t": 1798280406563,
+"s": ["taxi qatar","taxi quantum game","taxi quantum games simulator","taxi app","taxi app pay with cash"]
+},
 "te": {
-"t": 1797184832024,
+"t": 1798280253193,
 "s": ["telegram","textnow","teams","temu","text free"]
 },
 "tem": {
@@ -34728,23 +35032,23 @@
 "s": ["testerup","testerup earn money","testerup app","testo smart app","testermax"]
 },
 "tex": {
-"t": 1796651616452,
-"s": ["textnow","text free","texas roadhouse mobile app","text","texas lottery"]
+"t": 1798280253602,
+"s": ["textnow","text free","text","texas roadhouse mobile app","texas lottery"]
 },
 "text": {
 "t": 1798108706371,
 "s": ["textnow","text free","text","textplus","text to speech"]
 },
 "text ": {
-"t": 1797377645510,
+"t": 1798280410519,
 "s": ["text now","text free","text me","text app","text to speech"]
 },
 "text a": {
-"t": 1796741161294,
+"t": 1798280247045,
 "s": ["text app","text and call app for free","text apps free for android","text and drive","text app free"]
 },
 "text ad": {
-"t": 1796741160837,
+"t": 1798280246632,
 "s": ["text adventure","text adventure games","text adventure rpg","text add in photo","text add"]
 },
 "text add": {
@@ -34795,8 +35099,20 @@
 "t": 1797018747647,
 "s": ["text now","text based rpg","text based games","text behind","text behind app"]
 },
+"text ba": {
+"t": 1798280409281,
+"s": ["text based rpg","text based games","text backup","text based","text backup and restore"]
+},
+"text bas": {
+"t": 1798280410939,
+"s": ["text based rpg","text based games","text based","text based games rpg","text based rpg offline"]
+},
 "text base": {
 "t": 1797018748047,
+"s": ["text based rpg","text based games","text based","text based games rpg","text based rpg offline"]
+},
+"text based": {
+"t": 1798280410106,
 "s": ["text based rpg","text based games","text based","text based games rpg","text based rpg offline"]
 },
 "text based ": {
@@ -34806,6 +35122,10 @@
 "text based a": {
 "t": 1797018747241,
 "s": ["text based adventure","text based adventure games","text based app","text based ai game","text based ai"]
+},
+"text based games rpg": {
+"t": 1798280409693,
+"s": ["text based games rpg","text based rpg games free offline"]
 },
 "text ex": {
 "t": 1797377645919,
@@ -34896,7 +35216,7 @@
 "s": ["themes","theme pack","theme park","themes and wallpapers","theme park samsung"]
 },
 "ti": {
-"t": 1796927579461,
+"t": 1798280262327,
 "s": ["tiktok","tinder","tiktok pro","tiktok lite","ticketmaster app"]
 },
 "tic": {
@@ -34964,8 +35284,8 @@
 "s": ["tiny room escape","tiny room eclipse","tiny room escape games","tiny room escape eclipse","tiny room escape 50"]
 },
 "tip": {
-"t": 1796559004301,
-"s": ["tipsy","tip calculator free","tip calculator","tiphaus","tipsy chat live your story"]
+"t": 1798280261928,
+"s": ["tipsy","tip calculator free","tiphaus","tip calculator","tip"]
 },
 "tip ": {
 "t": 1796927828153,
@@ -34996,7 +35316,7 @@
 "s": ["tipster predictions","tipster chat","tipsterarea app","tipsters football predictions","tipster pro"]
 },
 "to": {
-"t": 1797276934247,
+"t": 1798280270899,
 "s": ["toca boca","tor","toyota app for android","too good to go","touchtunes"]
 },
 "toc": {
@@ -35004,7 +35324,7 @@
 "s": ["toca boca","toca boca kitchen","toca boca hair salon","toca boca jr","toca boca food"]
 },
 "tod": {
-"t": 1796559025807,
+"t": 1798280271305,
 "s": ["toddler games","todoist","toddler games free for 3 year olds","todaytix","toddler games free for 2 year olds"]
 },
 "todd": {
@@ -35024,7 +35344,7 @@
 "s": ["toddlers games","toddlers games for 3 year old","toddlers games for 2 year old","toddlers","toddlers learning games"]
 },
 "todo": {
-"t": 1796559013584,
+"t": 1798280270486,
 "s": ["todoist","todo","todo list","todoist app free","today"]
 },
 "todo ": {
@@ -35107,17 +35427,53 @@
 "t": 1797100499176,
 "s": ["tom friends","tom friends 2","tom friends games","tom friends 3","tom friends world"]
 },
+"top ": {
+"t": 1798280415425,
+"s": ["top drama","top lords","top surveys","top golf","top force"]
+},
+"top ca": {
+"t": 1798280415846,
+"s": ["topcashback","top cat","top casino games","top casino games 2026","top cash advance apps"]
+},
+"top cas": {
+"t": 1798280416259,
+"s": ["topcashback","top casino games","top casino games 2026","top cash advance apps","top cash"]
+},
+"top casu": {
+"t": 1798280415028,
+"s": ["top casual games"]
+},
+"top ma": {
+"t": 1798280418468,
+"s": ["top mark","top mahjong games","top mail","top manager football 2026","top market app"]
+},
+"top mat": {
+"t": 1798280417246,
+"s": ["topmate","top match","top mat","top mathematics","top matrimony apps"]
+},
+"top matc": {
+"t": 1798280419288,
+"s": ["top match","top match 3 games","top match 3 games free","top matches","top match attax"]
+},
+"top match": {
+"t": 1798280418883,
+"s": ["top match","top match 3 games","top match 3 games free","top matches","top match attax"]
+},
+"top match 3": {
+"t": 1798280418067,
+"s": ["top match 3 games","top match 3 games free"]
+},
+"top match 3 games free": {
+"t": 1798280417653,
+"s": ["top match 3 games free"]
+},
 "tow": {
-"t": 1797276934649,
+"t": 1798280277093,
 "s": ["township","tower defense","tower","tower war","towbook"]
 },
 "towe": {
 "t": 1796927605911,
 "s": ["tower defense","tower","tower war","tower of fantasy","tower defense games offline"]
-},
-"tower": {
-"t": 1795783555812,
-"s": ["tower defense","tower","tower of fantasy","tower defense games offline","tower defense offline"]
 },
 "tower ": {
 "t": 1797018915353,
@@ -35128,40 +35484,128 @@
 "s": ["tower defense","tower defense games offline","tower defense offline","tower defense games offline free","tower defense games free"]
 },
 "tower de": {
-"t": 1796835491085,
-"s": ["tower defense","tower defense games offline","tower defense offline","tower defense games offline free","tower defense games free"]
+"t": 1798280420792,
+"s": ["tower defense","tower defense games offline","tower defense offline","tower defense 2","tower defense games offline free"]
+},
+"tower def": {
+"t": 1798280447207,
+"s": ["tower defense","tower defense games offline","tower defense offline","tower defense 2","tower defense games offline free"]
+},
+"tower defe": {
+"t": 1798280428800,
+"s": ["tower defense","tower defense games offline","tower defense offline","tower defense 2","tower defense games offline free"]
+},
+"tower defen": {
+"t": 1798280437297,
+"s": ["tower defense","tower defense games offline","tower defense offline","tower defense 2","tower defense games offline free"]
 },
 "tower defens": {
-"t": 1796835489824,
-"s": ["tower defense","tower defense games offline","tower defense offline","tower defense games offline free","tower defense games free"]
+"t": 1798280421195,
+"s": ["tower defense","tower defense games offline","tower defense offline","tower defense 2","tower defense games offline free"]
 },
 "tower defense": {
-"t": 1797018945019,
-"s": ["tower defense","tower defense games offline","tower defense offline","tower defense games offline free","tower defense games free"]
+"t": 1798280486576,
+"s": ["tower defense","tower defense games offline","tower defense offline","tower defense 2","tower defense games offline free"]
 },
 "tower defense ": {
-"t": 1796835491503,
-"s": ["tower defense games","tower defense games offline","tower defense offline","tower defense games offline free","tower defense games free"]
+"t": 1798280421606,
+"s": ["tower defense games","tower defense games offline","tower defense offline","tower defense games offline free","tower defense free"]
 },
 "tower defense 2": {
 "t": 1796047372137,
 "s": ["tower defense 2","tower defense 2025","tower defense 2d","tower defense 2 player","tower defense 2 offline"]
 },
-"tower defense di": {
-"t": 1795783474158,
-"s": ["tower defense dice","tower defense dinosaur","tower defense dino","digfender tower defense td","dice battle tower defense"]
+"tower defense a": {
+"t": 1798280420390,
+"s": ["tower defense alien","tower defense anime","tower defense ad free","tower defense army","tower defense archer"]
 },
-"tower defense fr": {
-"t": 1795783462834,
-"s": ["tower defense free","tower defense free offline","tower defense fruit","tower defense free games","balloon tower defense free"]
+"tower defense ar": {
+"t": 1798280429646,
+"s": ["tower defense army","tower defense archer","tower defense arrow","tower defense arcade","offline games tower defense army"]
 },
-"tower defense free": {
-"t": 1795783462428,
-"s": ["tower defense free","tower defense free offline","tower defense free games","balloon tower defense free","bloons tower defense free"]
+"tower defense arr": {
+"t": 1798280429223,
+"s": ["tower defense arrow","archer tower arrow defense"]
 },
-"tower defense fu": {
-"t": 1795783470362,
-"s": ["tower defense fuse","tower defense future war game","tower defense fusion","fun tower defense","furry tower defense"]
+"tower defense arrow": {
+"t": 1798280428385,
+"s": ["tower defense arrow","archer tower arrow defense"]
+},
+"tower defense b": {
+"t": 1798280431123,
+"s": ["tower defense best","tower defense bloons","tower defense build and battle games","tower defense balloon","tower defense battle"]
+},
+"tower defense ba": {
+"t": 1798280433530,
+"s": ["tower defense balloon","tower defense bloons","tower defense battle","tower defense battle strategy","tower defense base"]
+},
+"tower defense battl": {
+"t": 1798280437701,
+"s": ["tower defense battle","tower defense battle strategy","tower defense battle zone","balloon tower defense battles","bloons tower defense battles"]
+},
+"tower defense battle": {
+"t": 1798280438120,
+"s": ["tower defense battle","tower defense battle strategy","tower defense battle zone","balloon tower defense battles","bloons tower defense battles"]
+},
+"tower defense battles": {
+"t": 1798280436900,
+"s": ["tower defense battles","balloon tower defense battles","bloons tower defense battles","bloons tower defense battles 2","balloon tower defense battles 2"]
+},
+"tower defense c": {
+"t": 1798280442670,
+"s": ["tower defense classic","tower defense castle","tower defense cute","tower defense castle rpg","tower defense com2us"]
+},
+"tower defense co": {
+"t": 1798280447622,
+"s": ["tower defense com2us","tower defense coop","tower defense conquest","tower defense color","tower defense cowboy"]
+},
+"tower defense coop": {
+"t": 1798280446795,
+"s": ["tower defense coop","coop tower defense games","cooperative tower defense games"]
+},
+"tower defense d": {
+"t": 1798280449573,
+"s": ["tower defense dragon","tower defense dota","tower defense dungeon","tower defense dinosaur","tower defense dice"]
+},
+"tower defense de": {
+"t": 1798280450389,
+"s": ["tower defense destiny","desktop tower defense","defenders tower defense","defenders 2 tower defense","kings defender tower defense"]
+},
+"tower defense destiny": {
+"t": 1798280449979,
+"s": ["tower defense destiny"]
+},
+"tower defense e": {
+"t": 1798280460061,
+"s": ["tower defense epic turret","tower defense endless","tower defense evolution","tower defense elements","tower defense epic"]
+},
+"tower defense ep": {
+"t": 1798280456380,
+"s": ["tower defense epic turret","tower defense epic","tower defense epic turret premium","epic empire tower defense","epic tower defense 2026"]
+},
+"tower defense epi": {
+"t": 1798280457208,
+"s": ["tower defense epic turret","tower defense epic","tower defense epic turret premium","epic empire tower defense","epic tower defense 2026"]
+},
+"tower defense epic ": {
+"t": 1798280458021,
+"s": ["tower defense epic turret","tower defense epic turret premium","tower defense epic","epic empire tower defense","epic tower defense 2026"]
+},
+"tower defense epic p": {
+"t": 1798280457614,
+"s": ["tower defense epic turret premium","tower defense epic pro"]
+},
+"tower defense epic pro": {
+"t": 1798280456796,
+"s": ["tower defense epic pro"]
+},
+"tower defense f": {
+"t": 1798280463120,
+"s": ["tower defense free","tower defense for free","tower defense free offline","tower defense free games","tower defense fusion"]
+},
+"tower defense fa": {
+"t": 1798280462700,
+"s": ["tower defense games","tower defense factory","tower defense fantasy","tower defense games offline","tower defense games offline free"]
 },
 "tower defense g": {
 "t": 1797018914950,
@@ -35203,53 +35647,129 @@
 "t": 1797018944615,
 "s": ["tower defense games online"]
 },
-"tower defense high graphics": {
-"t": 1795783220845,
-"s": []
+"tower defense h": {
+"t": 1798280467618,
+"s": ["tower defense horror","tower defense horde","tower defense hexagon","tower defense hex","tower defense hd"]
 },
-"tower defense id": {
-"t": 1795783473151,
-"s": ["tower defense idle","tower defense idle game","tower defense idle rpg","tower defense idle offline","utopia idle tower defense"]
+"tower defense he": {
+"t": 1798280468440,
+"s": ["tower defense hexagon","tower defense hex","tower defense hero","tower defense heroes","stick hero tower defense"]
 },
-"tower defense idl": {
-"t": 1795783472697,
-"s": ["tower defense idle","tower defense idle game","tower defense idle rpg","tower defense idle offline","the tower idle defense cards"]
+"tower defense her": {
+"t": 1798280470750,
+"s": ["tower defense hero","tower defense heroes","stick hero tower defense","stick war hero tower defense","stock hero tower defense"]
 },
-"tower defense idle": {
-"t": 1795783472289,
-"s": ["tower defense idle","tower defense idle game","tower defense idle rpg","tower defense idle offline","the tower idle defense cards"]
+"tower defense hero": {
+"t": 1798280468024,
+"s": ["tower defense hero","tower defense heroes","stick hero tower defense","stick war hero tower defense","stock hero tower defense"]
 },
-"tower defense idle game": {
-"t": 1795783471884,
-"s": ["tower defense idle game","idle tower defense games offline"]
+"tower defense heroes": {
+"t": 1798280470334,
+"s": ["tower defense heroes","bug heroes tower defense","stick hero tower defense","merge heroes tower defense","tower defense super heroes"]
+},
+"tower defense i": {
+"t": 1798280475167,
+"s": ["tower defense idle","tower defense incremental","tower defense infinite war","tower defense infinite","tower defense io"]
+},
+"tower defense k": {
+"t": 1798280480290,
+"s": ["tower defense kingdom","tower defense kingdom realm","tower defense knight","tower defense king","tower defense kids"]
 },
 "tower defense ki": {
-"t": 1795783477407,
-"s": ["tower defense king","tower defense kingdom rush","tower defense kingdom","tower defense king 2","tower defense kids"]
+"t": 1798280483101,
+"s": ["tower defense kingdom","tower defense kingdom realm","tower defense kids","tower defense king","tower defense king 2"]
 },
 "tower defense kin": {
-"t": 1795783476993,
-"s": ["tower defense king","tower defense kingdom rush","tower defense kingdom","tower defense king 2","tower defense king games offline"]
+"t": 1798280482691,
+"s": ["tower defense kingdom","tower defense kingdom realm","tower defense king","tower defense king 2","tower defense kingdom rush"]
 },
 "tower defense king": {
-"t": 1795783476573,
-"s": ["tower defense king","tower defense kingdom rush","tower defense king 2","tower defense kingdom","tower defense king games offline"]
+"t": 1798280482285,
+"s": ["tower defense kingdom","tower defense kingdom realm","tower defense king","tower defense king 2","tower defense kingdom rush"]
 },
-"tower defense king games": {
-"t": 1795783476172,
-"s": ["tower defense king games offline","tower defense king games"]
+"tower defense king 2": {
+"t": 1798280481874,
+"s": ["tower defense king 2"]
+},
+"tower defense kingdo": {
+"t": 1798280486990,
+"s": ["tower defense kingdom","tower defense kingdom realm","tower defense kingdom rush","merge kingdoms tower defense","kingdom rush tower defense td"]
+},
+"tower defense kingdom rush": {
+"t": 1798280486181,
+"s": ["tower defense kingdom rush","kingdom rush tower defense td","kingdom rush tower defense 2","1 kingdom rush tower defense td","kingdom rush tower defense"]
+},
+"tower defense l": {
+"t": 1798280487989,
+"s": ["tower defense legend","tower defense legend 5","tower defense lost earth","tower defense legend pro","tower defense laser"]
+},
+"tower defense m": {
+"t": 1798280494335,
+"s": ["tower defense merge","tower defense military","tower defense multiplayer","tower defense maker","tower defense medieval"]
+},
+"tower defense ma": {
+"t": 1798280493932,
+"s": ["tower defense maker","tower defense madness","tower defense maze","tower defense magic quest","tower defense magic"]
+},
+"tower defense me": {
+"t": 1798280499465,
+"s": ["tower defense merger","tower defense merge","tower defense medieval","tower defense merge games","merge kingdoms tower defense"]
+},
+"tower defense n": {
+"t": 1798280506984,
+"s": ["tower defense no ads","tower defense new","tower defense new games","tower defense no wifi","tower defense netflix"]
+},
+"tower defense ne": {
+"t": 1798280506577,
+"s": ["tower defense new","tower defense new games","tower defense netflix","tower defense neon","balloon tower defense netflix"]
+},
+"tower defense no internet": {
+"t": 1798280512171,
+"s": []
 },
 "tower defense o": {
-"t": 1796835491926,
-"s": ["tower defense offline","tower defense offline games","tower defense offline 3d","tower defense offline games 2019","tower defense offline zombie"]
+"t": 1798280514216,
+"s": ["tower defense offline","tower defense offline games","tower defense offline games 2019","tower defense offline games 2026","tower defense online"]
 },
 "tower defense of": {
 "t": 1796835490682,
 "s": ["tower defense offline","tower defense offline games","tower defense offline 3d","tower defense offline games 2019","tower defense offline zombie"]
 },
+"tower defense offl": {
+"t": 1798280515034,
+"s": ["tower defense offline","tower defense offline games","tower defense offline games 2019","tower defense offline games 2026","tower defense offline zombie"]
+},
+"tower defense offline": {
+"t": 1798280516277,
+"s": ["tower defense offline","tower defense offline games","tower defense offline games 2019","tower defense offline games 2026","tower defense offline zombie"]
+},
+"tower defense offline ": {
+"t": 1798280516687,
+"s": ["tower defense offline games","tower defense offline games 2019","tower defense offline games 2026","tower defense offline zombie","tower defense offline games 2019 3d"]
+},
+"tower defense offline g": {
+"t": 1798280515861,
+"s": ["tower defense offline games","tower defense offline games 2019","tower defense offline games 2026","tower defense offline games 2019 3d","tower defense offline games 2015"]
+},
+"tower defense offline games": {
+"t": 1798280515450,
+"s": ["tower defense offline games","tower defense offline games 2019","tower defense offline games 2026","tower defense offline games 2019 3d","tower defense offline games 2015"]
+},
 "tower defense offline games 2019": {
 "t": 1796835490262,
 "s": ["tower defense offline games 2019","tower defense offline games 2019 3d","tower defense offline games 2019 hd"]
+},
+"tower defense offline games 2019 3d": {
+"t": 1798280514622,
+"s": ["tower defense offline games 2019 3d"]
+},
+"tower defense on": {
+"t": 1798280518882,
+"s": ["tower defense online","tower defense online multiplayer","tower defense games online"]
+},
+"tower defense p": {
+"t": 1798280521433,
+"s": ["tower defense pvp","tower defense pixel","tower defense pokemon","tower defense premium","tower defense plants"]
 },
 "tower defense t": {
 "t": 1797184806997,
@@ -35271,25 +35791,17 @@
 "t": 1795867032655,
 "s": ["ultimate tower defense"]
 },
-"tower defense ultra hd": {
-"t": 1795783221251,
-"s": []
-},
-"tower defense war games": {
-"t": 1795783222934,
-"s": ["war tower defense games offline","world war tower defense games","war tower defense games"]
-},
 "town": {
 "t": 1797276933856,
 "s": ["township","townsquare app","townscaper","townsmen","town"]
 },
 "tr": {
-"t": 1797184771075,
-"s": ["trump account","translate","transit","truecaller","tropical smoothie cafe"]
+"t": 1798280284304,
+"s": ["trump account","translate","transit","truecaller","tradingview"]
 },
 "tra": {
-"t": 1797277385697,
-"s": ["translate","transit","tradingview","tractor supply app","transformers"]
+"t": 1798280284706,
+"s": ["translate","transit","tradingview","tractor supply app","tracfone"]
 },
 "trac": {
 "t": 1797019042765,
@@ -35352,8 +35864,8 @@
 "s": ["traffic rider","traffic jam","traffic racer","traffic heat","traffic escape"]
 },
 "trai": {
-"t": 1797184841565,
-"s": ["train","train games","traintime","train simulator","trailmakers"]
+"t": 1798280283905,
+"s": ["train","train games","traintime","train simulator","train sim"]
 },
 "trail": {
 "t": 1796927609093,
@@ -35612,8 +36124,8 @@
 "s": ["travel games","travel go","travel guide","travel games to do when in the car","travel guard app"]
 },
 "tri": {
-"t": 1797276851381,
-"s": ["trivia crack","trivago","triumph","triumph arcade","tripadvisor"]
+"t": 1798280291746,
+"s": ["trivia crack","triumph","trivago","tripadvisor","tricky brain"]
 },
 "tric": {
 "t": 1797100252063,
@@ -35640,8 +36152,8 @@
 "s": ["tripeaks solitaire","tripeaks solitaire free","tripeaks games","tripeaks","tripeaks solitaire adventure"]
 },
 "triv": {
-"t": 1797018871246,
-"s": ["trivia crack","trivago","trivia games","trivora","trivia crack 2"]
+"t": 1798280291351,
+"s": ["trivia crack","trivago","trivia games","trivora","trivago free app"]
 },
 "triva": {
 "t": 1797018870835,
@@ -35679,25 +36191,9 @@
 "t": 1797587473019,
 "s": ["trivia games free","trivia games offline","trivia games about 1980s popular culture","trivia games multiplayer","trivia games for kids"]
 },
-"trivia games a": {
-"t": 1795783223341,
-"s": ["trivia games about 1980s popular culture","trivia games about popular country music songs","trivia games about musical entertainment","trivia games about country music history","trivia games no ads"]
-},
-"trivia games ad free": {
-"t": 1795783223748,
-"s": ["ad free trivia games"]
-},
 "trivia games and quiz": {
 "t": 1795867033671,
 "s": ["erudite trivia games and quiz"]
-},
-"trivia games b": {
-"t": 1795783456063,
-"s": ["trivia games based on animated comedy shows","bible trivia games","black trivia games","free bible trivia games","brain teasers trivia games"]
-},
-"trivia games bible": {
-"t": 1795783456468,
-"s": ["bible trivia games","free bible trivia games","bible games trivia and verse","bible games with trivia questions","offline bible trivia games"]
 },
 "trivia games f": {
 "t": 1797184864119,
@@ -35727,10 +36223,6 @@
 "t": 1797587473422,
 "s": ["trivia games free for adults"]
 },
-"trivia games g": {
-"t": 1795783460904,
-"s": ["trivia games geography","trivia games general knowledge","group trivia games"]
-},
 "trivia games group": {
 "t": 1795867034102,
 "s": ["group trivia games"]
@@ -35747,24 +36239,12 @@
 "t": 1797184873405,
 "s": ["trivia games offline","trivia games offline tagalog","trivia games online","trivia games offline science","trivia games offline free"]
 },
-"trivia games q": {
-"t": 1795783224147,
-"s": ["erudite trivia game quiz","trivia star quiz games offline","trivia quiz games offline","quiz trivia games","millionaire quiz trivia games"]
-},
-"trivia games quiz": {
-"t": 1795783224564,
-"s": ["erudite trivia game quiz","trivia crack brain quiz games","trivia star quiz games offline","trivia quiz games offline","quiz trivia games"]
-},
 "trivia games r": {
 "t": 1795867035402,
 "s": ["road trip trivia games","trivia games for real money"]
 },
 "trivia games riddle": {
 "t": 1795867035823,
-"s": []
-},
-"trivia games spelling": {
-"t": 1795783224969,
 "s": []
 },
 "trivia games t": {
@@ -35807,53 +36287,17 @@
 "t": 1797184927074,
 "s": []
 },
-"trivia qu": {
-"t": 1795783228323,
-"s": ["trivia quiz","trivia questions","trivia quiz to earn money","trivia quiz games","trivia questions with answers"]
-},
-"trivia qui": {
-"t": 1795783227915,
-"s": ["trivia quiz","trivia quiz games","trivia quiz to earn money","trivia quiz app","trivia quiz games offline"]
-},
-"trivia quiz ": {
-"t": 1795783226611,
-"s": ["trivia quiz games","trivia quiz offline","trivia quiz knowledge","trivia quiz to earn money","trivia quiz app"]
-},
-"trivia quiz g": {
-"t": 1795783227426,
-"s": ["trivia quiz games offline","trivia quiz games","jeopardy trivia quiz game","bible trivia quiz game offline","flashback trivia quiz game"]
-},
-"trivia quiz games offline": {
-"t": 1795783227014,
-"s": ["trivia quiz games offline","trivia star quiz games offline"]
-},
 "trivia s": {
 "t": 1797184898751,
 "s": ["trivia star","trivia scapes","trivia star quiz games offline","trivia snack","trivia shark"]
 },
-"tropic": {
-"t": 1795783231887,
-"s": ["tropical smoothie cafe","tropical smoothie app","tropico","tropicana casino online pa","tropical"]
-},
-"tropical ": {
-"t": 1795783232305,
-"s": ["tropical smoothie cafe","tropical smoothie app","tropical crush","tropical drums","tropical merge"]
-},
-"tropical ma": {
-"t": 1795783232722,
-"s": ["tropical merge","tropical match 3","tropical match","tropical mathematics","tropical merge game"]
-},
-"tropical mat": {
-"t": 1795783231486,
-"s": ["tropical match 3","tropical match","tropical mathematics","tropical match 3 games","tropicats tropical match 3"]
-},
 "tru": {
-"t": 1797184770648,
-"s": ["trump account","trust wallet","truist bank app","truecaller","truck games"]
+"t": 1798280298696,
+"s": ["trump account","truecaller","truist bank app","trust wallet","truck simulator"]
 },
 "truc": {
-"t": 1797277133703,
-"s": ["truck games","truck simulator","trucker path","trucker tools","truck simulator games"]
+"t": 1798280298292,
+"s": ["truck games","truck simulator","trucker path","truck simulator games","trucker tools"]
 },
 "truck": {
 "t": 1797277264481,
@@ -35872,8 +36316,8 @@
 "s": ["truck simulator","truck simulator games","truck simulator big rigs","truck star","truck simulator europe"]
 },
 "truck sim": {
-"t": 1797377706811,
-"s": ["truck simulator","truck simulator games","truck simulator big rigs","truck simulator europe","truck simulator world"]
+"t": 1798280156799,
+"s": ["truck simulator","truck simulator games","truck simulator big rigs","truck simulator europe","truck simulator legends usa"]
 },
 "truck simu": {
 "t": 1797377783147,
@@ -35888,20 +36332,20 @@
 "s": ["truck simulator","truck simulator games","truck simulator big rigs","truck simulator europe","truck simulator world"]
 },
 "truck simulat": {
-"t": 1797377707210,
-"s": ["truck simulator","truck simulator games","truck simulator big rigs","truck simulator europe","truck simulator world"]
+"t": 1798280157211,
+"s": ["truck simulator","truck simulator games","truck simulator big rigs","truck simulator europe","truck simulator legends usa"]
 },
 "truck simulato": {
 "t": 1798195587024,
 "s": ["truck simulator","truck simulator big rigs","truck simulator europe","truck simulator ultimate","truck simulator world"]
 },
 "truck simulator": {
-"t": 1797377707610,
-"s": ["truck simulator","truck simulator big rigs","truck simulator europe","truck simulator world","truck simulator ultimate"]
+"t": 1798280157623,
+"s": ["truck simulator","truck simulator big rigs","truck simulator europe","truck simulator ultimate","truck simulator world"]
 },
 "truck simulator ": {
-"t": 1797377708012,
-"s": ["truck simulator games","truck simulator europe","truck simulator big rigs","truck simulator world","truck simulator legends usa"]
+"t": 1798280158025,
+"s": ["truck simulator games","truck simulator big rigs","truck simulator europe","truck simulator legends usa","truck simulator world"]
 },
 "truck simulator a": {
 "t": 1796651100628,
@@ -36038,6 +36482,18 @@
 "truck simulator games kerala": {
 "t": 1798195586611,
 "s": ["truck simulator games kerala"]
+},
+"truck simulator games z": {
+"t": 1798280142572,
+"s": ["truck simulator games zuuks","truck simulator game zuuks games","truck simulator ultimate zuuks games","truck simulator zuuks games offline","truck simulator europe zuuks games"]
+},
+"truck simulator games zu": {
+"t": 1798280142168,
+"s": ["truck simulator games zuuks","truck simulator game zuuks games","truck simulator ultimate zuuks games","truck simulator zuuks games offline","truck simulator europe zuuks games"]
+},
+"truck simulator games zuuks": {
+"t": 1798280141757,
+"s": ["truck simulator games zuuks","truck simulator ultimate zuuks games","truck simulator zuuks games offline","truck simulator europe zuuks games"]
 },
 "truck simulator h": {
 "t": 1796651183310,
@@ -36439,10 +36895,6 @@
 "t": 1796651334443,
 "s": ["truck simulator youtube","truck simulator youtube 3","truck simulator you","truck simulator your","truck simulator youtube 2"]
 },
-"truck simulator zo": {
-"t": 1795783605581,
-"s": ["truck simulator zombie","truck simulator zone","gmr zone truck simulator","truck simulator highway zorex software","zoo truck simulator"]
-},
 "trucke": {
 "t": 1797277264094,
 "s": ["truckers of europe 3","trucker path","trucker tools","trucker tools app","trucker path app"]
@@ -36615,18 +37067,6 @@
 "t": 1797018896141,
 "s": ["tycoon club monopoly go rewards","tycoon club monopoly go rewards app"]
 },
-"tycoon e": {
-"t": 1795783240398,
-"s": ["tycoon empire","tycoon empire 2","tycoon empire games offline","tycoon empire city","tycoon egg"]
-},
-"tycoon g": {
-"t": 1795783249493,
-"s": ["tycoon games","tycoon games offline","tycoon games hotel","tycoon games car","tycoon games idle"]
-},
-"tycoon ga": {
-"t": 1795783274458,
-"s": ["tycoon games","tycoon games offline","tycoon games hotel","tycoon games car","tycoon games idle"]
-},
 "tycoon gam": {
 "t": 1796651543545,
 "s": ["tycoon games","tycoon games offline","tycoon games hotel","tycoon games idle","tycoon games no ads"]
@@ -36643,137 +37083,17 @@
 "t": 1796651542688,
 "s": ["tycoon games offline","tycoon games idle","tycoon games no ads","tycoon games free","tycoon games hotel"]
 },
-"tycoon games a": {
-"t": 1795783243576,
-"s": ["tycoon games airport","tycoon games army","tycoon games ad free","tycoon games all","tycoon games anime"]
-},
-"tycoon games ai": {
-"t": 1795783245199,
-"s": ["tycoon games airport","tycoon games airplane","airplane tycoon games offline","airport tycoon games offline","idle tycoon games offline airport"]
-},
-"tycoon games air": {
-"t": 1795783244788,
-"s": ["tycoon games airport","tycoon games airplane","airplane tycoon games offline","airport tycoon games offline","idle games tycoon airport"]
-},
-"tycoon games airplane": {
-"t": 1795783243978,
-"s": ["tycoon games airplane","airplane tycoon games offline","idle airplane tycoon games offline"]
-},
-"tycoon games an": {
-"t": 1795783249084,
-"s": ["tycoon games anime","tycoon games animal"]
-},
 "tycoon games aquarium": {
 "t": 1795867036248,
 "s": ["aquarium tycoon games","aquarium inc idle tycoon games"]
-},
-"tycoon games b": {
-"t": 1795783255932,
-"s": ["tycoon games business","tycoon games bank","tycoon games building","tycoon games business offline","tycoon games bus"]
-},
-"tycoon games c": {
-"t": 1795783266825,
-"s": ["tycoon games car","tycoon games cat","tycoon games city","tycoon games car factory","tycoon games cooking"]
-},
-"tycoon games ca": {
-"t": 1795783268466,
-"s": ["tycoon games car","tycoon games cat","tycoon games car factory","tycoon games car for sale","tycoon games cafe"]
-},
-"tycoon games car": {
-"t": 1795783268051,
-"s": ["tycoon games car factory","tycoon games car for sale","tycoon games car","tycoon games carnival","idle racing tycoon car games"]
-},
-"tycoon games car fo": {
-"t": 1795783267646,
-"s": ["tycoon games car for sale"]
-},
-"tycoon games car for sale": {
-"t": 1795783267230,
-"s": ["tycoon games car for sale"]
-},
-"tycoon games co": {
-"t": 1795783273629,
-"s": ["tycoon games cooking","tycoon games company","tycoon games construction","tycoon games codigames","tycoon games coffee"]
-},
-"tycoon games coi": {
-"t": 1795783274871,
-"s": ["tycoon games coin","carnival tycoon coin games","tycoon blitz coin games","carnival tycoon coin games offline"]
-},
-"tycoon games coin": {
-"t": 1795783274046,
-"s": ["tycoon games coin","carnival tycoon coin games","tycoon blitz coin games","carnival tycoon coin games offline"]
-},
-"tycoon games d": {
-"t": 1795783280403,
-"s": ["tycoon games device","tycoon games dam","tycoon games doctor","tycoon games dinosaur","tycoon games dev"]
-},
-"tycoon games e": {
-"t": 1795783290487,
-"s": ["tycoon games empire","tycoon games egg","tycoon games electronic","tycoon empire games offline","idle empire tycoon games"]
-},
-"tycoon games earn money": {
-"t": 1795783290887,
-"s": []
-},
-"tycoon games f": {
-"t": 1795783296601,
-"s": ["tycoon games free","tycoon games fish","tycoon games farm","tycoon games food","tycoon games factory"]
-},
-"tycoon games for kids": {
-"t": 1795783301568,
-"s": []
-},
-"tycoon games fr": {
-"t": 1795783303917,
-"s": ["tycoon games free","tycoon casino games free offline","ad free tycoon games","free idle tycoon games","free offline tycoon games"]
-},
-"tycoon games free offline": {
-"t": 1795783304317,
-"s": ["tycoon casino games free offline","offline games for free tycoon"]
-},
-"tycoon games g": {
-"t": 1795783306441,
-"s": ["tycoon games gym","tycoon games gas station","tycoon games gas","tycoon games golf","gold tycoon games offline"]
 },
 "tycoon games garden": {
 "t": 1795867036679,
 "s": ["garden tycoon games"]
 },
-"tycoon games gold": {
-"t": 1795783310565,
-"s": ["idle miner tycoon gold games offline","gold tycoon games offline","ldle miner tycoon gold games","gold tycoon games"]
-},
-"tycoon games gun": {
-"t": 1795783310969,
-"s": ["gun tycoon games","gun tycoon games offline","idle gun tycoon games"]
-},
-"tycoon games h": {
-"t": 1795783313516,
-"s": ["tycoon games hotel","tycoon games hospital","tycoon games house","idle tycoon games hotel","hotel tycoon games offline"]
-},
-"tycoon games hero": {
-"t": 1795783313924,
-"s": ["super hero tycoon games"]
-},
 "tycoon games horror": {
 "t": 1795867037105,
 "s": []
-},
-"tycoon games i": {
-"t": 1795783323678,
-"s": ["tycoon games idle","tycoon games island","tycoon games idle offline","tycoon games without internet"]
-},
-"tycoon games idle miner": {
-"t": 1795783478463,
-"s": ["idle miner tycoon gold games offline","idle miner tycoon games offline","idle miner tycoon kolibri games","idle miner tycoon money games"]
-},
-"tycoon games in roblox": {
-"t": 1795783325406,
-"s": []
-},
-"tycoon games j": {
-"t": 1795783328849,
-"s": ["tycoon games jail","juice tycoon games","job tycoon games"]
 },
 "tycoon games job": {
 "t": 1795867038618,
@@ -36787,117 +37107,9 @@
 "t": 1795867039468,
 "s": []
 },
-"tycoon games l": {
-"t": 1795783334038,
-"s": ["tycoon games lumber","tycoon games low mb offline","tycoon games low mb","tycoon games life","tycoon games like roblox"]
-},
-"tycoon games m": {
-"t": 1795783341782,
-"s": ["tycoon games multiplayer","tycoon games mall","tycoon games mining","tycoon games market","tycoon games mobile"]
-},
-"tycoon games ma": {
-"t": 1795783341373,
-"s": ["tycoon games mall","tycoon games market","tycoon games mafia","tycoon games magic","tycoon games manager"]
-},
-"tycoon games mo": {
-"t": 1795783352581,
-"s": ["tycoon games mobile","tycoon games money","tycoon games monopoly","tycoon games movie","idle bank tycoon games money empire"]
-},
 "tycoon games mod": {
 "t": 1795867040746,
 "s": []
-},
-"tycoon games mon": {
-"t": 1795783352163,
-"s": ["tycoon games money","tycoon games monopoly","idle bank tycoon games money empire","money tycoon games offline","idle miner tycoon money games"]
-},
-"tycoon games money": {
-"t": 1795783351734,
-"s": ["tycoon games money","idle bank tycoon games money empire","money tycoon games offline","idle miner tycoon money games"]
-},
-"tycoon games n": {
-"t": 1795783354772,
-"s": ["tycoon games no ads","tycoon games new","tycoon games no wifi","tycoon games new 2026","idle tycoon games new"]
-},
-"tycoon games no": {
-"t": 1795783372003,
-"s": ["tycoon games no ads","tycoon games no wifi","idle tycoon games no ads","tycoon games offline no ads","no internet games tycoon"]
-},
-"tycoon games no ads": {
-"t": 1795783371601,
-"s": ["tycoon games no ads","idle tycoon games no ads","tycoon games offline no ads"]
-},
-"tycoon games no internet": {
-"t": 1795783357737,
-"s": ["no internet games tycoon"]
-},
-"tycoon games o": {
-"t": 1795783359223,
-"s": ["tycoon games offline","tycoon games offline new","tycoon games offline business","tycoon games offline 3d","tycoon games offline low mb"]
-},
-"tycoon games of": {
-"t": 1795783358827,
-"s": ["tycoon games offline","tycoon games offline new","tycoon games offline business","tycoon games offline 3d","tycoon games offline low mb"]
-},
-"tycoon games p": {
-"t": 1795783363935,
-"s": ["tycoon games prison","tycoon games pizza","tycoon games police","tycoon games phone","tycoon games petrol pump"]
-},
-"tycoon games pc": {
-"t": 1795783363526,
-"s": ["tycoon games pc","hacker simulator pc tycoon games","com insignis games pc tycoon 2"]
-},
-"tycoon games pr": {
-"t": 1795783370110,
-"s": ["tycoon games prison","tycoon games president","property tycoon games","prison tycoon games offline","idle prison tycoon games offline"]
-},
-"tycoon games prison": {
-"t": 1795783369303,
-"s": ["tycoon games prison","prison tycoon games offline","idle prison tycoon games offline"]
-},
-"tycoon games r": {
-"t": 1795783373639,
-"s": ["tycoon games restaurant","tycoon games realistic","tycoon games roblox","tycoon games railway","tycoon games roller coaster"]
-},
-"tycoon games ro": {
-"t": 1795783378886,
-"s": ["tycoon games roblox","tycoon games roller coaster","road tycoon games","roblox tycoon games offline","rollercoaster tycoon games"]
-},
-"tycoon games road": {
-"t": 1795783379294,
-"s": ["road tycoon games"]
-},
-"tycoon games s": {
-"t": 1795783383706,
-"s": ["tycoon games supermarket","tycoon games simulator","tycoon games shop","tycoon games school","tycoon games ship"]
-},
-"tycoon games t": {
-"t": 1795783395018,
-"s": ["tycoon games train","tycoon games transport","tycoon games truck","tycoon games theme park","tycoon games tree cutting"]
-},
-"tycoon games tr": {
-"t": 1795783403309,
-"s": ["tycoon games free","tycoon games train","tycoon games transport","tycoon games truck","tycoon games tree cutting"]
-},
-"tycoon games tv": {
-"t": 1795783407764,
-"s": ["tv empire tycoon games offline","tv tycoon games offline"]
-},
-"tycoon games u": {
-"t": 1795783410525,
-"s": ["tycoon games university","used car tycoon games","idle tycoon games with upgrades","university tycoon games offline"]
-},
-"tycoon games under 50mb": {
-"t": 1795783410927,
-"s": []
-},
-"tycoon games w": {
-"t": 1795783412892,
-"s": ["tycoon games weed","tycoon games wood cutting","tycoon games wood","tycoon games without ads","tycoon games water park"]
-},
-"tycoon games wa": {
-"t": 1795783412489,
-"s": ["tycoon games water park","tycoon games war","tycoon games water","idle tycoon games offline war","waterpark tycoon games"]
 },
 "tycoon games y": {
 "t": 1795867041177,
@@ -36906,10 +37118,6 @@
 "tycoon games youtube": {
 "t": 1795867041601,
 "s": ["tycoon games youtuber"]
-},
-"tycoon games z": {
-"t": 1795783425229,
-"s": ["tycoon games zoo","tycoon games zombie","zombie survival games tycoon","zombie tycoon games offline","idle zombie tycoon games"]
 },
 "tycoon i": {
 "t": 1797377179204,
@@ -36983,14 +37191,6 @@
 "t": 1796740884217,
 "s": []
 },
-"uncles garden ": {
-"t": 1795783431149,
-"s": ["uncles garden","uncle s garden match 3 games"]
-},
-"uncles garden match 3 games": {
-"t": 1795783431556,
-"s": ["uncle s garden match 3 games"]
-},
 "underwater f": {
 "t": 1795867042890,
 "s": ["underwater fishing","underwater fish","underwater fishing game","underwater fish game","underwater fight"]
@@ -37052,11 +37252,19 @@
 "s": ["unicorn pixel art by numbers"]
 },
 "unit": {
-"t": 1797018907344,
-"s": ["united airlines","unitedhealthcare","unity","united bank","unit converter"]
+"t": 1798280304848,
+"s": ["united airlines","unitedhealthcare","unity","united bank","unity by hard rock"]
+},
+"unit ": {
+"t": 1798280306459,
+"s": ["unit converter","unit converter app free","unit converter app","unit conversion","unit 1 app"]
 },
 "unit c": {
-"t": 1796927888646,
+"t": 1798280306055,
+"s": ["unit converter","unit converter app free","unit converter app","unit conversion","unit conversion app"]
+},
+"unit co": {
+"t": 1798280305656,
 "s": ["unit converter","unit converter app free","unit converter app","unit conversion","unit conversion app"]
 },
 "unit con": {
@@ -37076,7 +37284,7 @@
 "s": ["unit converter","unit converter app free","unit converter app","unit converter ultimate","unit converter pro"]
 },
 "unit converter": {
-"t": 1796741155011,
+"t": 1798280305254,
 "s": ["unit converter","unit converter app free","unit converter app","unit converter ultimate","unit converter pro"]
 },
 "unit converter ": {
@@ -37139,10 +37347,6 @@
 "t": 1796651343306,
 "s": ["unity car parking games"]
 },
-"univers": {
-"t": 1795783435562,
-"s": ["universal studios","universal tv remote","universal studios hollywood","universal remote","universe sandbox"]
-},
 "universe sa": {
 "t": 1796651346531,
 "s": ["universe sandbox","universe sandbox 2","universe sandbox simulation","universe sandbox simulator","universe sandbox game"]
@@ -37163,34 +37367,6 @@
 "t": 1796651346096,
 "s": ["universe sandbox games","sandbox universe space games","games like universe sandbox"]
 },
-"university": {
-"t": 1795783435964,
-"s": ["university hospital mychart","university of subway","university of phoenix","university","university football"]
-},
-"university t": {
-"t": 1795783436380,
-"s": ["universal tv remote","university tycoon","universal truck simulator","universal tv remote free","universal tv remote control"]
-},
-"university ty": {
-"t": 1795783435158,
-"s": ["university tycoon","university tycoon games","university tycoon games offline","idle university tycoon","idle university tycoon offline"]
-},
-"unscre": {
-"t": 1795783438501,
-"s": ["unscrew games","unscrew","unscrew 3d","unscrew frenzy 3d","unscrew nuts"]
-},
-"unscrew w": {
-"t": 1795783438904,
-"s": ["unscrew words","unscrew women","unscrew wood","unscrew word 3d","unscrew workshop"]
-},
-"unscrew wo": {
-"t": 1795783439319,
-"s": ["unscrew words","unscrew women","unscrew wood","unscrew word 3d","unscrew workshop"]
-},
-"unscrew wor": {
-"t": 1795783438106,
-"s": ["unscrew words","unscrew word 3d","unscrew workshop","unscrew word games","unscrew word bolts"]
-},
 "up": {
 "t": 1797276840733,
 "s": ["ups","upside","upward","upstart","upwork"]
@@ -37202,18 +37378,6 @@
 "up g": {
 "t": 1797276840329,
 "s": ["up go app","up games","up go","up game cloud gaming","up grade"]
-},
-"upl": {
-"t": 1795783479920,
-"s": ["uplift bank","uplift","upland","uplayer","upload labs"]
-},
-"uplay": {
-"t": 1795783480325,
-"s": ["uplayer","uplay","uplayer video player","uplay ntuc","uplayer update"]
-},
-"uplay ": {
-"t": 1795783479525,
-"s": ["uplay app","uplay games","uplay ntuc","uplay casual games","uplay watch and earn"]
 },
 "us": {
 "t": 1797432085185,
@@ -37246,46 +37410,6 @@
 "use your brain games": {
 "t": 1795867048401,
 "s": ["use your brain games"]
-},
-"used car ty": {
-"t": 1795783484869,
-"s": ["used car tycoon","used car tycoon game 2","used car tycoon offline","used car tyco","idle used car tycoon"]
-},
-"used car tycoo": {
-"t": 1795783484040,
-"s": ["used car tycoon","used car tycoon game 2","used car tycoon offline","idle used car tycoon","used car dealership tycoon"]
-},
-"used car tycoon ": {
-"t": 1795783485279,
-"s": ["used car tycoon game 2","used car tycoon offline","used car tycoon","idle used car tycoon","used car dealership tycoon"]
-},
-"used car tycoon gam": {
-"t": 1795783485679,
-"s": ["used car tycoon game 2","used car dealer tycoon game"]
-},
-"used car tycoon game": {
-"t": 1795783486094,
-"s": ["used car tycoon game 2","used car dealer tycoon game"]
-},
-"used car tycoon games": {
-"t": 1795783484454,
-"s": ["used car tycoon games"]
-},
-"utop": {
-"t": 1795783488163,
-"s": ["utopia","utopia party","utopia builder pokopia","utopia 360 virtual reality","utopia chats"]
-},
-"utopia": {
-"t": 1795783488799,
-"s": ["utopia","utopia party","utopia builder pokopia","utopia 360 virtual reality","utopia chats"]
-},
-"utopia ": {
-"t": 1795783489199,
-"s": ["utopia origin","utopia party","utopia builder pokopia","utopia 360 virtual reality","utopia of the seas"]
-},
-"utopia i": {
-"t": 1795783487758,
-"s": ["utopia idle tower defense","utopia idle","utopia in grow valley","utopia internet"]
 },
 "uzb car p": {
 "t": 1796740886232,
@@ -37320,20 +37444,8 @@
 "s": ["uzb car parking games"]
 },
 "v": {
-"t": 1796651504857,
+"t": 1798280313764,
 "s": ["vpn","venmo","vinted","vizio tv control remote","vlc"]
-},
-"v2": {
-"t": 1795783491691,
-"s": ["v2box","v2ray","v2rayng","v2vpn","v2raytun"]
-},
-"v2r": {
-"t": 1795783492084,
-"s": ["v2ray","v2rayng","v2raytun","v2rayn","v2ray vpn"]
-},
-"v2r ": {
-"t": 1795783491292,
-"s": ["v2r games","v2r match 3 games","v2r vpn","v2r box","v2r jewel games"]
 },
 "v8 car g": {
 "t": 1796651352898,
@@ -37383,6 +37495,10 @@
 "t": 1797850449188,
 "s": ["vampire survivors","vampire","vampire crawlers","vampir","vampire games"]
 },
+"vampir": {
+"t": 1798280143980,
+"s": ["vampire survivors","vampire crawlers","vampire games","vampir","vampires fall"]
+},
 "vampire": {
 "t": 1798195593556,
 "s": ["vampire survivors","vampire crawlers","vampire games","vampires fall","vampire s fall 2"]
@@ -37407,14 +37523,6 @@
 "t": 1797935367516,
 "s": ["vampire masquerade","vampire multiplayer horror","vampire mmorpg","vampire merge","vampire minecraft"]
 },
-"vampire ma": {
-"t": 1795783494455,
-"s": ["vampire masquerade","vampire makeup","vampire makeup game","vampire masquerade night road","vampire match 3"]
-},
-"vampire mat": {
-"t": 1795783494040,
-"s": ["vampire match 3 games","vampire match 3","vampire match"]
-},
 "vampire me": {
 "t": 1797935367119,
 "s": ["vampire media","vampire mercedes game","vampire mercedes","vampire merge","vampire merge games"]
@@ -37426,6 +37534,18 @@
 "vampire rp": {
 "t": 1798108725160,
 "s": ["vampire rpg","vampire rpg games","vampire rpg games offline","vampire rp","blood invasion vampire rpg"]
+},
+"vampire s": {
+"t": 1798280144382,
+"s": ["vampire survivors","vampires fall","vampire s fall origins","vampires fall origins rpg 2","vampire survival"]
+},
+"vampire st": {
+"t": 1798280144795,
+"s": ["vampire story games","vampire story book","vampire simulation","vampire story love","vampire story"]
+},
+"vampire str": {
+"t": 1798280143582,
+"s": ["vampire strategy games","vampire the eternal struggle"]
 },
 "van ": {
 "t": 1796651362476,
@@ -37563,22 +37683,6 @@
 "t": 1797501880846,
 "s": ["verserp","versey live","verse of the day","verse ai","verse by verse"]
 },
-"vertical": {
-"t": 1795783498786,
-"s": ["vertical games","vertical drama","vertical raise","vertical jump measure","vertical discounts"]
-},
-"vertical g": {
-"t": 1795783499589,
-"s": ["vertical games","vertical gallery","vertical games rpg","vertical games shooting","vertical gallery app"]
-},
-"vertical gam": {
-"t": 1795783499191,
-"s": ["vertical games","vertical games rpg","vertical games shooting","vertical games car","vertical games premium"]
-},
-"vertical games ": {
-"t": 1795783498393,
-"s": ["vertical games rpg","vertical games shooting","vertical games car","vertical games premium","vertical games offline"]
-},
 "vertical i": {
 "t": 1797850452684,
 "s": ["vertical iq","vertical icon pack","vertical idle rpg","vertical icons","vertical information app"]
@@ -37603,16 +37707,8 @@
 "t": 1797850453104,
 "s": ["vertical idle games","idle vertical rpg games"]
 },
-"vertical s": {
-"t": 1795783502070,
-"s": ["vertical shorts","vertical screen games","vertical scroll launcher","vertical shooting games","vertical short drama"]
-},
-"vertical st": {
-"t": 1795783501668,
-"s": ["vertical strategy games","vertical stopwatch","vertical stick welding","vertical strike","vertical stretch"]
-},
 "vi": {
-"t": 1797018919078,
+"t": 1798280313360,
 "s": ["vinted","vizio tv control remote","video downloader","video editor","victoria secret app"]
 },
 "vid": {
@@ -37695,18 +37791,6 @@
 "t": 1797100435108,
 "s": ["video game","video generator","video game emulator","video guru","video generator ai free"]
 },
-"video game": {
-"t": 1795783505551,
-"s": ["video game","video game emulator","video games app","video game maker","video game ringtones"]
-},
-"video games ": {
-"t": 1795783505955,
-"s": ["video games app","video games emulator","video games offline 90s","video games etc","video games ringtones"]
-},
-"video games t": {
-"t": 1795783504741,
-"s": ["video games tracker","video games tycoon","video games to play","video games tv","video games tractor"]
-},
 "video r": {
 "t": 1797377194932,
 "s": ["video recorder","video recovery","video reverse","video recorder for android","video recorder with audio"]
@@ -37771,53 +37855,13 @@
 "t": 1797431868262,
 "s": ["virtual pet","virtual pag ibig fund mobile app","virtual piano","virtual parking permit","virtual pet games"]
 },
-"vit": {
-"t": 1795783507399,
-"s": ["vita mahjong","vita","vitality app","vitamin shoppe app","vita solitaire for seniors"]
-},
-"vita ": {
-"t": 1795783507805,
-"s": ["vita mahjong","vita solitaire for seniors","vita fighters","vita mahjong free","vita mahjong for seniors no ads"]
-},
-"vita w": {
-"t": 1795783507003,
-"s": ["vita word search for seniors","vita wood mahjong","vita word games for seniors","vita wallet","vita word search"]
-},
 "viv": {
 "t": 1797018928786,
 "s": ["vivint","vivaldi","vivid seats","viva aerobus","viventium payroll app"]
 },
 "vo": {
-"t": 1796651504429,
-"s": ["volume booster","voice recorder","voice","voice changer","voicemail"]
-},
-"vocabulary b": {
-"t": 1795783510381,
-"s": ["vocabulary builder app","vocabulary builder","vocabulary builder app offline","vocabulary builder app free","vocabulary booster"]
-},
-"vocabulary buil": {
-"t": 1795783511207,
-"s": ["vocabulary builder app","vocabulary builder","vocabulary builder app offline","vocabulary builder app free","vocabulary builder test prep"]
-},
-"vocabulary build": {
-"t": 1795783512882,
-"s": ["vocabulary builder app","vocabulary builder","vocabulary builder app offline","vocabulary builder app free","vocabulary builder test prep"]
-},
-"vocabulary buildi": {
-"t": 1795783512479,
-"s": ["vocabulary building and definition apps offline","vocabulary building","vocabulary building app","vocabulary building games","vocabulary building word games"]
-},
-"vocabulary building": {
-"t": 1795783512040,
-"s": ["vocabulary building and definition apps offline","vocabulary building","vocabulary building app","vocabulary building games","vocabulary building word games"]
-},
-"vocabulary building wor": {
-"t": 1795783511611,
-"s": ["vocabulary building word games"]
-},
-"vocabulary building word games": {
-"t": 1795783510794,
-"s": ["vocabulary building word games"]
+"t": 1798280318754,
+"s": ["volume booster","voice","voice recorder","voice changer","voicemail"]
 },
 "voi": {
 "t": 1796559110995,
@@ -37963,46 +38007,6 @@
 "t": 1796559116932,
 "s": ["voice recorder free","voice recorder free app","voice recorder free download","voice recorder free android","voice recorder free app download"]
 },
-"volleybal": {
-"t": 1795783515095,
-"s": ["volleyball","volleyball games","volleyball scorekeeper","volleyball apps","volleyball hub"]
-},
-"volleyball gam": {
-"t": 1795783515499,
-"s": ["volleyball games","volleyball game 2025","volleyball game 3d","volleyball game 2019 6 players","volleyball game 2026"]
-},
-"volleyball games": {
-"t": 1795783515907,
-"s": ["volleyball games","volleyball games 2026","volleyball games offline free 6v6","volleyball games boys","volleyball games of 6 players offline boys"]
-},
-"volleyball games ": {
-"t": 1795783516305,
-"s": ["volleyball games of 6 players","volleyball games volleyball games","volleyball games for free","volleyball games for girls","volleyball games online"]
-},
-"volleyball games n": {
-"t": 1795783514693,
-"s": ["volleyball games no internet","volleyball games new","volleyball games no wifi","volleyball games no data","volleyball na games"]
-},
-"vr f": {
-"t": 1795783519283,
-"s": ["vr full body tracking","vr fighting games","vr fishing","vr football","vr for android"]
-},
-"vr fi": {
-"t": 1795783518065,
-"s": ["vr fighting games","vr fishing","vr finland train","vr finland","vr fight"]
-},
-"vr fis": {
-"t": 1795783519694,
-"s": ["vr fishing","vr fishing games","vr fish","real vr fishing","vr real feel fishing"]
-},
-"vr fishi": {
-"t": 1795783518885,
-"s": ["vr fishing","vr fishing games","real vr fishing","vr real feel fishing","vr real feel fishing app"]
-},
-"vr fishing games": {
-"t": 1795783518468,
-"s": ["vr fishing games"]
-},
 "vr ga": {
 "t": 1796651368301,
 "s": ["vr games","vr games 360","vr games for kids","vr games with controller","vr games free no controller"]
@@ -38032,19 +38036,23 @@
 "s": ["whatsapp","walmart","whatnot","wells fargo","waze"]
 },
 "wa": {
-"t": 1796836021606,
-"s": ["walmart","waze","wallet","wattpad app","wallpaper"]
+"t": 1798280337238,
+"s": ["walmart","waze","wallet","walgreens","wattpad app"]
 },
 "wal": {
-"t": 1797277374918,
+"t": 1798280329226,
 "s": ["walmart","wallet","walgreens","wallpaper","wallpaper engine"]
 },
 "walk": {
 "t": 1797277374513,
 "s": ["walking app","walkie talkie","walking dead","walkie talkie app","walk band"]
 },
+"wallp": {
+"t": 1798280329641,
+"s": ["wallpaper","wallpaper engine","wallpics","wallpaper changer","wallpaper maker"]
+},
 "wallpa": {
-"t": 1797018460462,
+"t": 1798280328816,
 "s": ["wallpaper","wallpaper engine","wallpaper changer","wallpaper maker","wallpapers free"]
 },
 "wallpaper": {
@@ -38092,11 +38100,11 @@
 "s": ["warp vpn","warped tour","warp scan","warp carrier driver","warp cloudflare"]
 },
 "wat": {
-"t": 1796836022009,
+"t": 1798280337647,
 "s": ["wattpad app","wattpad","watch faces","watch videos","watch"]
 },
 "wate": {
-"t": 1797184838421,
+"t": 1798280336839,
 "s": ["water reminder","water sort","waterfox","water park simulator","watermark remover"]
 },
 "water": {
@@ -38196,8 +38204,8 @@
 "s": ["wave app","wavelength","wavelet","waves","waves traffic app"]
 },
 "we": {
-"t": 1796651635510,
-"s": ["wells fargo","wendys","weather app","webtoon","weather"]
+"t": 1798280350443,
+"s": ["wells fargo","weather app","wendy s","webtoon","weather"]
 },
 "weal": {
 "t": 1797377815004,
@@ -38256,12 +38264,12 @@
 "s": ["weather radar","weather radar apps for android","weather radar app","weather radio","weather report"]
 },
 "wei": {
-"t": 1796651635077,
-"s": ["weis markets app","weight loss","weight watchers","weinersnitchel app","weight tracker"]
+"t": 1798280354985,
+"s": ["weis markets app","weight loss","weigels app","weight watchers","weinersnitchel app"]
 },
 "weig": {
-"t": 1797377397092,
-"s": ["weight loss","weight watchers","weight tracker","weigh my truck","weigel s app"]
+"t": 1798280356203,
+"s": ["weight loss","weigels app","weight watchers","weigh my truck","weight tracker"]
 },
 "weigh": {
 "t": 1797184679918,
@@ -38272,8 +38280,8 @@
 "s": ["weight loss","weight watchers","weight tracker","weight loss apps free","weight loss app"]
 },
 "weight ": {
-"t": 1797184680748,
-"s": ["weight loss","weight watchers","weight tracker","weight loss apps free","weight loss app"]
+"t": 1798280355788,
+"s": ["weight loss","weight watchers","weight tracker","weight loss apps free","weight loss tracker"]
 },
 "weight a": {
 "t": 1797377396686,
@@ -38308,8 +38316,8 @@
 "s": ["weight tracker","weight tracker free","weight tracker widget","weight tracker bmi calculator","weight tracker calendar"]
 },
 "weight tracker": {
-"t": 1797018531371,
-"s": ["weight tracker","weight tracker free","weight tracker widget","weight tracker bmi calculator","weight tracker calendar"]
+"t": 1798280355390,
+"s": ["weight tracker","weight tracker free","weight tracker widget","weight tracker app","weight tracker free app"]
 },
 "weight tracker ": {
 "t": 1796559196659,
@@ -38336,7 +38344,7 @@
 "s": ["weight tracker cute","weight loss tracker cute"]
 },
 "wh": {
-"t": 1796927639293,
+"t": 1798280368750,
 "s": ["whatsapp","whatnot","whatsapp business","whataburger","whipp"]
 },
 "whats": {
@@ -38388,16 +38396,16 @@
 "s": ["where s my water","wheel of fortune","wheel","where winds meet","wheelz"]
 },
 "whee": {
-"t": 1796559216819,
-"s": ["wheel","wheel of fortune","wheelz","whee","wheelie"]
+"t": 1798280364729,
+"s": ["wheel of fortune","wheel","wheelz","whee","wheelie life"]
 },
 "wheel": {
 "t": 1797018988781,
 "s": ["wheel","wheel of fortune","wheelz","wheelie","wheelie life"]
 },
 "wheel ": {
-"t": 1796559217217,
-"s": ["wheel of fortune","wheel spinner","wheel of fortune casino","wheel spin app","wheel of fortune app"]
+"t": 1798280363519,
+"s": ["wheel of fortune","wheel of names","wheel of fortune app","wheel spin app","wheel of fortune casino"]
 },
 "wheel o": {
 "t": 1797018974640,
@@ -38412,8 +38420,8 @@
 "s": ["wheel of names","wheel of names app","wheel of names offline","wheel of names free","wheel of names no ads"]
 },
 "wheel s": {
-"t": 1796559216421,
-"s": ["wheel spinner","wheel spin app","wheel spinner custom","wheel spinner app","wheel simulator"]
+"t": 1798280364328,
+"s": ["wheel spinner","wheel spin app","wheel spinner custom","wheel spinner app","wheel size"]
 },
 "wheel spi": {
 "t": 1796559228832,
@@ -38428,8 +38436,8 @@
 "s": ["wheel spinner","wheel spinner game","wheel spinner earn money","wheel spinner custom","wheel spinner random picker"]
 },
 "wheel spinner": {
-"t": 1797018540739,
-"s": ["wheel spinner","wheel spinner custom","wheel spinner game","wheel spinner earn money","wheel spinner random picker"]
+"t": 1798280363925,
+"s": ["wheel spinner","wheel spinner custom","wheel spinner earn money","wheel spinner random picker","wheel spinner app"]
 },
 "wheel spinner ": {
 "t": 1797018540333,
@@ -38440,7 +38448,7 @@
 "s": ["wheel spinner free","name spinner wheel free"]
 },
 "whi": {
-"t": 1797185025760,
+"t": 1798280368349,
 "s": ["whipp","white castle app","whisper","white noise","whiteout survival"]
 },
 "whisp": {
@@ -38516,7 +38524,7 @@
 "s": ["white noise sleep app","white noise sleep","white noise sleep sounds","white noise sleep sounds rain","white noise sleep and relax"]
 },
 "wi": {
-"t": 1797276913399,
+"t": 1798280373628,
 "s": ["wingstop","wizz","wise","widget","wic app"]
 },
 "widg": {
@@ -38532,7 +38540,7 @@
 "s": ["widgetsmith","widgets","widgets for android free","widgets app","widgetsmith app"]
 },
 "wif": {
-"t": 1797501929317,
+"t": 1798280373226,
 "s": ["wifi analyzer","wifiman","wifi calling app","wifi","wifi calling app free unlimited"]
 },
 "wifi": {
@@ -38680,31 +38688,19 @@
 "s": ["word","wordle","word search","word games","words with friends"]
 },
 "word ": {
-"t": 1797100439363,
-"s": ["word search","word games","word document","word tiles","word jam screw puzzle"]
+"t": 1798280508519,
+"s": ["word search","word games","word jam screw puzzle","word document","word tiles"]
 },
 "word c": {
 "t": 1797100438965,
 "s": ["word connect","word cookies","word club","word connect association","word chums"]
 },
-"word cros": {
-"t": 1795783524697,
-"s": ["word cross","word crossy","word crossword","word cross game","word crossy 2nd anniversary"]
-},
-"word cross ": {
-"t": 1795783525096,
-"s": ["word cross game","word cross puzzle","word cross go","word cross jigsaw","word cross jam"]
-},
-"word cross j": {
-"t": 1795783523900,
-"s": ["word cross jigsaw","word cross jam","word cross jigsaw word games","word cross jigsaw word games","cross link word journey"]
-},
 "word g": {
-"t": 1796651565159,
+"t": 1798280510145,
 "s": ["word games","word games free for adults","word games offline","word games free for adults single player","word games no ads"]
 },
 "word ga": {
-"t": 1795783533212,
+"t": 1798280509743,
 "s": ["word games","word games free for adults","word games offline","word games free for adults single player","word games no ads"]
 },
 "word gam": {
@@ -38715,33 +38711,9 @@
 "t": 1797100368450,
 "s": ["word games","word games free for adults","word games offline","word games free for adults single player","word games no ads"]
 },
-"word games a": {
-"t": 1795783527369,
-"s": ["word games ad free","word games advanced","word games against others","word games app","word games arabic"]
-},
-"word games ad": {
-"t": 1795783529342,
-"s": ["word games ad free","word games adults","word games advanced","word games no ads","free word games for adults"]
-},
-"word games adults": {
-"t": 1795783528929,
-"s": ["word games adults","word games free for adults","word games free for adults single player","word spelling games for adults","word puzzle games for adults offline"]
-},
-"word games as": {
-"t": 1795783532817,
-"s": ["word games association"]
-},
-"word games av": {
-"t": 1795783536333,
-"s": ["word games avatar","avatar word games for kids"]
-},
-"word games avatar": {
-"t": 1795783535916,
-"s": ["word games avatar","offline games avatar word","avatar word games for kids","avatar world pazu games"]
-},
-"word games b": {
-"t": 1795783540749,
-"s": ["word games boggle","word games bible","word games bahasa melayu","word games bubble","word games bangla"]
+"word games ": {
+"t": 1798280501497,
+"s": ["word games free for adults","word games offline","word games free for adults single player","word games no ads","word games for kids"]
 },
 "word games bi": {
 "t": 1795867062129,
@@ -38751,41 +38723,9 @@
 "t": 1795867062553,
 "s": []
 },
-"word games bu": {
-"t": 1795783553354,
-"s": ["word games bus simulator","word games bubble","word building games for kids","word building games offline","bubble word games free"]
-},
-"word games bus": {
-"t": 1795783552944,
-"s": ["word games bus simulator"]
-},
-"word games bus ": {
-"t": 1795783552539,
-"s": ["word games bus simulator"]
-},
-"word games bus sim": {
-"t": 1795783552044,
-"s": ["word games bus simulator"]
-},
-"word games bus simulator": {
-"t": 1795783551639,
-"s": ["word games bus simulator"]
-},
-"word games c": {
-"t": 1795783557344,
-"s": ["word games crossword","word games cash","word games cookies","word games cricket","word games crossword and search"]
-},
-"word games ca": {
-"t": 1795783558852,
-"s": ["word games cash","word games cash out","word games car","word games cards","word category games"]
-},
 "word games co": {
 "t": 1795867062975,
 "s": ["word games connect","word games code","word games competition","word games collection","word games cookies"]
-},
-"word games d": {
-"t": 1795783566488,
-"s": ["word games design","word games difficult","word games daily challenges","word games dugtong","word games doll"]
 },
 "word games dark mode": {
 "t": 1795867065056,
@@ -38795,17 +38735,33 @@
 "t": 1795867065475,
 "s": ["deutsch word games","word solitaire games deutsch"]
 },
-"word games e": {
-"t": 1795783572493,
-"s": ["word games earn money gcash","word games earn real money","word games easy","word games earn money","word games english"]
-},
 "word games f": {
-"t": 1795783580210,
-"s": ["word games free for adults","word games free for adults single player","word games for adults","word games for kids","word games free"]
+"t": 1798280503521,
+"s": ["word games free for adults","word games free for adults single player","word games for kids","word games for adults","word games free"]
 },
-"word games g": {
-"t": 1795783584070,
-"s": ["word games german","word games guess","word games girls","word games guru","word games guess the word"]
+"word games fo": {
+"t": 1798280503116,
+"s": ["word games for kids","word games for adults","word games for seniors","word games for money","word games for seniors free"]
+},
+"word games for": {
+"t": 1798280502713,
+"s": ["word games for kids","word games for adults","word games for seniors","word games for money","word games for seniors free"]
+},
+"word games for a": {
+"t": 1798280502312,
+"s": ["word games for adults","word games for adults offline","word games for adults free","word games for adults with levels","word games free for adults single player"]
+},
+"word games for adults": {
+"t": 1798280501908,
+"s": ["word games for adults","word games for adults offline","word games for adults free","word games for adults with levels","difficult word games for adults"]
+},
+"word games fr": {
+"t": 1798280509345,
+"s": ["word games free for adults","word games free for adults single player","word games free for adults offline","word games free for adults single player offline","word games free"]
+},
+"word games free for adults": {
+"t": 1798280508935,
+"s": ["word games free for adults","word games free for adults single player","word games free for adults offline","word games free for adults single player offline","word games free for adults no ads"]
 },
 "word games games": {
 "t": 1795867067479,
@@ -38819,37 +38775,9 @@
 "t": 1795867071498,
 "s": []
 },
-"word games h": {
-"t": 1795783591313,
-"s": ["word games hard","word games hindi","word games hardest","word games halloween","word games havos"]
-},
 "word games hangman": {
 "t": 1795867071931,
 "s": []
-},
-"word games ho": {
-"t": 1795783599966,
-"s": ["word games home design","word home design games offline","house design word games","home decor word games","holy bible word games"]
-},
-"word games hom": {
-"t": 1795783599565,
-"s": ["word games home design","word home design games offline","home decor word games"]
-},
-"word games home d": {
-"t": 1795783599166,
-"s": ["word games home design","word home design games offline","home decor word games"]
-},
-"word games home design": {
-"t": 1795783598758,
-"s": ["word games home design","word home design games offline","word search home design games","word puzzle home design games"]
-},
-"word games i": {
-"t": 1795783613392,
-"s": ["word games in spanish","word games installed","word games in tamil","word games imposter","word games in english"]
-},
-"word games in": {
-"t": 1795783619997,
-"s": ["word games in spanish","word games installed","word games in tamil","word games in english","word games in hindi"]
 },
 "word games in a": {
 "t": 1795867073061,
@@ -38858,26 +38786,6 @@
 "word games in arabic": {
 "t": 1795867074419,
 "s": []
-},
-"word games ind": {
-"t": 1795783620408,
-"s": ["word games indonesia"]
-},
-"word games indo": {
-"t": 1795783619596,
-"s": ["word games indonesia"]
-},
-"word games indonesia": {
-"t": 1795783619184,
-"s": ["word games indonesia"]
-},
-"word games k": {
-"t": 1795783623231,
-"s": ["word games kids","word games kannada","kangaroo word games","word building games for kids","word games for kids 5 years free"]
-},
-"word games l": {
-"t": 1795783632244,
-"s": ["word games like scrabble","word games like boggle","word games low mb","word games lingo","word games like word blitz"]
 },
 "word games le": {
 "t": 1795867074878,
@@ -38903,102 +38811,6 @@
 "t": 1795867075728,
 "s": ["word games like wordle"]
 },
-"word games m": {
-"t": 1795783637798,
-"s": ["word games multiplayer","word games money app","word games money","word games malay","word games multiplayer online"]
-},
-"word games mi": {
-"t": 1795783639607,
-"s": ["word games minecraft","microsoft ultimate word games","microsoft word games","word trip mint games","microsoft word games collection"]
-},
-"word games mine": {
-"t": 1795783639195,
-"s": ["word games minecraft"]
-},
-"word games minecraft": {
-"t": 1795783638788,
-"s": ["word games minecraft"]
-},
-"word games n": {
-"t": 1795783645221,
-"s": ["word games no ads","word games no ads free","word games new","word games no wifi","word games no wifi needed"]
-},
-"word games ne": {
-"t": 1795783649289,
-"s": ["word games new","word games new 2026","word search games new","new open world games","netflix word games"]
-},
-"word games new ": {
-"t": 1795783648885,
-"s": ["word games new 2026","word games new","new word search games 2026","word search games new","new open world games"]
-},
-"word games new 2026": {
-"t": 1795783648478,
-"s": ["word games new 2026","new word search games 2026"]
-},
-"word games o": {
-"t": 1795783656352,
-"s": ["word games offline","word games offline free","word games offline for adults","word games online","word games offline low mb"]
-},
-"word games of": {
-"t": 1795783660501,
-"s": ["word games offline","word games offline free","word games offline for adults","word games offline low mb","word games offline no ads"]
-},
-"word games offlin": {
-"t": 1795783661319,
-"s": ["word games offline","word games offline free","word games offline for adults","word games offline low mb","word games offline no ads"]
-},
-"word games offline": {
-"t": 1795783657161,
-"s": ["word games offline","word games offline free","word games offline for adults","word games offline low mb","word games offline no ads"]
-},
-"word games offline ": {
-"t": 1795783658373,
-"s": ["word games offline free","word games offline 2026","word games offline for adults","word games offline low mb","word games offline no ads"]
-},
-"word games offline 2": {
-"t": 1795783657975,
-"s": ["word games offline 2026","4pic 1 word offline games 2026","word puzzle offline games 2026","word search games offline 2026"]
-},
-"word games offline 20": {
-"t": 1795783657566,
-"s": ["word games offline 2026","4pic 1 word offline games 2026","word puzzle offline games 2026","word search games offline 2026"]
-},
-"word games offline 2026": {
-"t": 1795783656760,
-"s": ["word games offline 2026","4pic 1 word offline games 2026","word puzzle offline games 2026","word football games 2026 offline","word search games offline 2026"]
-},
-"word games offline t": {
-"t": 1795783660912,
-"s": ["word games offline tamil","word games offline tagalog","guess the word offline games","word twister games offline","word puzzle offline games tagalog"]
-},
-"word games offline tagalog": {
-"t": 1795783660097,
-"s": ["word games offline tagalog","word puzzle offline games tagalog"]
-},
-"word games p": {
-"t": 1795783667534,
-"s": ["word games puzzle","word games picture","word games premium","word games pro 101 in 1","word games paid"]
-},
-"word games pl": {
-"t": 1795783668752,
-"s": ["word games play with friends","word games play pass","2 player word games","quick play word games for mobile","single player word games"]
-},
-"word games play": {
-"t": 1795783668345,
-"s": ["word games play with friends","word games play pass","2 player word games","quick play word games for mobile","single player word games"]
-},
-"word games play pass": {
-"t": 1795783667938,
-"s": ["word games play pass"]
-},
-"word games pr": {
-"t": 1795783669968,
-"s": ["word games premium","word games pro 101 in 1","word games pro","word problem games","word search games pro"]
-},
-"word games pu": {
-"t": 1795783674470,
-"s": ["word games puzzle game","word games puzzle","word collect word games puzzle","bubble words word games puzzle","word puzzles games free"]
-},
 "word games puz": {
 "t": 1795867078550,
 "s": ["word games puzzle game","word games puzzle","word collect word games puzzle","bubble words word games puzzle","crostic word puzzle games"]
@@ -39015,45 +38827,13 @@
 "t": 1795867078099,
 "s": ["word games puzzles","word puzzles games free","bible games word puzzles","word search puzzles games","word search puzzles games offline"]
 },
-"word games pv": {
-"t": 1795783675933,
-"s": ["word games pvp"]
-},
-"word games pvp": {
-"t": 1795783675527,
-"s": ["word games pvp"]
-},
 "word games q": {
 "t": 1795867081652,
 "s": ["word games question","word games quiz","word quiz games offline","quick play word games for mobile","word quest games"]
 },
-"word games r": {
-"t": 1795783678877,
-"s": ["word games real money","word games roblox","word games romania","word games riddles","word games relax"]
-},
 "word games renovation": {
 "t": 1795867083422,
 "s": ["word renovation games"]
-},
-"word games s": {
-"t": 1795783684966,
-"s": ["word games scrabble","word games single player","word games search","word games shqip","word games solitaire"]
-},
-"word games so": {
-"t": 1795783687260,
-"s": ["word games solitaire","word games solo","word sort games","word association solitaire games","word solitaire games offline"]
-},
-"word games sp": {
-"t": 1795783692748,
-"s": ["word games spelling","spanish word games","word spelling games for adults","word spelling games for kids","word spin word games"]
-},
-"word games spel": {
-"t": 1795783692351,
-"s": ["word games spelling","word spelling games for adults","word spelling games for kids"]
-},
-"word games spelling": {
-"t": 1795783691951,
-"s": ["word games spelling","word spelling games for adults","word spelling games for kids"]
 },
 "word games st": {
 "t": 1795867086719,
@@ -39552,8 +39332,8 @@
 "s": []
 },
 "ya": {
-"t": 1797100337749,
-"s": ["yahoo mail","yandex","yandere simulator","yahoo finance","yahoo fantasy"]
+"t": 1798280148860,
+"s": ["yahoo mail","yandere simulator","yandex","yahoo fantasy","yahoo finance"]
 },
 "yahtzee rog": {
 "t": 1796740896946,
@@ -39562,6 +39342,10 @@
 "yahtzee roguelike": {
 "t": 1796740897351,
 "s": []
+},
+"yam": {
+"t": 1798280149273,
+"s": ["yamaha","yami","yam","yamaha soundbar controller","yamaha av controller app"]
 },
 "yamaha ": {
 "t": 1796651388336,
@@ -39598,6 +39382,10 @@
 "yamaha r15 bike games": {
 "t": 1796651395941,
 "s": ["yamaha r15 bike games"]
+},
+"yamt": {
+"t": 1798280148454,
+"s": ["yamtar simulator games","yumtopia merge and cook","yamtar games","yumtopia","yamtar simulator games animal"]
 },
 "yars": {
 "t": 1796047328995,
@@ -39740,8 +39528,8 @@
 "s": ["you escape","can you escape","can you escape room","can you escape game","can you escape tower"]
 },
 "yu": {
-"t": 1797587490586,
-"s": ["yuka","yubo","yumeship","yugioh","yumechat"]
+"t": 1798280153108,
+"s": ["yuka","yubo","yumeship","yugioh","yume"]
 },
 "yugioh color by n": {
 "t": 1796740897750,
@@ -39759,9 +39547,17 @@
 "t": 1797587490194,
 "s": ["yuko","yukon solitaire","yukon russian solitaire","yukon family adventure","yukon"]
 },
+"yus": {
+"t": 1798280153523,
+"s": ["yousician","yuspeak","yusr","yusuf kalo full quran offline","yusibo simulator games"]
+},
+"yusi": {
+"t": 1798280152699,
+"s": ["yousician","yusibo simulator games","yousician piano","yusibo","yusibo simulator"]
+},
 "z": {
-"t": 1796651426624,
-"s": ["zoom","zedge","zangi","zelle","zillow"]
+"t": 1798280378596,
+"s": ["zoom","zedge","zangi","zeta","zelle"]
 },
 "zen word ga": {
 "t": 1795867190780,
@@ -39840,7 +39636,7 @@
 "s": ["zika games football 2026","zika games","zika games y7","zika game football","zika games football 2027"]
 },
 "zo": {
-"t": 1796651426196,
+"t": 1798280378184,
 "s": ["zoom","zombie","zombie games","zomato","zocdoc"]
 },
 "zomb": {
